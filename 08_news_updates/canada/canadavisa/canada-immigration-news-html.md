@@ -1,12 +1,12 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 41bfe2c6a95b679f
+content_hash: f563e62409d90438
 country: CA
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-11-23'
+last_updated: '2026-11-30'
 priority_weight: 0.8
 program: NEWS
 retrieval_strategy: direct
@@ -18,9 +18,10 @@ version: '1.0'
 ---
 
 [Skip to main content](#main)
-+1 (514) 937-9445 or Toll-free (Canada & US) +1 (888) 947-9445  |  [Home](https://www.canadavisa.com/) [About](https://www.canadavisa.com/canada-immigration-consulting.html) [Forum](https://www.canadavisa.com/canada-immigration-discussion-board/) [News](https://www.canadavisa.com/</news/latest.html>) [Client Portal](https://portal.canadavisa.com/) [Contact](https://www.canadavisa.com/contact-us.html) [Advertise](https://www.media.canadavisa.com/)
+[+1 (514) 937-9445](tel:+15149379445)or Toll-free (Canada & US)[+1 (888) 947-9445](tel:+18889479445)
+[About](https://www.canadavisa.com/canada-immigration-consulting.html) [News](https://www.canadavisa.com/</news/latest.html>) [Forum](https://www.canadavisa.com/canada-immigration-discussion-board/) [Advertise](https://www.media.canadavisa.com) [Client portal](https://portal.canadavisa.com/) [Contact](https://www.canadavisa.com/contact-us.html)
 [ ![Canada Visa immigration](https://www.canadavisa.com/assets/images/canada-visa-immigration-logo.png) ](https://www.canadavisa.com/)
-![Cohen Immigration Law](https://www.canadavisa.com/assets/images/cohen-immigration-law-logo.png) Canada Immigration Lawyers
+![Cohen Immigration Law](https://www.canadavisa.com/assets/images/cohen-immigration-law-logo.png)
   * [FREE ASSESSMENT](https://www.canadavisa.com/</assess/canada-immigration-assessment-form.htm>)
   * [ Immigrate ](#megaMenu12565)
   * [ Work ](#megaMenu12619)
@@ -33,51 +34,14 @@ version: '1.0'
   * [ Life in Canada ](#megaMenu12624)
 
 
-### Explore your options
-  * [ I want to IMMIGRATE ](https://www.canadavisa.com/</canadian-immigration-visas.html>)
-  * [ I want a WORK PERMIT ](https://www.canadavisa.com/</working-in-canada.html>)
-  * [ I want to SPONSOR ](https://www.canadavisa.com/</canadian-family-sponsorship-visa.html>)
-  * [ I want to STUDY ](https://www.canadavisa.com/</study-in-canada-options.html>)
-  * [ I want to INVEST ](https://www.canadavisa.com/</invest-in-canada-options.html>)
-  * [ I'm new to CANADA ](https://www.canadavisa.com/</settle-in-canada-options.html>)
-  * [ I am an EMPLOYER ](https://www.canadavisa.com/</canadian-employers-foreign-workers.html>)
-  * [ I want LEGAL HELP ](https://www.canadavisa.com/</get-legal-advice-options.html>)
-  * [ I want to overcome INADMISSIBILITY ](https://www.canadavisa.com/</immigration-inadmissibility.html>)
-
-
-### Canada Immigration Network
-  * [ CanadaVisa.com](https://www.canadavisa.com/)
-  * [ CICNews.com](https://www.cicnews.com/)
-  * [ Canadian Immigration Forum ](https://www.canadavisa.com/canada-immigration-discussion-board/index.php)
-  * [ Canadian Immigration News](https://www.canadavisa.com/</news/latest.html>)
-  * [ CanadaVisa News Team](https://www.canadavisa.com/</canadavisa-news-team.html>)
-
-
-### Connect with us
-  * [](https://www.facebook.com/canadavisa "CanadaVisa Facebook Profile")
-  * [](https://twitter.com/canadavisa_com "CanadaVisa Twitter Profile")
-  * [](https://www.youtube.com/user/Canadavisa "CanadaVisa YouTube Profile")
-  * [](https://www.canadavisa.com/</news/latest.html?format=feed&type=rss> "CanadaVisa RSS Feed")
-  * [](https://www.linkedin.com/company/canadavisa "CanadaVisa LinkedIn Profile")
-  * [](https://www.instagram.com/canadavisa/ "CanadaVisa Instagram Profile")
-
-
-### Call us
-[+1 (514) 937-9445](tel:+15149379445)
-### Toll-free in U.S. and Canada
-[+1 (888) 947-9445](tel:+18889479445)
-#### Subscribe to our Newsletter
-Subscribe 
-CanadaVisa.com | 420 Notre-Dame Ouest., Suite 310, Montreal, QC, Canada｜H2Y 1V3
-© Copyright 2026 CanadaVisa.com. All Rights Reserved
-  * [Sitemap](https://www.canadavisa.com/</canadavisa-sitemap.html>)
-  * [Unsubscribe](https://www.canadavisa.com/</canada-immigration-newsletter-unsubscribe.html>)
-  * [Privacy Policy](https://www.canadavisa.com/</canada-immigration-privacy-policy.html>)
-  * [Disclaimer](https://www.canadavisa.com/</canada-immigration-legal-disclaimer.html>)
-  * [Copyright](https://www.canadavisa.com/</canada-immigration-copyright.html>)
-  * [Contact Us](https://www.canadavisa.com/</contact-us.html>)
-
-
+[![](https://www.canadavisa.com/assets/images/canadavisa-logo-inverse.png)](#top)
+Independent information and access to experienced Canadian immigration counsel.
+[ ](https://www.facebook.com/canadavisa) [ ](https://x.com/canadavisa_com) [ ](https://www.youtube.com/user/Canadavisa) [ ](https://www.linkedin.com/company/canadavisa) [ ](https://www.instagram.com/canadavisa/)
+**Explore your options** [Immigrate](https://www.canadavisa.com/</canadian-immigration-visas.html>) [Work permits](https://www.canadavisa.com/</working-in-canada.html>) [Sponsor family](https://www.canadavisa.com/</canadian-family-sponsorship-visa.html>) [Study](https://www.canadavisa.com/</study-in-canada-options.html>) [Business & invest](https://www.canadavisa.com/</invest-in-canada-options.html>) [Citizenship](https://www.canadavisa.com/</canadian-citizenship-immigration-and-settlement-in-canada.html>) [Inadmissibility](https://www.canadavisa.com/</immigration-inadmissibility.html>) [New to Canada](https://www.canadavisa.com/</settle-in-canada-options.html>)
+**Canada Immigration Network** [CanadaVisa.com](https://www.canadavisa.com) [CICNews.com](https://www.cicnews.com) [Canadian Immigration Forum](https://www.canadavisa.com/</canada-immigration-discussion-board/>) [Legal experts](https://www.canadavisa.com/</cohen-immigration-law.html>)
+**Call us** [+1 (514) 937-9445](tel:+15149379445) [+1 (888) 947-9445](tel:+18889479445) Toll-free in the U.S. & CanadaMon–Fri · 9:00–18:00 ET
+**Our offices** **Montreal** 420 Notre-Dame Ouest, Suite 310Montreal, QC H2Y 1V3 **Toronto** 312 Adelaide St West, Suite 301Toronto, ON M5V 1R2
+© 2026 CanadaVisa.com · Cohen Immigration Law [Sitemap](https://www.canadavisa.com/</canadavisa-sitemap.html>) [Unsubscribe](https://www.canadavisa.com/</canada-immigration-newsletter-unsubscribe.html>) [Privacy Policy](https://www.canadavisa.com/</canada-immigration-privacy-policy.html>) [Disclaimer](https://www.canadavisa.com/</canada-immigration-legal-disclaimer.html>) [Copyright](https://www.canadavisa.com/</canada-immigration-copyright.html>) [Contact](https://www.canadavisa.com/</contact-us.html>)
 [ ](https://www.canadavisa.com/<#>)
 * [**Immigrate to Canada**](https://www.canadavisa.com/canadian-immigration-visas.html)
 [USA to Canada Options](https://www.canadavisa.com/moving-to-canada-from-the-u-s.html) [Immigrate from Nigeria](https://www.canadavisa.com/immigrate-to-canada-from-nigeria.html) [Immigrate from India](https://www.canadavisa.com/immigrate-to-canada-from-india.html) [Immigrate from Pakistan](https://www.canadavisa.com/immigrate-to-canada-from-pakistan.html) [Immigrate from the Philippines](https://www.canadavisa.com/immigrate-to-canada-from-philippines.html) [Immigrate from Kenya](https://www.canadavisa.com/immigrate-to-canada-from-kenya.html) [Immigrate from Saudi Arabia](https://www.canadavisa.com/immigrate-to-canada-from-saudi-arabia.html) [Immigrate from the UAE](https://www.canadavisa.com/immigrate-to-canada-from-the-uae.html) [Immigrate from Qatar](https://www.canadavisa.com/immigrate-to-canada-from-qatar.html) [Hong Kong Options](https://www.canadavisa.com/how-to-move-to-canada-from-hong-kong.html) [Ukraine Measures](https://www.canadavisa.com/canadas-special-immigration-measures-for-ukraine.html) [Study Pathways to PR](https://www.canadavisa.com/studypr.html)

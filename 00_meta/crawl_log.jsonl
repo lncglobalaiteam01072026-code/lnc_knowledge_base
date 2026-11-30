@@ -3734,3 +3734,7 @@
 {"run_id": "2026-11-30T09:22Z_daily", "source_id": "immigration_ca_aaip", "status": "ok", "changed": true, "duration_s": 7.5, "timestamp": "2026-11-30T09:22:40.430885+00:00"}
 {"run_id": "2026-11-30T09:22Z_daily", "source_id": "immigration_ca_bcpnp", "status": "ok", "changed": true, "duration_s": 7.3, "timestamp": "2026-11-30T09:22:40.430885+00:00"}
 {"run_id": "2026-11-30T09:22Z_daily", "source_id": "immigration_ca_news_canada", "status": "ok", "changed": true, "duration_s": 7.1, "timestamp": "2026-11-30T09:22:40.430885+00:00"}
+{"run_id": "2026-11-30T10:48Z_weekly", "source_id": "bcpnp_invitations", "status": "ok", "changed": true, "duration_s": 0.4, "timestamp": "2026-11-30T10:48:17.475122+00:00"}
+{"run_id": "2026-11-30T10:48Z_weekly", "source_id": "canadavisa_immigration_news", "status": "ok", "changed": true, "duration_s": 6.7, "timestamp": "2026-11-30T10:48:17.475122+00:00"}
+{"run_id": "2026-11-30T10:48Z_weekly", "source_id": "cbc_immigration_news", "status": "ok", "changed": true, "duration_s": 6.9, "timestamp": "2026-11-30T10:48:17.475122+00:00"}
+{"run_id": "2026-11-30T10:48Z_weekly", "source_id": "nzaewv_inz_news_deep", "status": "ok", "changed": true, "duration_s": 7.7, "timestamp": "2026-11-30T10:48:17.475122+00:00"}
