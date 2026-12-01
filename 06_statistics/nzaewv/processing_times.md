@@ -5,7 +5,7 @@ content_hash: 087437ba7b6d0448
 country: NZ
 file_role: processing_times
 lang: en
-last_updated: '2026-11-01'
+last_updated: '2026-12-01'
 priority_weight: 1
 program: NZAEWV
 retrieval_strategy: direct

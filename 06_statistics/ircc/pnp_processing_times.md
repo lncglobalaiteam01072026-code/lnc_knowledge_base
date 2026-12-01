@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: f95dcab4ac471011
+content_hash: f65097576e0c4d70
 file_role: pnp_processing_times
 lang: en
-last_updated: '2026-11-05'
+last_updated: '2026-12-01'
 priority_weight: 1
 program: IRCC
 retrieval_strategy: direct
@@ -16,16 +16,16 @@ version: '1.0'
 
 # IRCC PNP Processing Times
 
-**Last updated:** October 9, 2026
+**Last updated:** November 17, 2026
 
 ## Provincial nominees (base stream)
 
-Estimated processing time: About 13 months
+Estimated processing time: About 12 months
 
-Total people waiting: About 96,500 people waiting
+Total people waiting: About 90,200 people waiting
 
 ## Provincial nominees via Express Entry
 
 Estimated processing time: About 7 months
 
-Total people waiting: About 13,100 people waiting
+Total people waiting: About 13,800 people waiting

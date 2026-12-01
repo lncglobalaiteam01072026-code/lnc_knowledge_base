@@ -2,10 +2,64 @@
   "metadata": {
     "source_id": "aaip_processing_info",
     "source_url": "https://www.alberta.ca/aaip-processing-information",
-    "last_updated": "2026-11-01",
+    "last_updated": "2026-12-01",
     "program": "AAIP"
   },
   "data": [
+    {
+      "draw_date": "November 13, 2026",
+      "worker_stream_pathway_initiative_or_other_focus_and_selection_parameters": "Alberta Opportunity Stream",
+      "minimum_score_of_invited_candidates": "55",
+      "number_of_invitations": "241"
+    },
+    {
+      "draw_date": "November 9, 2026",
+      "worker_stream_pathway_initiative_or_other_focus_and_selection_parameters": "Tourism and Hospitality Stream",
+      "minimum_score_of_invited_candidates": "72",
+      "number_of_invitations": "20"
+    },
+    {
+      "draw_date": "November 6, 2026",
+      "worker_stream_pathway_initiative_or_other_focus_and_selection_parameters": "Rural Renewal Stream",
+      "minimum_score_of_invited_candidates": "51",
+      "number_of_invitations": "113"
+    },
+    {
+      "draw_date": "November 2, 2026",
+      "worker_stream_pathway_initiative_or_other_focus_and_selection_parameters": "Rural Renewal Stream",
+      "minimum_score_of_invited_candidates": "51",
+      "number_of_invitations": "173"
+    },
+    {
+      "draw_date": "October 30, 2026",
+      "worker_stream_pathway_initiative_or_other_focus_and_selection_parameters": "Alberta Opportunity Stream",
+      "minimum_score_of_invited_candidates": "59",
+      "number_of_invitations": "132"
+    },
+    {
+      "draw_date": "October 29, 2026",
+      "worker_stream_pathway_initiative_or_other_focus_and_selection_parameters": "Dedicated Health Care Pathway – non-Express Entry",
+      "minimum_score_of_invited_candidates": "50",
+      "number_of_invitations": "64"
+    },
+    {
+      "draw_date": "October 27, 2026",
+      "worker_stream_pathway_initiative_or_other_focus_and_selection_parameters": "Dedicated Health Care Pathway – Express Entry",
+      "minimum_score_of_invited_candidates": "60",
+      "number_of_invitations": "19"
+    },
+    {
+      "draw_date": "October 23, 2026",
+      "worker_stream_pathway_initiative_or_other_focus_and_selection_parameters": "Rural Renewal Stream",
+      "minimum_score_of_invited_candidates": "51",
+      "number_of_invitations": "37"
+    },
+    {
+      "draw_date": "October 22, 2026",
+      "worker_stream_pathway_initiative_or_other_focus_and_selection_parameters": "Alberta Opportunity Stream",
+      "minimum_score_of_invited_candidates": "58",
+      "number_of_invitations": "100"
+    },
     {
       "draw_date": "October 20, 2026",
       "worker_stream_pathway_initiative_or_other_focus_and_selection_parameters": "Alberta Express Entry Stream – Priority Sectors (General)",
