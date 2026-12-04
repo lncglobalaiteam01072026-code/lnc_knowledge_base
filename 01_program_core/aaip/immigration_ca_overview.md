@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 6fb4c3e552ad774e
+content_hash: b89e694fe5ea9378
 file_role: immigration_ca_overview
 lang: en
-last_updated: '2026-12-02'
+last_updated: '2026-12-04'
 priority_weight: 0.7
 program: AAIP
 province: AB
@@ -297,85 +297,77 @@ Search
       * [Temporary Residence Permits (TRP)](https://immigration.ca/criminal-inadmissibility-temporary-residence-permit-trp/)
 
 
-# Alberta Immigration
+# Alberta Immigration 2027: A Guide to the Alberta Advantage Immigration Program (AAIP)
 ![Colin R. Singer, Canadian immigration lawyer](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2024/09/Colin-Singer-v3-300x300.jpg)
 Written by [Colin R. Singer](https://immigration.ca/author/colin-singer/), LL.L, BA✓ Licensed lawyer
 Canadian Immigration Lawyer, [Barreau du Québec](https://www.barreau.qc.ca/en/find-a-lawyer/member/?id=4dc09ec70a6707009bc4c46e5414293a1531a37086ad3b698852c1f3b61ca2fe) · 35+ years of practice · Founder, immigration.ca
 Published: **February 16, 2013**
-Last updated: **October 29, 2026**
+Last updated: **December 3, 2026**
 Reading time: 5 min
 Reviewed for accuracy under our [Editorial Code of Conduct](https://immigration.ca/editorial-code-of-conduct/)
 ![Alberta To Launch New Expression of Interest System Next Month](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2024/08/Alberta-To-Launch-New-Expression-of-Interest-System-Next-Month.jpg)
 ### On This Page, You Will Find:
   * [What is the Alberta Advantage Immigration Program?](#what-is-the-alberta-advantage-immigration-program)
-  * [Alberta’s 2026 nomination allocation](#albertas-2026-nomination-allocation)
+  * [Alberta’s nomination allocation: 2026 results and 2027 outlook](#albertas-nomination-allocation-2026-results-and-2027-outlook)
   * [How the Worker Expression of Interest system works](#how-the-worker-expression-of-interest-system-works)
   * [How to apply to an AAIP worker stream](#how-to-apply-to-an-aaip-worker-stream)
-  * [AAIP fees in 2026](#aaip-fees-in-2026)
+  * [AAIP fees](#aaip-fees)
   * [AAIP streams and pathways](#aaip-streams-and-pathways)
   * [AAIP draws](#aaip-draws)
+  * [Alberta, Express Entry and the 2027 federal plan](#alberta-express-entry-and-the-2027-federal-plan)
   * [Frequently asked questions](#frequently-asked-questions)
 
 
-The Alberta Advantage Immigration Program (AAIP) is Alberta’s [Provincial Nominee Program (PNP)](https://immigration.ca/canada-provincial-nominee-immigration-programs-overview/). It gives skilled workers, international graduates and entrepreneurs a pathway to Canadian permanent residence by nominating people whose skills match the province’s labour market and economic priorities.
-All AAIP worker streams now operate on an invitation-only basis. Candidates first submit a Worker Expression of Interest (WEOI), which since April 7, 2026 carries a $135 fee, and only candidates selected in a draw can submit a full application. Entrepreneur streams use a separate Entrepreneur Expression of Interest.
+Alberta immigration for most economic newcomers runs through the Alberta Advantage Immigration Program (AAIP), Alberta’s [Provincial Nominee Program (PNP)](https://immigration.ca/canada-provincial-nominee-immigration-programs-overview/). The AAIP gives skilled workers, international graduates and entrepreneurs a pathway to Canadian permanent residence by nominating people whose skills match the province’s labour market and economic priorities.
+All AAIP worker streams are invitation-only. Candidates first submit a Worker Expression of Interest (WEOI), which costs $135, and only candidates selected in a draw can submit a full application. Entrepreneur streams use a separate Entrepreneur Expression of Interest.
 A provincial nomination does not by itself grant permanent residence. Nominees then apply to Immigration, Refugees and Citizenship Canada (IRCC). Candidates nominated through the Alberta Express Entry Stream receive an additional 600 Comprehensive Ranking System (CRS) points, which effectively guarantees an Invitation to Apply (ITA) in a following federal Express Entry draw.
 ## What Is the Alberta Advantage Immigration Program?
-The AAIP is Alberta’s economic immigration program, run by the Government of Alberta within the nomination limits set each year by IRCC. It was known as the Alberta Immigrant Nominee Program (AINP) until February 2022.
-The program has two families of streams:
-  * **Worker streams** : the Alberta Opportunity Stream, the Alberta Express Entry Stream (including the Accelerated Tech Pathway, the Law Enforcement Pathway and priority-sector selections), the Dedicated Health Care Pathways, the Rural Renewal Stream and the Tourism and Hospitality Stream.
-  * **Entrepreneur streams** : the Rural Entrepreneur Stream, the Graduate Entrepreneur Stream, the Foreign Graduate Entrepreneur Stream and the Farm Stream.
+The AAIP is Alberta’s economic immigration program. It is run by the Government of Alberta within the nomination limits that IRCC sets each year, and IRCC makes the final decision on every permanent residence application. The program was known as the Alberta Immigrant Nominee Program (AINP) until 2022.
+The AAIP has two families of streams:
+  * **Worker streams:** the Alberta Opportunity Stream, the Alberta Express Entry Stream (including the Accelerated Tech Pathway, the Law Enforcement Pathway and priority-sector selections), the Dedicated Health Care Pathways, the Rural Renewal Stream and the Tourism and Hospitality Stream.
+  * **Entrepreneur streams:** the Rural Entrepreneur Stream, the Graduate Entrepreneur Stream, the Foreign Graduate Entrepreneur Stream and the Farm Stream.
 
 
-In 2026 Alberta says it is prioritizing worker-stream draws and nominations for occupations in key sectors such as health care, technology, construction, manufacturing, aviation and agriculture, as well as communities designated under the Rural Renewal Stream.
-## Alberta’s 2026 Nomination Allocation
+Throughout 2026, Alberta prioritized worker-stream draws and nominations for occupations in key sectors such as health care, technology, construction, manufacturing, aviation and agriculture, as well as communities designated under the Rural Renewal Stream. Alberta had not published its 2027 priorities at the time of writing (December 2026).
+## Alberta’s Nomination Allocation: 2026 Results and 2027 Outlook
 IRCC sets the number of nominations each province can issue. On August 10, 2026, Alberta announced that IRCC had provided an additional 200 nominations, raising its total 2026 allocation to **6,603**.
-Alberta’s processing page (last updated October 7, 2026) showed 5,541 nominations already issued and 1,062 spaces remaining, with the allocation split across streams as follows:
-Stream or pathway: Alberta Opportunity Stream. 2026 allocation: 3,562.
-Stream or pathway: Rural Renewal Stream. 2026 allocation: 1,057.
-Stream or pathway: Alberta Express Entry – Accelerated Tech Pathway. 2026 allocation: 619.
-Stream or pathway: Alberta Express Entry – priority sector draws and other initiatives. 2026 allocation: 619.
-Stream or pathway: Dedicated Health Care Pathways. 2026 allocation: 518.
-Stream or pathway: Tourism and Hospitality Stream. 2026 allocation: 156.
-Stream or pathway: Entrepreneur streams. 2026 allocation: 60.
-Stream or pathway: Alberta Express Entry – Law Enforcement Pathway. 2026 allocation: 12.
-Nominations for practice-ready physicians and Francophones who meet federal criteria can also be issued through additional federal spaces that do not count toward Alberta’s 6,603 allocation. Alberta notes that allocation figures can be redistributed between streams at any time.
+Alberta’s 2027 nomination allocation had not been published at the time of writing. At the national level, the federal 2027–2029 Immigration Levels Plan targets 95,000 Provincial Nominee Program admissions in 2027, up from 91,500 planned for 2026. Ottawa has also announced a one-time measure that will give provinces extra nomination space in 2027 to transition up to 100,000 workers already in Canada to permanent residence. How much of that space Alberta receives, and which candidates it will target, had not been announced. Check Alberta’s AAIP updates page early in 2027 for the confirmed figures.
 ## How the Worker Expression of Interest System Works
 Since September 30, 2024, a candidate must have a Worker Expression of Interest in the pool to be considered for any AAIP worker stream. The [Alberta Expression of Interest](https://immigration.ca/alberta-expression-of-interest-eoi/) is an online profile, not an application, in which you self-declare your education, work experience, language ability, age, Alberta job offer and other factors.
   * **Points:** each WEOI is scored out of a maximum of 100 points using Alberta’s published WEOI points grid. There is no minimum score to submit a WEOI.
-  * **Additional information:** Alberta also collects details that earn no points but can be used in draws, including your IRCC status, the NOC code of your Alberta job offer, your employer’s industry (NAICS code) and, since February 25, 2026, the wage and hours of work of your job offer.
-  * **Fee:** since April 7, 2026, submitting a WEOI costs $135, payable online within 24 hours of submission. An unpaid WEOI is cancelled automatically and does not enter the pool.
-  * **Validity:** a WEOI stays in the pool for 12 months. For WEOIs created on or after April 7, 2026, the year runs from the date the fee was paid. If you are not selected within that time, you must submit a new WEOI and pay the fee again.
-  * **One profile only:** you can only hold one WEOI, and you cannot create one while you have an existing Entrepreneur EOI or a draft or active AAIP application.
-  * **Editing:** since May 26, 2026, candidates can edit a submitted WEOI in the AAIP portal. Editing does not extend the WEOI’s validity.
+  * **Additional information:** Alberta also collects details that earn no points but can be used in draws, including your IRCC status, the NOC code of your Alberta job offer, your employer’s industry (NAICS code) and, since February 25, 2026, the wage and hours of work of your job offer. WEOIs missing the wage information may not be considered in draws that use it.
+  * **Fee:** since April 7, 2026, submitting a WEOI costs $135, paid online with a single credit or debit card within 24 hours of submission. An unpaid WEOI is cancelled automatically and does not enter the pool.
+  * **Validity:** a WEOI stays in the pool for 12 months from the date the fee was paid. If you are not selected within that time, it expires and you must submit a new WEOI and pay the fee again.
+  * **One profile only:** you can hold only one WEOI, and you cannot create one while you have an existing Entrepreneur EOI or a draft or active AAIP application.
+  * **Editing:** since May 26, 2026, you can edit a submitted WEOI in the AAIP portal. Editing does not extend the WEOI’s validity.
 
 
-AAIP selects candidates based on WEOI scores, provincial labour market needs and priorities, available nominations and application volumes. Score is not the only factor, and you may be invited to a stream other than the one you indicated as your preference.
+AAIP selects candidates based on WEOI scores, provincial labour market needs and priorities, available nominations and application volumes. Score is not the only factor, and you may be invited to a stream other than the one you indicated as your preference. Before you start, Alberta’s Eligibility Explorer tool, launched in June 2026, can help you identify which streams you may qualify for.
 ## How to Apply to an AAIP Worker Stream
 Applying to an Alberta worker stream follows three steps:
-  1. **Submit a WEOI and pay the $135 fee.** Check that you meet the eligibility requirements of at least one worker stream first, using Alberta’s Eligibility Explorer if helpful. Rural Renewal Stream candidates need an endorsement letter from a designated community at the time they submit their WEOI.
-  2. **Receive an invitation.** If selected in a draw, you receive an email inviting you to apply to a specific stream or pathway. You have 15 days to create a draft application, or you can decline the invitation and return to the pool.
-  3. **Submit and pay for your application.** Once you create an application, you have 30 days to complete it, upload every document on the worker stream checklist and pay the $1,500 application fee. Incomplete or ineligible applications are declined and fees are not refunded.
+  1. **Submit a WEOI and pay the $135 fee.** Make sure you meet the eligibility requirements of at least one worker stream first. Rural Renewal Stream candidates need an endorsement letter from a designated community when they submit their WEOI.
+  2. **Receive an invitation.** If you are selected in a draw, AAIP emails you an invitation to apply to a specific stream or pathway. You have 15 days to accept it and create a draft application, or you can decline it and return to the pool.
+  3. **Submit and pay for your application.** Once you create an application, you have 30 days to complete it, upload every document on the worker stream checklist and pay the $1,500 application fee. Incomplete or ineligible applications are declined, and fees are not refunded.
 
 
-Alberta Express Entry Stream candidates must also maintain an active federal Express Entry profile. For the federal side of the process, see our overview of [Express Entry](https://immigration.ca/canada-express-entry-immigration/), and if you still need work authorization, our [Canada work permit guide](https://immigration.ca/how-to-apply-work-permit-canada/). To compare Alberta with other routes, see [12 ways you can immigrate to Canada](https://immigration.ca/12-ways-you-can-immigrate-to-canada/).
-## AAIP Fees in 2026
-Alberta’s fee schedule effective April 7, 2026 sets the following main fees:
+Alberta Express Entry Stream candidates must also keep an active federal Express Entry profile. For the federal side of the process, see our [Express Entry guide](https://immigration.ca/canada-express-entry-immigration/).
+## AAIP Fees
+Alberta’s fee schedule effective April 7, 2026 remained in force at the time of writing. The main fees are:
   * Worker Expression of Interest: $135
   * Application to the Alberta Opportunity, Alberta Express Entry, Rural Renewal or Tourism and Hospitality Stream: $1,500
-  * Entrepreneur Expression of Interest (Graduate Entrepreneur, Foreign Graduate Entrepreneur or Rural Entrepreneur Stream): $200
+  * Entrepreneur Expression of Interest for the Graduate Entrepreneur, Foreign Graduate Entrepreneur or Rural Entrepreneur Stream: $200
   * Application to an entrepreneur stream or the Farm Stream: $3,500
   * Request for reconsideration: $250
-  * Nomination extension, or a 204(c) or 205(a) letter of support for a work permit: $150 each
+  * Nomination extension, a 204(c) or 205(a) letter of support for a work permit, or a change to a Business Performance Agreement: $150 each
 
 
-These are provincial fees only. IRCC charges its own fees for the permanent residence application.
+These are provincial fees only. IRCC charges its own fees for the permanent residence application. For economic immigration programs, IRCC’s processing fee is $990 per principal applicant, and the right of permanent residence fee is $600.
 ## AAIP Streams and Pathways
 [ ](https://immigration.ca/alberta-opportunity-stream/)
 #####  [ Alberta Opportunity Stream ](https://immigration.ca/alberta-opportunity-stream/)
 The Alberta Opportunity Stream was designed to simplify the Alberta Advantage Immigration Program application process, reduce waiting times and make the system fairer for candidates and employers 
-[ ](https://immigration.ca/alberta-immigration-express-entry-stream)
-#####  [ Express Entry Stream ](https://immigration.ca/alberta-immigration-express-entry-stream)
+[ ](https://immigration.ca/alberta-immigration-express-entry-stream/)
+#####  [ Express Entry Stream ](https://immigration.ca/alberta-immigration-express-entry-stream/)
 Alberta Express Entry allows Alberta to nominate a limited number of qualified candidates from federal Express Entry pool. 
 [ ](https://immigration.ca/alberta-immigration-rural-renewal-stream/)
 #####  [ Rural Renewal Stream ](https://immigration.ca/alberta-immigration-rural-renewal-stream/)
@@ -398,44 +390,40 @@ The Graduate Entrepreneur Stream is aimed at international graduates from Albert
 Each stream has its own eligibility requirements. Our dedicated guides explain them in more detail.
 ### Worker streams
   * [Alberta Opportunity Stream](https://immigration.ca/alberta-opportunity-stream/): Alberta’s largest stream, for temporary foreign workers already working in Alberta in an eligible occupation with a qualifying full-time job offer.
-  * Alberta Express Entry Stream: for candidates in the federal Express Entry pool. It includes the Accelerated Tech Pathway, the Law Enforcement Pathway and priority-sector selections in fields such as construction, manufacturing, agriculture, aviation and health care.
+  * [Alberta Express Entry Stream](https://immigration.ca/alberta-immigration-express-entry-stream/): for candidates in the federal Express Entry pool. It includes the Accelerated Tech Pathway (whose occupation list now covers jobs supporting data centres in Alberta), the Law Enforcement Pathway and priority-sector selections in construction, manufacturing, agriculture, aviation, health care and related skilled trades.
   * Dedicated Health Care Pathways: Express Entry and non-Express Entry options for health care workers with an Alberta job offer, including practice-ready physicians.
-  * [Rural Renewal Stream](https://immigration.ca/alberta-immigration-rural-renewal-stream/): for candidates with a job offer from an employer in a designated rural Alberta community and an endorsement from that community. Since January 1, 2026, each designated community is subject to endorsement allocation limits.
+  * [Rural Renewal Stream](https://immigration.ca/alberta-immigration-rural-renewal-stream/): for candidates with a job offer from an employer in a designated rural Alberta community and an endorsement from that community. Since January 1, 2026, each community has an endorsement allocation limit, endorsement letters are valid for one year, and candidates in Canada must hold a valid work permit.
   * [Tourism and Hospitality Stream](https://immigration.ca/alberta-tourism-and-hospitality-stream/): for workers employed full time in eligible tourism and hospitality occupations with an Alberta employer.
 
 
 ### Entrepreneur streams
   * [Rural Entrepreneur Stream](https://immigration.ca/alberta-immigration-rural-entrepreneur-stream/): for entrepreneurs who want to start or buy a business in a rural Alberta community.
-  * [Graduate Entrepreneur Stream](https://immigration.ca/alberta-graduate-entrepreneur-stream/): for international graduates of Alberta post-secondary institutions who want to establish or operate a business in the province.
-  * [Foreign Graduate Entrepreneur Stream](https://immigration.ca/alberta-immigration-foreign-graduate-entrepreneur-stream/): for graduates of institutions outside Canada who want to launch a start-up in Alberta.
-  * [Farm Stream](https://immigration.ca/alberta-immigration-farm-stream/): for experienced farm managers with the financial resources to establish or buy a farming business in Alberta.
+  * [Graduate Entrepreneur Stream](https://immigration.ca/alberta-graduate-entrepreneur-stream/): for international graduates of approved Alberta post-secondary institutions who want to start or buy a business in the province.
+  * [Foreign Graduate Entrepreneur Stream](https://immigration.ca/alberta-immigration-foreign-graduate-entrepreneur-stream/): for graduates of institutions outside Canada who want to launch an innovative start-up in Alberta, working with a designated agency.
+  * [Farm Stream](https://immigration.ca/alberta-immigration-farm-stream/): for experienced farmers with the financial resources to establish or buy a farm in Alberta.
 
 
-On August 12, 2026, Alberta added more detail to the entrepreneur stream pages on the existing economic establishment requirement, which also applies during the monitoring phase after a business application is approved.
+On August 12, 2026, Alberta added more detail to the entrepreneur stream pages on the existing economic establishment requirement, which also applies during the monitoring phase after a business application is approved. Entrepreneur streams have a small allocation: 60 nominations in 2026, with 208 applications at various stages of processing in November 2026.
 ## AAIP Draws
-Alberta conducts [AAIP draws](https://immigration.ca/alberta-immigration-draws/) from the WEOI pool as needed. Draws are not regularly scheduled, and Alberta does not disclose all of the parameters it uses. Each draw targets a specific stream, pathway or priority sector and publishes a minimum score and the number of invitations.
-Recent examples from Alberta’s draw table include:
-  * October 7, 2026 – Alberta Express Entry Stream, priority sectors (aviation): 22 invitations, minimum score 56
-  * October 2, 2026 – Alberta Opportunity Stream: 123 invitations, minimum score 54
-  * September 29, 2026 – Alberta Express Entry Stream, priority sectors (general): 200 invitations, minimum score 64
-  * September 24, 2026 – Rural Renewal Stream: 131 invitations, minimum score 51
-  * September 22, 2026 – Accelerated Tech Pathway: 100 invitations, minimum score 59
-
-
-As of early October 2026, more than 34,000 WEOIs were in the selection pool, about 21,700 of them identifying the Alberta Opportunity Stream. With demand far above the available nominations, a strong score and a job offer in a priority sector both matter.
+Alberta holds [AAIP draws](https://immigration.ca/alberta-immigration-draws/) from the WEOI pool as needed. Draws are not regularly scheduled, and Alberta does not disclose all of the parameters it uses. Each draw targets a specific stream, pathway or priority sector and publishes a minimum score and the number of invitations.
+For a summary of the latest rounds, see our report on [Alberta’s November 2026 AAIP draws](https://immigration.ca/alberta-issues-374-invitations-three-aaip-draws-november-2026/).
+## Alberta, Express Entry and the 2027 Federal Plan
+Since November 3, 2026, IRCC has used a revised Comprehensive Ranking System that rewards Canadian work experience and job offers in high-wage occupations. A provincial nomination still adds 600 points, so Alberta Express Entry nominees remain near the top of the pool.
+The federal plan for 2027 shifts some economic admissions from federal Express Entry programs to provinces: the Federal High Skilled target falls to 100,000 while the PNP target rises to 95,000. For details, see our article on the [2027–2029 Immigration Levels Plan](https://immigration.ca/2027-2029-immigration-levels-plan-budget-2026/).
+Provincial politics may also shape the program. In Alberta’s October 19, 2026 referendum, a majority of voters backed greater provincial control over immigration. The vote is non-binding, immigration law remains federal, and no AAIP rules had changed as a result at the time of writing. Read more in our coverage of [the referendum results](https://immigration.ca/alberta-rejects-separation-as-voters-back-greater-control-over-immigration/).
 ## Frequently Asked Questions
 ##### What is the Alberta Advantage Immigration Program (AAIP)?
-The AAIP is Alberta's Provincial Nominee Program. It nominates skilled workers, international graduates and entrepreneurs whose skills meet the province's labour market needs. A nomination allows the candidate to apply to IRCC for permanent residence, and Alberta can issue only a limited number each year – 6,603 in 2026.
+The AAIP is Alberta's Provincial Nominee Program. It nominates skilled workers, international graduates and entrepreneurs whose skills meet the province's labour market needs. A nomination allows the candidate to apply to IRCC for permanent residence, and Alberta can issue only a limited number each year: its 2026 allocation was 6,603.
+##### How many nominations will Alberta have in 2027?
+Alberta's 2027 allocation had not been published at the time of writing in December 2026. The federal levels plan sets a national PNP target of 95,000 admissions in 2027, and Ottawa has promised provinces extra one-time nomination space for workers already in Canada. Alberta usually announces its allocation on its AAIP updates page early in the year.
 ##### Does it cost anything to submit an Alberta Worker Expression of Interest?
-Yes. Since April 7, 2026, Alberta charges a $135 fee to submit a Worker Expression of Interest, which must be paid online within 24 hours or the profile is cancelled. The fee covers a WEOI valid for 12 months and is not refunded if you are not invited. Before April 7, 2026, there was no WEOI fee.
+Yes. Alberta charges a $135 fee to submit a Worker Expression of Interest, which must be paid online within 24 hours or the profile is cancelled. The WEOI is valid for 12 months, and the fee is not refunded if you are not invited.
 ##### Can I apply directly to an AAIP worker stream?
-No. You can only apply to an AAIP worker stream if you are invited. You must first submit a Worker Expression of Interest, and if you are selected in a draw, AAIP emails you an invitation to apply to a specific stream or pathway within 15 days.
+No. You can apply to an AAIP worker stream only if you are invited. You must first submit a Worker Expression of Interest, and if you are selected in a draw you have 15 days to accept the invitation and 30 days to submit a complete application with the $1,500 fee.
 ##### How does Alberta select candidates from the WEOI pool?
 Alberta holds draws as needed, selecting candidates based on their WEOI score out of 100, provincial labour market needs and priorities, available nominations and application volumes. Draws often target specific streams or sectors, such as health care, technology, construction, manufacturing, aviation and agriculture.
 ##### How does an Alberta nomination affect Express Entry?
-A nomination through the Alberta Express Entry Stream, including its Accelerated Tech, Law Enforcement and priority-sector pathways, adds 600 points to your Comprehensive Ranking System score. That effectively guarantees an Invitation to Apply for permanent residence in a following federal Express Entry draw.
-##### What are the main AAIP streams?
-The worker streams are the Alberta Opportunity Stream, the Alberta Express Entry Stream, the Dedicated Health Care Pathways, the Rural Renewal Stream and the Tourism and Hospitality Stream. The entrepreneur streams are the Rural Entrepreneur, Graduate Entrepreneur, Foreign Graduate Entrepreneur and Farm streams, each with its own requirements.
+A nomination through the Alberta Express Entry Stream, including its Accelerated Tech, Law Enforcement and priority-sector pathways, adds 600 points to your Comprehensive Ranking System score. That remains true under the revised CRS in effect since November 3, 2026, and it effectively guarantees an Invitation to Apply in a following provincial nominee round.
 [ Schedule your immigration consultation ](https://immigration.ca/immigration-consultation/)
 About the author
 ![Colin R. Singer](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2024/09/Colin-Singer-v3-300x300.jpg)
@@ -445,11 +433,15 @@ Colin R. Singer has been a licensed immigration lawyer in good standing with the
 [Barreau du Québec · 35+ yrs](https://www.barreau.qc.ca/en/find-a-lawyer/member/?id=4dc09ec70a6707009bc4c46e5414293a1531a37086ad3b698852c1f3b61ca2fe "Verify licence with the Barreau du Quebec")[House of Commons testimony](https://www.ourcommons.ca/DocumentViewer/en/37-1/CIMM/meeting-20/evidence "Read the official House of Commons record")[Law360 / LexisNexis contributor](https://www.law360.ca/ca/search?q=Colin+Singer "Law360 contributions")[Governor, Fondation du Barreau](https://fondationdubarreau.qc.ca/gouverneurs?recherche=&lettre%5B0%5D=s&page=1 "Fondation du Barreau du Quebec governors")
 [Full profile →](https://immigration.ca/author/colin-singer/)[Verify licence](https://www.barreau.qc.ca/en/find-a-lawyer/member/?id=4dc09ec70a6707009bc4c46e5414293a1531a37086ad3b698852c1f3b61ca2fe)[LinkedIn](https://www.linkedin.com/company/immigration-ca)[X / Twitter](https://twitter.com/immigrationca)[Book a consultation](https://immigration.ca/immigration-consultation/)
 **Stay ahead on Canadian immigration news.** Make immigration.ca your preferred source on Google to see our latest stories first in Top Stories.  [ Add as preferred source ](https://google.com/preferences/source?q=immigration.ca)
-  * Tags: [AAIP](https://immigration.ca/tag/aaip/), [AAIP draw](https://immigration.ca/tag/aaip-draw/), [AAIP Rural Renewal Stream](https://immigration.ca/tag/aaip-rural-renewal-stream/), [AAIP worker streams](https://immigration.ca/tag/aaip-worker-streams/), [Alberta EOI system](https://immigration.ca/tag/alberta-eoi-system/), [Alberta Express Entry Stream](https://immigration.ca/tag/alberta-express-entry-stream/), [Alberta Immigration](https://immigration.ca/tag/alberta-immigration/), [Alberta Opportunity Stream](https://immigration.ca/tag/alberta-opportunity-stream/), [Canada immigration](https://immigration.ca/tag/canada-immigration/), [canadian lawyer](https://immigration.ca/tag/canadian-lawyer/), [Rural Renewal Stream](https://immigration.ca/tag/rural-renewal-stream/), [skilled worker](https://immigration.ca/tag/skilled-worker/)
+  * Tags: [AAIP](https://immigration.ca/tag/aaip/), [AAIP draw](https://immigration.ca/tag/aaip-draw/), [AAIP Rural Renewal Stream](https://immigration.ca/tag/aaip-rural-renewal-stream/), [AAIP worker streams](https://immigration.ca/tag/aaip-worker-streams/), [Alberta Advantage Immigration Program](https://immigration.ca/tag/alberta-advantage-immigration-program/), [Alberta EOI system](https://immigration.ca/tag/alberta-eoi-system/), [Alberta Express Entry Stream](https://immigration.ca/tag/alberta-express-entry-stream/), [Alberta Immigration](https://immigration.ca/tag/alberta-immigration/), [Alberta Opportunity Stream](https://immigration.ca/tag/alberta-opportunity-stream/), [Canada immigration](https://immigration.ca/tag/canada-immigration/), [canadian lawyer](https://immigration.ca/tag/canadian-lawyer/), [Rural Renewal Stream](https://immigration.ca/tag/rural-renewal-stream/), [skilled worker](https://immigration.ca/tag/skilled-worker/)
 
 
 [![Canadian citizenship by descent consultation - $150 off, book by November 30](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2026/11/c3-sidebar-w1-nov-sale-150.webp)](https://immigration.ca/citizenship-by-descent-consultation-125-discount-applied/?utm_source=immigration.ca&utm_medium=sidebar&utm_campaign=c3_holiday_2026_final&utm_content=sidebar-w1-sale)[![Canadian roots? Citizenship by descent consultation - $150 off, book by November 30](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2026/11/c3-sidebar-w2-nov-sale-150.webp)](https://immigration.ca/citizenship-by-descent-consultation-125-discount-applied/?utm_source=immigration.ca&utm_medium=sidebar&utm_campaign=c3_holiday_2026_final&utm_content=sidebar-w2-sale)[![Canadian citizenship can run in the family - $150 off consultations, book by November 30](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2026/11/c3-sidebar-w3-nov-sale-150.webp)](https://immigration.ca/citizenship-by-descent-consultation-125-discount-applied/?utm_source=immigration.ca&utm_medium=sidebar&utm_campaign=c3_holiday_2026_final&utm_content=sidebar-w3-sale)[![Find out if you qualify for Canadian citizenship by descent](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2026/11/c3-sidebar-w1-autumn.webp)](https://immigration.ca/canadian-citizenship-by-descent-calculator/?utm_source=immigration.ca&utm_medium=sidebar&utm_campaign=c3_sidebar&utm_content=sidebar-w1-autumn)[![Canadian roots? Find out if you qualify for citizenship by descent](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2026/11/c3-sidebar-w2-autumn.webp)](https://immigration.ca/canadian-citizenship-by-descent-calculator/?utm_source=immigration.ca&utm_medium=sidebar&utm_campaign=c3_sidebar&utm_content=sidebar-w2-autumn)[![Canadian citizenship can run in the family - find out if you qualify](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2026/11/c3-sidebar-w3-autumn.webp)](https://immigration.ca/canadian-citizenship-by-descent-calculator/?utm_source=immigration.ca&utm_medium=sidebar&utm_campaign=c3_sidebar&utm_content=sidebar-w3-autumn)
 Latest News
+  * [![Newfoundland & Labrador Drops All Provincial Canada Immigration Fees](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2022/04/Fees_345498706-scaled-40x40.jpeg)](https://immigration.ca/ircc-fee-increase-december-2026/)
+[IRCC Raises Inadmissibility, Status Restoration and IEC Fees on December 1, 2026](https://immigration.ca/ircc-fee-increase-december-2026/)December 3, 2026
+  * [![Toronto's skyline looking north from Lake Ontario, with the CN Tower and SkyDome prominent in the foreground](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2025/07/Toronto-Skyline-40x40.jpg)](https://immigration.ca/ontario-issues-2972-invitations-first-ontario-workforce-priority-stream-draws/)
+[Ontario Issues 2,972 Invitations in First Ontario Workforce Priority Stream Draws](https://immigration.ca/ontario-issues-2972-invitations-first-ontario-workforce-priority-stream-draws/)December 3, 2026
   * [![Canada Remains Attractive to International Students Despite Study Permit Cap](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2024/09/Canada-Remains-Attractive-to-International-Students-Despite-Study-Permit-Cap-40x40.jpg)](https://immigration.ca/canada-announces-2027-international-student-cap-and-provincial-study-permit-allocations/)
 [Canada Announces 2027 International Student Cap And Provincial Study Permit Allocations](https://immigration.ca/canada-announces-2027-international-student-cap-and-provincial-study-permit-allocations/)December 2, 2026
   * [![](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2025/10/Newfoundland-40x40.jpg)](https://immigration.ca/newfoundland-and-labrador-issues-38-invitations-december-1-2026/)
@@ -458,10 +450,6 @@ Latest News
 [Canada Plans To Extend Foreign Home Buyer Ban Until 2029 – What It Means For Immigrants And New Citizens](https://immigration.ca/canada-plans-to-extend-foreign-home-buyer-ban-until-2029-what-it-means-for-immigrants-and-new-citizens/)December 1, 2026
   * [![Find Out Which Sectors Have Most Canada Job Vacancies](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2024/06/Find-Out-Which-Sectors-Have-Most-Canada-Job-Vacancies-40x40.jpg)](https://immigration.ca/canada-job-vacancies-jump-7-3-as-demand-rises-in-retail-manufacturing-and-hospitality/)
 [Canada Job Vacancies Jump 7.3% As Demand Rises In Retail, Manufacturing And Hospitality](https://immigration.ca/canada-job-vacancies-jump-7-3-as-demand-rises-in-retail-manufacturing-and-hospitality/)November 27, 2026
-  * [![](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2025/10/Newfoundland-40x40.jpg)](https://immigration.ca/newfoundland-and-labrador-issues-57-invitations-november-26-2026/)
-[Newfoundland and Labrador Issues 57 Invitations in November 26 Draw](https://immigration.ca/newfoundland-and-labrador-issues-57-invitations-november-26-2026/)November 27, 2026
-  * [![British Columbia Issues 88 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2024/04/British-Columbia-Issues-88-Canada-Immigration-Invitations-In-New-PNP-Draw-40x40.jpg)](https://immigration.ca/british-columbia-invites-784-high-economic-impact-workers-bc-pnp-november-26-2026/)
-[British Columbia Invites 784 High Economic Impact Workers In Largest BC PNP Innovate Draw Of 2026](https://immigration.ca/british-columbia-invites-784-high-economic-impact-workers-bc-pnp-november-26-2026/)November 27, 2026
 
 
 [![Find out if you qualify for Canadian citizenship by descent](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2026/11/c3-sidebar-w1-autumn.webp)](https://immigration.ca/canadian-citizenship-by-descent-calculator/?utm_source=immigration.ca&utm_medium=sidebar&utm_campaign=c3_sidebar&utm_content=sidebar-w1-autumn)[![Canadian roots? Find out if you qualify for citizenship by descent](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2026/11/c3-sidebar-w2-autumn.webp)](https://immigration.ca/canadian-citizenship-by-descent-calculator/?utm_source=immigration.ca&utm_medium=sidebar&utm_campaign=c3_sidebar&utm_content=sidebar-w2-autumn)[![Canadian citizenship can run in the family - find out if you qualify](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-a94f802/immigration.ca/wp-content/uploads/2026/11/c3-sidebar-w3-autumn.webp)](https://immigration.ca/canadian-citizenship-by-descent-calculator/?utm_source=immigration.ca&utm_medium=sidebar&utm_campaign=c3_sidebar&utm_content=sidebar-w3-autumn)
@@ -491,4 +479,4 @@ Colin Singer, Managing Partner is an experienced authority on all aspects of Can
 
 [ Linkedin ](https://www.linkedin.com/company/immigration-ca?trk=cws-cpw-coname-0-0) [ Facebook ](https://www.facebook.com/immigrationca/?fref=nf) [ Instagram ](https://www.instagram.com/immigrationca/) [ Youtube ](https://www.youtube.com/channel/UCVFZoaRpiDQb2WL2Z6Fp9Og) [ Twitter ](https://twitter.com/immigrationca) [ Podcast ](https://www.podcast.immigration.ca/)
 [Go to Top](https://immigration.ca/alberta-immigration/<#>)
-![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=6fce0fc1-1db3-4e6a-a72b-8b3b52cd4ed4&bo=1&sid=75519a70ee9e11f189a4bb6b35dad3f9&vid=7551ff60ee9e11f1885c837907bf1acb&vids=1&msclkid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1080&sh=600&sc=24&tl=Alberta%20Immigration%202026%3A%20AAIP%20Streams,%20EOI%20Fee%20%26%20Draws&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&r=&lt=783&evt=pageLoad&sv=2&cdb=AQAQ&rn=408732)![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=6fce0fc1-1db3-4e6a-a72b-8b3b52cd4ed4&bo=2&sid=75519a70ee9e11f189a4bb6b35dad3f9&vid=7551ff60ee9e11f1885c837907bf1acb&vids=0&msclkid=N&tpp=1&ea=debug_test&en=Y&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&sw=1080&sh=600&sc=24&evt=custom&cdb=AQAQ&rn=984281)
+![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=f6efc81c-97ed-4683-8b8e-460ba6c9b6c3&bo=1&sid=c9481260ef8311f180f53d316277af8b&vid=c9484530ef8311f1b190a13c7793e8c4&vids=1&msclkid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1080&sh=600&sc=24&tl=Alberta%20Immigration%202027%3A%20AAIP%20Streams,%20EOI%20Fee%20%26%20Draws&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&r=&lt=965&evt=pageLoad&sv=2&cdb=AQAQ&rn=225221)![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=f6efc81c-97ed-4683-8b8e-460ba6c9b6c3&bo=2&sid=c9481260ef8311f180f53d316277af8b&vid=c9484530ef8311f1b190a13c7793e8c4&vids=0&msclkid=N&tpp=1&ea=debug_test&en=Y&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&sw=1080&sh=600&sc=24&evt=custom&cdb=AQAQ&rn=847434)
