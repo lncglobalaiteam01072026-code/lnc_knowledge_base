@@ -2,10 +2,10 @@
 access_level: internal
 article_count: 10
 chunk_strategy: standard
-content_hash: ffed22261623952b
+content_hash: 1629860c5f64bf11
 file_role: express_entry_news
 lang: en
-last_updated: '2026-11-03'
+last_updated: '2026-12-04'
 priority_weight: 0.7
 program: CICNEWS
 retrieval_strategy: direct
@@ -17,8 +17,68 @@ version: '1.0'
 
 # CIC News â€” Express Entry
 
-**Crawled:** 2026-11-03  
+**Crawled:** 2026-12-04  
 **Source:** https://www.cicnews.com/category/express-entry/feed/
+
+---
+
+## Canada invites 600 STEM workers to apply for permanent residence through Express Entry
+
+**Date:** Thu, 26 Nov 2026 15:13:17 +0000  
+**Link:** https://www.cicnews.com/2026/11/canada-invites-600-stem-workers-to-apply-for-permanent-residence-through-express-entry-1182888.html
+
+Canada’s immigration department has held another round of Express Entry selections under the revised Comprehensive Ranking System (CRS), which came into effect on Nov. 3, 2026. The immigration department issued 600 Invitations to Apply (ITAs) on Nov. 26 in a draw for candidates in STEM occupations. To be considered in this draw, candidates needed to [&#8230;]
+The post Canada invites 600 STEM workers to apply for permanent residence through Express Entry first appeared on CIC News.
+
+---
+
+## Canada invites 6,000 francophones to apply for permanent residence
+
+**Date:** Wed, 25 Nov 2026 19:05:51 +0000  
+**Link:** https://www.cicnews.com/2026/11/canada-invites-6000-francophones-to-apply-for-permanent-residence-1182792.html
+
+Canada conducted its second Express Entry selection round under the revised Comprehensive Ranking System (CRS) on Nov. 25, issuing 6,000 invitations to apply (ITAs) to candidates with French-language abilities. To be considered in this draw, candidates needed to have: A minimum CRS score of 401; and Created an Express Entry candidate profile before 9:59:55 p.m. [&#8230;]
+The post Canada invites 6,000 francophones to apply for permanent residence first appeared on CIC News.
+
+---
+
+## Canada publishes breakdown of CRS scores following high-wage changes
+
+**Date:** Mon, 23 Nov 2026 21:52:59 +0000  
+**Link:** https://www.cicnews.com/2026/11/canada-publishes-breakdown-of-crs-scores-following-high-wage-changes-1182782.html
+
+The number of Express Entry candidates with Comprehensive Ranking System (CRS) scores above 500 more than doubled after changes rewarding high-wage occupations took effect on Nov. 3. According to the latest available data from Immigration, Refugees and Citizenship Canada (IRCC), 45,822 candidates had scores above 500 as of Nov. 22, up from 21,322 on Oct. [&#8230;]
+The post Canada publishes breakdown of CRS scores following high-wage changes first appeared on CIC News.
+
+---
+
+## Canada resumes inviting workers for permanent residence through Express Entry
+
+**Date:** Mon, 23 Nov 2026 17:28:18 +0000  
+**Link:** https://www.cicnews.com/2026/11/canada-resumes-inviting-workers-for-permanent-residence-through-express-entry-1182015.html
+
+Canada&#8217;s immigration department issued 1,999 invitations to apply (ITAs) to provincial nominees on Nov. 23, marking the first Express Entry draw since changes to the Comprehensive Ranking System (CRS) took effect on Nov. 3. To be considered in this draw, candidates needed to have: A minimum CRS score of 673; and Created an Express Entry [&#8230;]
+The post Canada resumes inviting workers for permanent residence through Express Entry first appeared on CIC News.
+
+---
+
+## Canada broadens qualifying work experience for university professors and lecturers under Express Entry
+
+**Date:** Wed, 18 Nov 2026 21:27:10 +0000  
+**Link:** https://www.cicnews.com/2026/11/canada-broadens-qualifying-work-experience-for-university-professors-and-lecturers-under-express-entry-1182653.html
+
+Immigration, Refugees and Citizenship Canada (IRCC) has begun recognizing non-wage pay for university professors and lecturers under Express Entry, in a change that took effect by way of temporary public policy on Nov. 17, 2026. University professors and lecturers (NOC 41200) paid by a Canadian entity through stipends, grants, bursaries, or scholarships may now count [&#8230;]
+The post Canada broadens qualifying work experience for university professors and lecturers under Express Entry first appeared on CIC News.
+
+---
+
+## CanadaVisa releases high-wage CRS calculator
+
+**Date:** Wed, 04 Nov 2026 22:22:13 +0000  
+**Link:** https://www.cicnews.com/2026/11/canadavisa-releases-high-wage-crs-calculator-1182146.html
+
+CanadaVisa has released an online calculator, allowing Express Entry candidates to see their scores following the recent high-wage changes to the Comprehensive Ranking System (CRS). The calculator is available for free through CanadaVisa+ (CV+), which allows users to create a profile and check their score using a web browser on mobile, desktop, or tablet. See [&#8230;]
+The post CanadaVisa releases high-wage CRS calculator first appeared on CIC News.
 
 ---
 
@@ -59,65 +119,5 @@ The post Canada invites 5,000 francophones to apply for permanent residence firs
 
 Immigration, Refugees and Citizenship Canada (IRCC) has issued more invitations to apply (ITA) for permanent residence through the Express Entry system. The immigration department issued 792 ITAs in a draw for Express Entry candidates with a provincial nomination. To be considered in this draw, candidates needed to have: A minimum Comprehensive Ranking System (CRS) score [&#8230;]
 The post Canada selects 792 provincial nominees to pursue permanent residence first appeared on CIC News.
-
----
-
-## Three case studies show how the new high-wage points will affect CRS scores for Express Entry candidates in Canada
-
-**Date:** Fri, 23 Oct 2026 20:54:48 +0000  
-**Link:** https://www.cicnews.com/2026/10/three-case-studies-show-how-the-new-high-wage-points-will-affect-crs-scores-for-express-entry-candidates-in-canada-1081754.html
-
-Effective November 3, 2026, Express Entry candidates will compete for permanent residence under a new version of the Comprehensive Ranking System (CRS), which will award them the higher of Up to 150* points for Canadian work experience; or Up to 100 points for a high-wage job offer. The points awarded for Canadian work experience will [&#8230;]
-The post Three case studies show how the new high-wage points will affect CRS scores for Express Entry candidates in Canada first appeared on CIC News.
-
----
-
-## Canada releases updated breakdown of Express Entry candidate scores
-
-**Date:** Fri, 16 Oct 2026 21:08:32 +0000  
-**Link:** https://www.cicnews.com/2026/10/canada-releases-updated-breakdown-of-express-entry-candidate-scores-1081546.html
-
-The Express Entry pool saw a modest increase of just 448 candidate profiles between Sept. 27 and Oct. 12, driven largely by growth in the 471–500 CRS score range, according to the latest figures published by Canada’s immigration department on Oct. 13. At the same time, the number of profiles in the pool’s highest-scoring brackets [&#8230;]
-The post Canada releases updated breakdown of Express Entry candidate scores first appeared on CIC News.
-
----
-
-## Canada boosts CRS points for Express Entry candidates with high-wage job offers, drops LMIA requirement
-
-**Date:** Fri, 16 Oct 2026 15:38:20 +0000  
-**Link:** https://www.cicnews.com/2026/10/2026-express-entry-reforms-1081487.html
-
-Canada will boost priority for permanent residence selection for workers with job offers or eligible Canadian work experience in 186 higher-paying occupations, and will not require Labour Market Impact Assessments (LMIAs) for the job offers to qualify. Starting Nov. 3, 2026, additional points under the Comprehensive Ranking System (CRS) will be awarded to Express Entry [&#8230;]
-The post Canada boosts CRS points for Express Entry candidates with high-wage job offers, drops LMIA requirement first appeared on CIC News.
-
----
-
-## Canada invites 5,000 French-speaking workers to apply for permanent residence
-
-**Date:** Fri, 16 Oct 2026 13:50:05 +0000  
-**Link:** https://www.cicnews.com/2026/10/canada-invites-5000-french-speaking-workers-to-apply-for-permanent-residence-1081461.html
-
-Immigration, Refugees and Citizenship Canada (IRCC) has issued more invitations to apply (ITA) for permanent residence through the Express Entry system. The immigration department issued 5,000 ITAs in a draw for candidates with French-language proficiency. To be considered in this draw, candidates needed to have: A minimum Comprehensive Ranking System (CRS) score of 435; and Created [&#8230;]
-The post Canada invites 5,000 French-speaking workers to apply for permanent residence first appeared on CIC News.
-
----
-
-## Canada invites 2,500 CEC candidates to apply for permanent residence
-
-**Date:** Thu, 15 Oct 2026 14:58:40 +0000  
-**Link:** https://www.cicnews.com/2026/10/canada-invites-2500-cec-candidates-to-apply-for-permanent-residence-1081344.html
-
-Immigration, Refugees and Citizenship Canada (IRCC) has issued more invitations to apply (ITA) through the Express Entry system. The immigration department issued 2,500 ITAs in a draw for Canadian Experience Class candidates. To be considered in this draw, candidates needed to have: A minimum Comprehensive Ranking System (CRS) score of 519; and Created an Express Entry candidate [&#8230;]
-The post Canada invites 2,500 CEC candidates to apply for permanent residence first appeared on CIC News.
-
----
-
-## Canada invites 752 provincial nominees to apply for permanent residence
-
-**Date:** Tue, 13 Oct 2026 15:29:43 +0000  
-**Link:** https://www.cicnews.com/2026/10/canada-invites-752-provincial-nominees-to-apply-for-permanent-residence-1081246.html
-
-Immigration, Refugees and Citizenship Canada (IRCC) has issued more invitations to apply (ITA) through the Express Entry system. The immigration department issued 752 ITAs in a draw for Express Entry candidates with a provincial nomination. To be considered in this draw, candidates needed to have: A minimum Comprehensive Ranking System (CRS) score of 772; and Created [&#8230;]
-The post Canada invites 752 provincial nominees to apply for permanent residence first appeared on CIC News.
 
 ---
