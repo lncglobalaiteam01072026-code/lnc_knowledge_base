@@ -4,7 +4,7 @@ chunk_strategy: standard
 content_hash: f65097576e0c4d70
 file_role: pnp_processing_times
 lang: en
-last_updated: '2026-12-01'
+last_updated: '2026-12-05'
 priority_weight: 1
 program: IRCC
 retrieval_strategy: direct
