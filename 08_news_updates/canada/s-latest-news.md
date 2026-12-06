@@ -1,12 +1,12 @@
 ---
 access_level: internal
 chunk_strategy: standard
-content_hash: e3dac3ce48e26af8
+content_hash: 0a27cb9585c8ec77
 country: CA
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-12-05'
+last_updated: '2026-12-06'
 priority_weight: 0.8
 program: NEWS
 retrieval_strategy: direct
@@ -16,15 +16,15 @@ topic: immigration_news
 version: '1.0'
 ---
 
+[![Alberta Targets Healthcare Skilled Workers With 41 Canada Immigration Invitations](https://immigration.ca/wp-content/uploads/2024/08/Alberta-Targets-Healthcare-Skilled-Workers-With-41-Canada-Immigration-Invitations-300x169.jpg)](https://immigration.ca/alberta-issues-917-invitations-two-aaip-draws-november-december-2026/)
+![Colin Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
+###  [ Alberta Issues 917 Invitations in Two AAIP Draws as Province Meets Its 2026 Allocation ](https://immigration.ca/alberta-issues-917-invitations-two-aaip-draws-november-december-2026/)
+[ Read More » ](https://immigration.ca/alberta-issues-917-invitations-two-aaip-draws-november-december-2026/)
+Colin Singer  December 5, 2026 
 [![Manitoba Issues 234 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/wp-content/uploads/2024/10/Manitoba-Issues-234-Canada-Immigration-Invitations-In-New-PNP-Draw-300x157.jpg)](https://immigration.ca/manitoba-issues-1229-letters-of-advice-to-apply-mpnp-draw-285-december-3-2026/)
 ![Colin Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
 ###  [ Manitoba Issues 1,229 Letters of Advice to Apply in MPNP Draw #285 ](https://immigration.ca/manitoba-issues-1229-letters-of-advice-to-apply-mpnp-draw-285-december-3-2026/)
 [ Read More » ](https://immigration.ca/manitoba-issues-1229-letters-of-advice-to-apply-mpnp-draw-285-december-3-2026/)
-Colin Singer  December 4, 2026 
-[![British Columbia Issues 88 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/wp-content/uploads/2024/04/British-Columbia-Issues-88-Canada-Immigration-Invitations-In-New-PNP-Draw-300x169.jpg)](https://immigration.ca/british-columbia-invites-care-construction-workers-bc-pnp-draw-december-3-2026/)
-![Colin Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
-###  [ British Columbia Invites 358 Care And Construction Workers In December 3 BC PNP Draw ](https://immigration.ca/british-columbia-invites-care-construction-workers-bc-pnp-draw-december-3-2026/)
-[ Read More » ](https://immigration.ca/british-columbia-invites-care-construction-workers-bc-pnp-draw-december-3-2026/)
 Colin Singer  December 4, 2026 
 ###  [ Livestream Video: Latest News in World of Canadian Immigration Analyzed ](https://immigration.ca/livestream-video-latest-news-world-canadian-immigration-analyzed/)
 Immigration.ca’s first livestream sees Canadian Immigration Lawyer and Managing Partner Colin Singer bring you up to date with the latest developments in the world of
@@ -66,6 +66,8 @@ Colin R. Singer  March 26, 2018
 Discover Canada’s latest Express Entry draw, which issued 4,500 Invitations to Apply (ITAs) in the French language proficiency category.
 [ Read More » ](https://immigration.ca/canada-issues-4500-invitations-to-french-speakers-in-latest-express-entry-draw/)
 Melissa Gosselin  March 6, 2025 
+[![Alberta Targets Healthcare Skilled Workers With 41 Canada Immigration Invitations](https://immigration.ca/wp-content/uploads/2024/08/Alberta-Targets-Healthcare-Skilled-Workers-With-41-Canada-Immigration-Invitations-40x40.jpg)](https://immigration.ca/alberta-issues-917-invitations-two-aaip-draws-november-december-2026/)
+[Alberta Issues 917 Invitations in Two AAIP Draws as Province Meets Its 2026 Allocation](https://immigration.ca/alberta-issues-917-invitations-two-aaip-draws-november-december-2026/)December 5, 2026
 [![Manitoba Issues 234 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/wp-content/uploads/2024/10/Manitoba-Issues-234-Canada-Immigration-Invitations-In-New-PNP-Draw-40x40.jpg)](https://immigration.ca/manitoba-issues-1229-letters-of-advice-to-apply-mpnp-draw-285-december-3-2026/)
 [Manitoba Issues 1,229 Letters of Advice to Apply in MPNP Draw #285](https://immigration.ca/manitoba-issues-1229-letters-of-advice-to-apply-mpnp-draw-285-december-3-2026/)December 4, 2026
 [![British Columbia Issues 88 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/wp-content/uploads/2024/04/British-Columbia-Issues-88-Canada-Immigration-Invitations-In-New-PNP-Draw-40x40.jpg)](https://immigration.ca/british-columbia-invites-care-construction-workers-bc-pnp-draw-december-3-2026/)
@@ -76,5 +78,3 @@ Melissa Gosselin  March 6, 2025
 [Ontario Issues 2,972 Invitations in First Ontario Workforce Priority Stream Draws](https://immigration.ca/ontario-issues-2972-invitations-first-ontario-workforce-priority-stream-draws/)December 3, 2026
 [![Canada Remains Attractive to International Students Despite Study Permit Cap](https://immigration.ca/wp-content/uploads/2024/09/Canada-Remains-Attractive-to-International-Students-Despite-Study-Permit-Cap-40x40.jpg)](https://immigration.ca/canada-announces-2027-international-student-cap-and-provincial-study-permit-allocations/)
 [Canada Announces 2027 International Student Cap And Provincial Study Permit Allocations](https://immigration.ca/canada-announces-2027-international-student-cap-and-provincial-study-permit-allocations/)December 2, 2026
-[![](https://immigration.ca/wp-content/uploads/2025/10/Newfoundland-40x40.jpg)](https://immigration.ca/newfoundland-and-labrador-issues-38-invitations-december-1-2026/)
-[Newfoundland and Labrador Issues 38 Invitations in December 1 Draw](https://immigration.ca/newfoundland-and-labrador-issues-38-invitations-december-1-2026/)December 2, 2026

@@ -3766,3 +3766,6 @@
 {"run_id": "2026-12-05T10:26Z_ircc_processing_times", "source_id": "ircc_processing_times", "status": "ok", "changed": true, "duration_s": 1.1, "timestamp": "2026-12-05T10:26:43.127036+00:00"}
 {"run_id": "2026-12-05T10:26Z_ircc_pnp_approvals", "source_id": "ircc_pnp_approvals", "status": "ok", "changed": false, "duration_s": 2.5, "timestamp": "2026-12-05T10:26:44.824942+00:00"}
 {"run_id": "2026-12-05T10:26Z_ircc_ee_pnp_link", "source_id": "ircc_ee_pnp_link", "status": "ok", "changed": true, "duration_s": 3.1, "timestamp": "2026-12-05T10:26:47.905827+00:00"}
+{"run_id": "2026-12-06T08:29Z_daily", "source_id": "immigration_ca_aaip", "status": "ok", "changed": true, "duration_s": 5.5, "timestamp": "2026-12-06T08:29:19.396139+00:00"}
+{"run_id": "2026-12-06T08:29Z_daily", "source_id": "immigration_ca_bcpnp", "status": "ok", "changed": true, "duration_s": 5.4, "timestamp": "2026-12-06T08:29:19.396139+00:00"}
+{"run_id": "2026-12-06T08:29Z_daily", "source_id": "immigration_ca_news_canada", "status": "ok", "changed": true, "duration_s": 5.8, "timestamp": "2026-12-06T08:29:19.396139+00:00"}
