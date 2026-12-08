@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: e95f260bc8e05af9
+content_hash: 4ade28b1cf0630b6
 file_role: immigration_ca_overview
 lang: en
-last_updated: '2026-12-07'
+last_updated: '2026-12-08'
 priority_weight: 0.7
 program: BCPNP
 province: BC
@@ -471,4 +471,4 @@ Colin Singer, Managing Partner is an experienced authority on all aspects of Can
 
 [ Linkedin ](https://www.linkedin.com/company/immigration-ca?trk=cws-cpw-coname-0-0) [ Facebook ](https://www.facebook.com/immigrationca/?fref=nf) [ Instagram ](https://www.instagram.com/immigrationca/) [ Youtube ](https://www.youtube.com/channel/UCVFZoaRpiDQb2WL2Z6Fp9Og) [ Twitter ](https://twitter.com/immigrationca) [ Podcast ](https://www.podcast.immigration.ca/)
 [Go to Top](https://immigration.ca/british-columbia-immigration/<#>)
-![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=71e2c08b-e186-49fd-b05b-8ca353cd3e68&bo=1&sid=989505e0f21f11f19ffa09880866d797&vid=98962da0f21f11f19b162bd377159274&vids=1&msclkid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1080&sh=600&sc=24&tl=British%20Columbia%20Immigration%202026%3A%20BC%20PNP%20Guide%20%26%20Draws&p=https%3A%2F%2Fimmigration.ca%2Fbritish-columbia-immigration%2F&r=&lt=641&evt=pageLoad&sv=2&cdb=AQAQ&rn=586045)![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=71e2c08b-e186-49fd-b05b-8ca353cd3e68&bo=2&sid=989505e0f21f11f19ffa09880866d797&vid=98962da0f21f11f19b162bd377159274&vids=0&msclkid=N&tpp=1&ea=debug_test&en=Y&p=https%3A%2F%2Fimmigration.ca%2Fbritish-columbia-immigration%2F&sw=1080&sh=600&sc=24&evt=custom&cdb=AQAQ&rn=834343)
+![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=6d843a8b-35fe-4c7c-8729-0867d3d994cb&bo=1&sid=587089d0f2fb11f1944743d338a2729f&vid=5870ca60f2fb11f1affeef1a998b0878&vids=1&msclkid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1080&sh=600&sc=24&tl=British%20Columbia%20Immigration%202026%3A%20BC%20PNP%20Guide%20%26%20Draws&p=https%3A%2F%2Fimmigration.ca%2Fbritish-columbia-immigration%2F&r=&lt=841&evt=pageLoad&sv=2&cdb=AQAQ&rn=274222)![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=6d843a8b-35fe-4c7c-8729-0867d3d994cb&bo=2&sid=587089d0f2fb11f1944743d338a2729f&vid=5870ca60f2fb11f1affeef1a998b0878&vids=0&msclkid=N&tpp=1&ea=debug_test&en=Y&p=https%3A%2F%2Fimmigration.ca%2Fbritish-columbia-immigration%2F&sw=1080&sh=600&sc=24&evt=custom&cdb=AQAQ&rn=564156)
