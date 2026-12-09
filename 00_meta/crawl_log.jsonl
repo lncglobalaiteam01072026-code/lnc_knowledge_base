@@ -3779,3 +3779,6 @@
 {"run_id": "2026-12-08T11:34Z_daily", "source_id": "immigration_ca_aaip", "status": "ok", "changed": true, "duration_s": 6.4, "timestamp": "2026-12-08T11:34:33.130283+00:00"}
 {"run_id": "2026-12-08T11:34Z_daily", "source_id": "immigration_ca_bcpnp", "status": "ok", "changed": true, "duration_s": 6.4, "timestamp": "2026-12-08T11:34:33.130283+00:00"}
 {"run_id": "2026-12-08T11:34Z_daily", "source_id": "immigration_ca_news_canada", "status": "ok", "changed": true, "duration_s": 7.2, "timestamp": "2026-12-08T11:34:33.130283+00:00"}
+{"run_id": "2026-12-09T12:17Z_daily", "source_id": "immigration_ca_aaip", "status": "ok", "changed": true, "duration_s": 6.7, "timestamp": "2026-12-09T12:17:00.590673+00:00"}
+{"run_id": "2026-12-09T12:17Z_daily", "source_id": "immigration_ca_bcpnp", "status": "ok", "changed": true, "duration_s": 6.0, "timestamp": "2026-12-09T12:17:00.590673+00:00"}
+{"run_id": "2026-12-09T12:17Z_daily", "source_id": "immigration_ca_news_canada", "status": "ok", "changed": true, "duration_s": 7.2, "timestamp": "2026-12-09T12:17:00.590673+00:00"}

@@ -1,12 +1,12 @@
 ---
 access_level: internal
 chunk_strategy: standard
-content_hash: 1f2a4268c26385a8
+content_hash: 4b500acf69764471
 country: CA
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-12-08'
+last_updated: '2026-12-09'
 priority_weight: 0.8
 program: NEWS
 retrieval_strategy: direct
@@ -16,16 +16,16 @@ topic: immigration_news
 version: '1.0'
 ---
 
-[![Simple Steps to Apply for an Open Work Permit in Canada](https://immigration.ca/wp-content/uploads/2015/07/Simple-Steps-to-Apply-for-an-Open-Work-Permit-in-Canada-300x169.jpg)](https://immigration.ca/canada-work-permit-deadline-approaches-under-tr-to-pr-pathway/)
+[![Sign Up for French Language Classes](https://immigration.ca/wp-content/uploads/2024/10/Sign-Up-for-French-Language-Classes-300x157.jpg)](https://immigration.ca/new-brunswick-tightens-residency-requirements-for-french-speaking-immigration-candidates/)
 ![Colin R. Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
-###  [ Canada Work Permit Deadline Approaches Under TR-To-PR Pathway ](https://immigration.ca/canada-work-permit-deadline-approaches-under-tr-to-pr-pathway/)
-[ Read More » ](https://immigration.ca/canada-work-permit-deadline-approaches-under-tr-to-pr-pathway/)
-Colin R. Singer  December 7, 2026 
-[![Out Of Status Toronto Construction Workers Can Continue To Apply For Permanent Residency](https://immigration.ca/wp-content/uploads/2024/07/Out-Of-Status-Toronto-Construction-Workers-Can-Continue-To-Apply-For-Permanent-Residency-300x169.jpg)](https://immigration.ca/canada-unemployment-falls-to-6-4-as-construction-jobs-increase-in-november-2026/)
-![Colin R. Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
-###  [ Canada Unemployment Falls To 6.4% As Construction Jobs Increase In November 2026 ](https://immigration.ca/canada-unemployment-falls-to-6-4-as-construction-jobs-increase-in-november-2026/)
-[ Read More » ](https://immigration.ca/canada-unemployment-falls-to-6-4-as-construction-jobs-increase-in-november-2026/)
-Colin R. Singer  December 7, 2026 
+###  [ New Brunswick Tightens Residency Requirements For French-Speaking Immigration Candidates ](https://immigration.ca/new-brunswick-tightens-residency-requirements-for-french-speaking-immigration-candidates/)
+[ Read More » ](https://immigration.ca/new-brunswick-tightens-residency-requirements-for-french-speaking-immigration-candidates/)
+Colin R. Singer  December 8, 2026 
+[![](https://immigration.ca/wp-content/uploads/2025/10/Newfoundland-300x157.jpg)](https://immigration.ca/newfoundland-and-labrador-issues-34-invitations-december-7-2026/)
+![Colin Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
+###  [ Newfoundland and Labrador Issues 34 Invitations in December 7 Draw ](https://immigration.ca/newfoundland-and-labrador-issues-34-invitations-december-7-2026/)
+[ Read More » ](https://immigration.ca/newfoundland-and-labrador-issues-34-invitations-december-7-2026/)
+Colin Singer  December 8, 2026 
 ###  [ Livestream Video: Latest News in World of Canadian Immigration Analyzed ](https://immigration.ca/livestream-video-latest-news-world-canadian-immigration-analyzed/)
 Immigration.ca’s first livestream sees Canadian Immigration Lawyer and Managing Partner Colin Singer bring you up to date with the latest developments in the world of
 [ Read More » ](https://immigration.ca/livestream-video-latest-news-world-canadian-immigration-analyzed/)
@@ -66,15 +66,15 @@ Colin R. Singer  March 26, 2018
 Discover Canada’s latest Express Entry draw, which issued 4,500 Invitations to Apply (ITAs) in the French language proficiency category.
 [ Read More » ](https://immigration.ca/canada-issues-4500-invitations-to-french-speakers-in-latest-express-entry-draw/)
 Melissa Gosselin  March 6, 2025 
+[![Sign Up for French Language Classes](https://immigration.ca/wp-content/uploads/2024/10/Sign-Up-for-French-Language-Classes-40x40.jpg)](https://immigration.ca/new-brunswick-tightens-residency-requirements-for-french-speaking-immigration-candidates/)
+[New Brunswick Tightens Residency Requirements For French-Speaking Immigration Candidates](https://immigration.ca/new-brunswick-tightens-residency-requirements-for-french-speaking-immigration-candidates/)December 8, 2026
+[![](https://immigration.ca/wp-content/uploads/2025/10/Newfoundland-40x40.jpg)](https://immigration.ca/newfoundland-and-labrador-issues-34-invitations-december-7-2026/)
+[Newfoundland and Labrador Issues 34 Invitations in December 7 Draw](https://immigration.ca/newfoundland-and-labrador-issues-34-invitations-december-7-2026/)December 8, 2026
+[![Canada Express Entry Draw Issues 964 ITAs for Provincial Nominee Program](https://immigration.ca/wp-content/uploads/2024/07/Canada-Express-Entry-Draw-Issues-964-ITAs-for-Provincial-Nominee-Program-40x40.jpg)](https://immigration.ca/canada-invites-717-provincial-nominees-express-entry-crs-688-december-7-2026/)
+[Canada Invites 717 Provincial Nominees in December 7 Express Entry Draw](https://immigration.ca/canada-invites-717-provincial-nominees-express-entry-crs-688-december-7-2026/)December 8, 2026
 [![Simple Steps to Apply for an Open Work Permit in Canada](https://immigration.ca/wp-content/uploads/2015/07/Simple-Steps-to-Apply-for-an-Open-Work-Permit-in-Canada-40x40.jpg)](https://immigration.ca/canada-work-permit-deadline-approaches-under-tr-to-pr-pathway/)
 [Canada Work Permit Deadline Approaches Under TR-To-PR Pathway](https://immigration.ca/canada-work-permit-deadline-approaches-under-tr-to-pr-pathway/)December 7, 2026
 [![Out Of Status Toronto Construction Workers Can Continue To Apply For Permanent Residency](https://immigration.ca/wp-content/uploads/2024/07/Out-Of-Status-Toronto-Construction-Workers-Can-Continue-To-Apply-For-Permanent-Residency-40x40.jpg)](https://immigration.ca/canada-unemployment-falls-to-6-4-as-construction-jobs-increase-in-november-2026/)
 [Canada Unemployment Falls To 6.4% As Construction Jobs Increase In November 2026](https://immigration.ca/canada-unemployment-falls-to-6-4-as-construction-jobs-increase-in-november-2026/)December 7, 2026
 [![Alberta Targets Healthcare Skilled Workers With 41 Canada Immigration Invitations](https://immigration.ca/wp-content/uploads/2024/08/Alberta-Targets-Healthcare-Skilled-Workers-With-41-Canada-Immigration-Invitations-40x40.jpg)](https://immigration.ca/alberta-issues-917-invitations-two-aaip-draws-november-december-2026/)
 [Alberta Issues 917 Invitations in Two AAIP Draws as Province Meets Its 2026 Allocation](https://immigration.ca/alberta-issues-917-invitations-two-aaip-draws-november-december-2026/)December 5, 2026
-[![Manitoba Issues 234 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/wp-content/uploads/2024/10/Manitoba-Issues-234-Canada-Immigration-Invitations-In-New-PNP-Draw-40x40.jpg)](https://immigration.ca/manitoba-issues-1229-letters-of-advice-to-apply-mpnp-draw-285-december-3-2026/)
-[Manitoba Issues 1,229 Letters of Advice to Apply in MPNP Draw #285](https://immigration.ca/manitoba-issues-1229-letters-of-advice-to-apply-mpnp-draw-285-december-3-2026/)December 4, 2026
-[![British Columbia Issues 88 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/wp-content/uploads/2024/04/British-Columbia-Issues-88-Canada-Immigration-Invitations-In-New-PNP-Draw-40x40.jpg)](https://immigration.ca/british-columbia-invites-care-construction-workers-bc-pnp-draw-december-3-2026/)
-[British Columbia Invites 358 Care And Construction Workers In December 3 BC PNP Draw](https://immigration.ca/british-columbia-invites-care-construction-workers-bc-pnp-draw-december-3-2026/)December 4, 2026
-[![Newfoundland & Labrador Drops All Provincial Canada Immigration Fees](https://immigration.ca/wp-content/uploads/2022/04/Fees_345498706-scaled-40x40.jpeg)](https://immigration.ca/ircc-fee-increase-december-2026/)
-[IRCC Raises Inadmissibility, Status Restoration and IEC Fees on December 1, 2026](https://immigration.ca/ircc-fee-increase-december-2026/)December 3, 2026
