@@ -1,12 +1,12 @@
 ---
 access_level: internal
 chunk_strategy: standard
-content_hash: a36c2fd39d2511e4
+content_hash: 1e113bdf8c2c6d5b
 country: CA
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-12-10'
+last_updated: '2026-12-11'
 priority_weight: 0.8
 program: NEWS
 retrieval_strategy: direct
@@ -16,16 +16,16 @@ topic: immigration_news
 version: '1.0'
 ---
 
-[![](https://immigration.ca/wp-content/uploads/2026/02/Express-Entry-Canadian-Experience-Class-300x169.jpg)](https://immigration.ca/canada-invites-6000-canadian-experience-class-express-entry-crs-550-december-9-2026/)
-![Colin Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
-###  [ Canada Invites 6,000 Canadian Experience Class Candidates in December 9 Express Entry Draw ](https://immigration.ca/canada-invites-6000-canadian-experience-class-express-entry-crs-550-december-9-2026/)
-[ Read More » ](https://immigration.ca/canada-invites-6000-canadian-experience-class-express-entry-crs-550-december-9-2026/)
-Colin Singer  December 10, 2026 
-[![](https://immigration.ca/wp-content/uploads/2026/12/Worker-car-automative-factory-300x169.jpg)](https://immigration.ca/alberta-reaches-2026-immigration-nomination-limit-as-candidates-await-2027-allocations/)
+[![Canadian Employers Increased Reliance on Temporary Foreign Workers in 2023](https://immigration.ca/wp-content/uploads/2024/04/Canadian-Employers-Increased-Reliance-on-Temporary-Foreign-Workers-in-2023-300x169.jpg)](https://immigration.ca/canada-removes-job-match-recruitment-requirement-for-employers-hiring-temporary-foreign-workers/)
 ![Colin R. Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
-###  [ Alberta Reaches 2026 Immigration Nomination Limit As Candidates Await 2027 Allocations ](https://immigration.ca/alberta-reaches-2026-immigration-nomination-limit-as-candidates-await-2027-allocations/)
-[ Read More » ](https://immigration.ca/alberta-reaches-2026-immigration-nomination-limit-as-candidates-await-2027-allocations/)
-Colin R. Singer  December 9, 2026 
+###  [ Canada Removes Job Match Recruitment Requirement For Employers Hiring Temporary Foreign Workers ](https://immigration.ca/canada-removes-job-match-recruitment-requirement-for-employers-hiring-temporary-foreign-workers/)
+[ Read More » ](https://immigration.ca/canada-removes-job-match-recruitment-requirement-for-employers-hiring-temporary-foreign-workers/)
+Colin R. Singer  December 11, 2026 
+[![British Columbia Issues 88 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/wp-content/uploads/2024/04/British-Columbia-Issues-88-Canada-Immigration-Invitations-In-New-PNP-Draw-300x169.jpg)](https://immigration.ca/british-columbia-invites-727-high-economic-impact-workers-bc-pnp-december-10-2026/)
+![Colin Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
+###  [ British Columbia Invites 727 Workers As BC PNP Innovate Wage Threshold Falls To $47 An Hour ](https://immigration.ca/british-columbia-invites-727-high-economic-impact-workers-bc-pnp-december-10-2026/)
+[ Read More » ](https://immigration.ca/british-columbia-invites-727-high-economic-impact-workers-bc-pnp-december-10-2026/)
+Colin Singer  December 11, 2026 
 ###  [ Livestream Video: Latest News in World of Canadian Immigration Analyzed ](https://immigration.ca/livestream-video-latest-news-world-canadian-immigration-analyzed/)
 Immigration.ca’s first livestream sees Canadian Immigration Lawyer and Managing Partner Colin Singer bring you up to date with the latest developments in the world of
 [ Read More » ](https://immigration.ca/livestream-video-latest-news-world-canadian-immigration-analyzed/)
@@ -34,7 +34,7 @@ Colin R. Singer  December 30, 2016
 ###  [ Canada Immigration Application Processing Times 2026 ](https://immigration.ca/canada-immigration-applications-processing-times/)
 Check the latest Canada immigration processing times for 2025, including Express Entry, study permits, work visas, and sponsorships. Updated as of November 4, 2025.
 [ Read More » ](https://immigration.ca/canada-immigration-applications-processing-times/)
-Colin R. Singer  November 17, 2026 
+Colin R. Singer  December 10, 2026 
 ###  [ Latest Canada Express Entry Draw Sees New Ranking Format and 2,000 Invitations Issued ](https://immigration.ca/latest-canada-express-entry-draw-sees-new-ranking-format-2000-invites-issued/)
 November 8, 2017 – Canadian immigration authorities conducted the 27th round of invitations under Express Entry in 2017 and 77th overall, with 2,000 candidates issued Invitations to Apply
 [ Read More » ](https://immigration.ca/latest-canada-express-entry-draw-sees-new-ranking-format-2000-invites-issued/)
@@ -66,15 +66,15 @@ Colin R. Singer  October 15, 2018
 Canada has conducted a new Express Entry draw aimed at the Canadian Experience Class, issuing 5,000 Invitations to Apply (ITAs) on December 16. 
 [ Read More » ](https://immigration.ca/latest-express-entry-draw-features-lowest-crs-of-2025-for-canadian-experience-class/)
 Colin R. Singer  December 17, 2025 
+[![Canadian Employers Increased Reliance on Temporary Foreign Workers in 2023](https://immigration.ca/wp-content/uploads/2024/04/Canadian-Employers-Increased-Reliance-on-Temporary-Foreign-Workers-in-2023-40x40.jpg)](https://immigration.ca/canada-removes-job-match-recruitment-requirement-for-employers-hiring-temporary-foreign-workers/)
+[Canada Removes Job Match Recruitment Requirement For Employers Hiring Temporary Foreign Workers](https://immigration.ca/canada-removes-job-match-recruitment-requirement-for-employers-hiring-temporary-foreign-workers/)December 11, 2026
+[![British Columbia Issues 88 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/wp-content/uploads/2024/04/British-Columbia-Issues-88-Canada-Immigration-Invitations-In-New-PNP-Draw-40x40.jpg)](https://immigration.ca/british-columbia-invites-727-high-economic-impact-workers-bc-pnp-december-10-2026/)
+[British Columbia Invites 727 Workers As BC PNP Innovate Wage Threshold Falls To $47 An Hour](https://immigration.ca/british-columbia-invites-727-high-economic-impact-workers-bc-pnp-december-10-2026/)December 11, 2026
+[![](https://immigration.ca/wp-content/uploads/2023/04/Software-Developer_234202664-scaled-40x40.jpeg)](https://immigration.ca/ircc-portal-down-cyberattack-deadlines/)
+[No Fallback Filing: What Ottawa’s Cyber Attack Means for IRCC Citizenship and Immigration Deadlines](https://immigration.ca/ircc-portal-down-cyberattack-deadlines/)December 10, 2026
+[![Public Support For Immigration To Canada Falls Amid Financial And Housing Crises ](https://immigration.ca/wp-content/uploads/2023/10/housing-affordability_624769711-scaled-40x40.jpeg)](https://immigration.ca/canada-passes-legislation-to-extend-foreign-home-buyer-ban-until-2029/)
+[Canada Passes Legislation To Extend Foreign Home Buyer Ban Until 2029](https://immigration.ca/canada-passes-legislation-to-extend-foreign-home-buyer-ban-until-2029/)December 10, 2026
+[![Set A Deadline To Clear Canada Immigration Backlogs, Says House Of Commons Committee](https://immigration.ca/wp-content/uploads/2019/05/Canadian-Citizenship_266462590-40x40.jpeg)](https://immigration.ca/proof-of-canadian-citizenship-processing-time-december-2026/)
+[Proof Of Canadian Citizenship Wait Holds At 35 Months As The Queue Climbs To 145,000](https://immigration.ca/proof-of-canadian-citizenship-processing-time-december-2026/)December 10, 2026
 [![](https://immigration.ca/wp-content/uploads/2026/02/Express-Entry-Canadian-Experience-Class-40x40.jpg)](https://immigration.ca/canada-invites-6000-canadian-experience-class-express-entry-crs-550-december-9-2026/)
 [Canada Invites 6,000 Canadian Experience Class Candidates in December 9 Express Entry Draw](https://immigration.ca/canada-invites-6000-canadian-experience-class-express-entry-crs-550-december-9-2026/)December 10, 2026
-[![](https://immigration.ca/wp-content/uploads/2026/12/Worker-car-automative-factory-40x40.jpg)](https://immigration.ca/alberta-reaches-2026-immigration-nomination-limit-as-candidates-await-2027-allocations/)
-[Alberta Reaches 2026 Immigration Nomination Limit As Candidates Await 2027 Allocations](https://immigration.ca/alberta-reaches-2026-immigration-nomination-limit-as-candidates-await-2027-allocations/)December 9, 2026
-[![Sign Up for French Language Classes](https://immigration.ca/wp-content/uploads/2024/10/Sign-Up-for-French-Language-Classes-40x40.jpg)](https://immigration.ca/new-brunswick-tightens-residency-requirements-for-french-speaking-immigration-candidates/)
-[New Brunswick Tightens Residency Requirements For French-Speaking Immigration Candidates](https://immigration.ca/new-brunswick-tightens-residency-requirements-for-french-speaking-immigration-candidates/)December 8, 2026
-[![](https://immigration.ca/wp-content/uploads/2025/10/Newfoundland-40x40.jpg)](https://immigration.ca/newfoundland-and-labrador-issues-34-invitations-december-7-2026/)
-[Newfoundland and Labrador Issues 34 Invitations in December 7 Draw](https://immigration.ca/newfoundland-and-labrador-issues-34-invitations-december-7-2026/)December 8, 2026
-[![Canada Express Entry Draw Issues 964 ITAs for Provincial Nominee Program](https://immigration.ca/wp-content/uploads/2024/07/Canada-Express-Entry-Draw-Issues-964-ITAs-for-Provincial-Nominee-Program-40x40.jpg)](https://immigration.ca/canada-invites-717-provincial-nominees-express-entry-crs-688-december-7-2026/)
-[Canada Invites 717 Provincial Nominees in December 7 Express Entry Draw](https://immigration.ca/canada-invites-717-provincial-nominees-express-entry-crs-688-december-7-2026/)December 8, 2026
-[![Simple Steps to Apply for an Open Work Permit in Canada](https://immigration.ca/wp-content/uploads/2015/07/Simple-Steps-to-Apply-for-an-Open-Work-Permit-in-Canada-40x40.jpg)](https://immigration.ca/canada-work-permit-deadline-approaches-under-tr-to-pr-pathway/)
-[Canada Work Permit Deadline Approaches Under TR-To-PR Pathway](https://immigration.ca/canada-work-permit-deadline-approaches-under-tr-to-pr-pathway/)December 7, 2026

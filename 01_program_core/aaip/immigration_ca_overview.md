@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: c8b3cae58dfe9d47
+content_hash: 4beb750538037632
 file_role: immigration_ca_overview
 lang: en
-last_updated: '2026-12-10'
+last_updated: '2026-12-11'
 priority_weight: 0.7
 program: AAIP
 province: AB
@@ -479,4 +479,4 @@ Colin Singer, Managing Partner is an experienced authority on all aspects of Can
 
 [ Linkedin ](https://www.linkedin.com/company/immigration-ca?trk=cws-cpw-coname-0-0) [ Facebook ](https://www.facebook.com/immigrationca/?fref=nf) [ Instagram ](https://www.instagram.com/immigrationca/) [ Youtube ](https://www.youtube.com/channel/UCVFZoaRpiDQb2WL2Z6Fp9Og) [ Twitter ](https://twitter.com/immigrationca) [ Podcast ](https://www.podcast.immigration.ca/)
 [Go to Top](https://immigration.ca/alberta-immigration/<#>)
-![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=95aa7037-29eb-469a-8fab-bc0d6d28faa9&bo=1&sid=5ecee580f4aa11f186c9fb80424db662&vid=5ecf2770f4aa11f1a85d130bebb4dfc4&vids=1&msclkid=N&clxid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1080&sh=600&sc=24&tl=Alberta%20Immigration%202027%3A%20AAIP%20Streams,%20EOI%20Fee%20%26%20Draws&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&r=&lt=1108&evt=pageLoad&sv=2&cdb=AQAQ&rn=405687)![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=95aa7037-29eb-469a-8fab-bc0d6d28faa9&bo=2&sid=5ecee580f4aa11f186c9fb80424db662&vid=5ecf2770f4aa11f1a85d130bebb4dfc4&vids=0&msclkid=N&clxid=N&tpp=1&ea=debug_test&en=Y&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&sw=1080&sh=600&sc=24&evt=custom&cdb=AQAQ&rn=290940)
+![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=3d3566ca-bbaf-408c-a8df-58664a04af05&bo=1&sid=0877fd60f57c11f199f1a3619b5b0f39&vid=08782b50f57c11f1a479c9c0b410f8eb&vids=1&msclkid=N&clxid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1080&sh=600&sc=24&tl=Alberta%20Immigration%202027%3A%20AAIP%20Streams,%20EOI%20Fee%20%26%20Draws&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&r=&lt=623&evt=pageLoad&sv=2&cdb=AQAQ&rn=797597)![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=3d3566ca-bbaf-408c-a8df-58664a04af05&bo=2&sid=0877fd60f57c11f199f1a3619b5b0f39&vid=08782b50f57c11f1a479c9c0b410f8eb&vids=0&msclkid=N&clxid=N&tpp=1&ea=debug_test&en=Y&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&sw=1080&sh=600&sc=24&evt=custom&cdb=AQAQ&rn=167696)
