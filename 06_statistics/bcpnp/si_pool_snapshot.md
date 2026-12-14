@@ -4,7 +4,7 @@ chunk_strategy: structured
 content_hash: 656fe55a66581884
 file_role: si_pool_snapshot
 lang: en
-last_updated: '2026-12-07'
+last_updated: '2026-12-14'
 priority_weight: 1
 program: BCPNP
 province: BC
