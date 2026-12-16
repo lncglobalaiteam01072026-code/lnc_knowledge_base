@@ -3807,3 +3807,6 @@
 {"run_id": "2026-12-15T22:31Z_biweekly", "source_id": "reddit_alberta", "status": "ok", "changed": false, "duration_s": 8.4, "timestamp": "2026-12-15T22:31:53.530241+00:00"}
 {"run_id": "2026-12-15T22:31Z_biweekly", "source_id": "reddit_bc", "status": "ok", "changed": false, "duration_s": 8.4, "timestamp": "2026-12-15T22:31:53.530241+00:00"}
 {"run_id": "2026-12-15T22:31Z_biweekly", "source_id": "reddit_nz", "status": "ok", "changed": false, "duration_s": 6.3, "timestamp": "2026-12-15T22:31:53.530241+00:00"}
+{"run_id": "2026-12-16T12:02Z_daily", "source_id": "immigration_ca_aaip", "status": "ok", "changed": true, "duration_s": 6.0, "timestamp": "2026-12-16T12:02:14.986671+00:00"}
+{"run_id": "2026-12-16T12:02Z_daily", "source_id": "immigration_ca_bcpnp", "status": "ok", "changed": true, "duration_s": 6.2, "timestamp": "2026-12-16T12:02:14.986671+00:00"}
+{"run_id": "2026-12-16T12:02Z_daily", "source_id": "immigration_ca_news_canada", "status": "ok", "changed": true, "duration_s": 7.4, "timestamp": "2026-12-16T12:02:14.986671+00:00"}
