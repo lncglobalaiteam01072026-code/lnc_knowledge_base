@@ -1,12 +1,12 @@
 ---
 access_level: internal
 chunk_strategy: standard
-content_hash: 24e9332420de85d1
+content_hash: 75220132f776ce00
 country: CA
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 priority_weight: 0.8
 program: NEWS
 retrieval_strategy: direct
@@ -16,16 +16,16 @@ topic: immigration_news
 version: '1.0'
 ---
 
-[![](https://immigration.ca/wp-content/uploads/2024/05/More-Information-About-Each-Business-Immigration-Canada-Program-Quebec-300x169.jpg)](https://immigration.ca/quebec-closes-quebec-experience-program-to-new-applications-as-candidates-face-years-of-waiting/)
+[![](https://immigration.ca/wp-content/uploads/2012/12/Federal-Skilled-Worker-Program-Requirements-300x157.jpg)](https://immigration.ca/international-experience-canada-to-prioritize-working-holiday-visa-candidates-with-qualifying-job-offers-in-2027/)
 ![Colin R. Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
-###  [ Quebec Closes Quebec Experience Program To New Applications As Candidates Face Years Of Waiting ](https://immigration.ca/quebec-closes-quebec-experience-program-to-new-applications-as-candidates-face-years-of-waiting/)
-[ Read More » ](https://immigration.ca/quebec-closes-quebec-experience-program-to-new-applications-as-candidates-face-years-of-waiting/)
-Colin R. Singer  December 16, 2026 
-[![BC PNP Draw Targets Tech, Childcare, Construction and Healthcare](https://immigration.ca/wp-content/uploads/2024/06/BC-PNP-Draw-Targets-Tech-Childcare-Construction-and-Healthcare-300x169.jpg)](https://immigration.ca/british-columbia-invites-entrepreneurs-bc-pnp-draw-december-15-2026/)
+###  [ International Experience Canada To Prioritize Working Holiday Visa Candidates With Qualifying Job Offers In 2027 ](https://immigration.ca/international-experience-canada-to-prioritize-working-holiday-visa-candidates-with-qualifying-job-offers-in-2027/)
+[ Read More » ](https://immigration.ca/international-experience-canada-to-prioritize-working-holiday-visa-candidates-with-qualifying-job-offers-in-2027/)
+Colin R. Singer  December 17, 2026 
+[![Immigrate to Prince Edward Island, Canada](https://immigration.ca/wp-content/uploads/2012/12/Immigrate-to-Prince-Edward-Island-Canada-300x157.jpg)](https://immigration.ca/prince-edward-island-issues-103-invitations-december-16-2026-pnp-draw/)
 ![Colin Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
-###  [ British Columbia Invites Entrepreneurs At Score 124 In December 15 BC PNP Draw ](https://immigration.ca/british-columbia-invites-entrepreneurs-bc-pnp-draw-december-15-2026/)
-[ Read More » ](https://immigration.ca/british-columbia-invites-entrepreneurs-bc-pnp-draw-december-15-2026/)
-Colin Singer  December 16, 2026 
+###  [ Prince Edward Island Issues 103 Invitations in December 16 PNP Draw ](https://immigration.ca/prince-edward-island-issues-103-invitations-december-16-2026-pnp-draw/)
+[ Read More » ](https://immigration.ca/prince-edward-island-issues-103-invitations-december-16-2026-pnp-draw/)
+Colin Singer  December 17, 2026 
 ###  [ Livestream Video: Latest News in World of Canadian Immigration Analyzed ](https://immigration.ca/livestream-video-latest-news-world-canadian-immigration-analyzed/)
 Immigration.ca’s first livestream sees Canadian Immigration Lawyer and Managing Partner Colin Singer bring you up to date with the latest developments in the world of
 [ Read More » ](https://immigration.ca/livestream-video-latest-news-world-canadian-immigration-analyzed/)
@@ -67,15 +67,15 @@ Melissa Gosselin  February 17, 2025
 March 14, 2018 – Canadian immigration authorities have conducted another large Express Entry draw, with 3,000 candidates issued Invitations to Apply (ITAs) for permanent residence
 [ Read More » ](https://immigration.ca/latest-express-entry-draw-sees-3000-candidates-invited-to-apply/)
 Colin R. Singer  March 26, 2018 
+[![](https://immigration.ca/wp-content/uploads/2012/12/Federal-Skilled-Worker-Program-Requirements-40x40.jpg)](https://immigration.ca/international-experience-canada-to-prioritize-working-holiday-visa-candidates-with-qualifying-job-offers-in-2027/)
+[International Experience Canada To Prioritize Working Holiday Visa Candidates With Qualifying Job Offers In 2027](https://immigration.ca/international-experience-canada-to-prioritize-working-holiday-visa-candidates-with-qualifying-job-offers-in-2027/)December 17, 2026
+[![Immigrate to Prince Edward Island, Canada](https://immigration.ca/wp-content/uploads/2012/12/Immigrate-to-Prince-Edward-Island-Canada-40x40.jpg)](https://immigration.ca/prince-edward-island-issues-103-invitations-december-16-2026-pnp-draw/)
+[Prince Edward Island Issues 103 Invitations in December 16 PNP Draw](https://immigration.ca/prince-edward-island-issues-103-invitations-december-16-2026-pnp-draw/)December 17, 2026
+[![Canada Express Entry Draw Issues 1,000 ITAs in French Language Proficiency Category](https://immigration.ca/wp-content/uploads/2024/09/Canada-Express-Entry-Draw-Issues-1000-ITAs-in-French-Language-Proficiency-Category-40x40.jpg)](https://immigration.ca/canada-invites-3000-french-speaking-candidates-express-entry-crs-424-december-16-2026/)
+[Canada Invites 3,000 French-Speaking Candidates in December 16 Express Entry Draw](https://immigration.ca/canada-invites-3000-french-speaking-candidates-express-entry-crs-424-december-16-2026/)December 17, 2026
 [![](https://immigration.ca/wp-content/uploads/2024/05/More-Information-About-Each-Business-Immigration-Canada-Program-Quebec-40x40.jpg)](https://immigration.ca/quebec-closes-quebec-experience-program-to-new-applications-as-candidates-face-years-of-waiting/)
 [Quebec Closes Quebec Experience Program To New Applications As Candidates Face Years Of Waiting](https://immigration.ca/quebec-closes-quebec-experience-program-to-new-applications-as-candidates-face-years-of-waiting/)December 16, 2026
 [![BC PNP Draw Targets Tech, Childcare, Construction and Healthcare](https://immigration.ca/wp-content/uploads/2024/06/BC-PNP-Draw-Targets-Tech-Childcare-Construction-and-Healthcare-40x40.jpg)](https://immigration.ca/british-columbia-invites-entrepreneurs-bc-pnp-draw-december-15-2026/)
 [British Columbia Invites Entrepreneurs At Score 124 In December 15 BC PNP Draw](https://immigration.ca/british-columbia-invites-entrepreneurs-bc-pnp-draw-december-15-2026/)December 16, 2026
 [![](https://immigration.ca/wp-content/uploads/2025/10/Newfoundland-40x40.jpg)](https://immigration.ca/newfoundland-and-labrador-issues-17-invitations-december-15-2026/)
 [Newfoundland and Labrador Issues 17 Invitations in December 15 Draw](https://immigration.ca/newfoundland-and-labrador-issues-17-invitations-december-15-2026/)December 16, 2026
-[![](https://immigration.ca/wp-content/uploads/2026/02/Express-Entry-Canadian-Experience-Class-40x40.jpg)](https://immigration.ca/canada-invites-2-skilled-military-recruits-express-entry-crs-367-december-14-2026/)
-[Canada Invites 2 Skilled Military Recruits in December 14 Express Entry Draw](https://immigration.ca/canada-invites-2-skilled-military-recruits-express-entry-crs-367-december-14-2026/)December 15, 2026
-[![How Newcomers to Canada Can Apply For Benefits And Tax Credits](https://immigration.ca/wp-content/uploads/2024/04/How-Newcomers-to-Canada-Can-Apply-For-Benefits-And-Tax-Credits-40x40.jpg)](https://immigration.ca/canada-plans-major-tax-changes-for-immigrants-and-canadians-with-overseas-assets/)
-[Canada Plans Major Tax Changes For Immigrants And Canadians With Overseas Assets](https://immigration.ca/canada-plans-major-tax-changes-for-immigrants-and-canadians-with-overseas-assets/)December 14, 2026
-[![Claim Canadian Citizenship by Inheritance](https://immigration.ca/wp-content/uploads/2025/12/Claim-Canadian-Citizenship-by-Inheritance-40x40.jpg)](https://immigration.ca/bill-c-3-one-year-later-citizenship-by-descent-year-in-review/)
-[Bill C-3 One Year Later: A Year In Review For Canadian Citizenship By Descent](https://immigration.ca/bill-c-3-one-year-later-citizenship-by-descent-year-in-review/)December 14, 2026
