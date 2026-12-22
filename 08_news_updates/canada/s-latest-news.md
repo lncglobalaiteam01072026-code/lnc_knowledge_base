@@ -1,12 +1,12 @@
 ---
 access_level: internal
 chunk_strategy: standard
-content_hash: c59ed0959a742055
+content_hash: 9d6bcaa8d9fca483
 country: CA
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-12-21'
+last_updated: '2026-12-22'
 priority_weight: 0.8
 program: NEWS
 retrieval_strategy: direct
@@ -16,15 +16,15 @@ topic: immigration_news
 version: '1.0'
 ---
 
+[![Discover the escalating crisis of nursing shortages in Ontario, risking the province's healthcare system. With projections soaring to 33,200 vacant positions by 2032, urgent measures are needed.](https://immigration.ca/wp-content/uploads/2024/05/Ontarios-Nursing-Shortage-Risks-Putting-Healthcare-System-On-Life-Support-300x169.jpg)](https://immigration.ca/nova-scotia-tightens-licensing-rules-for-internationally-educated-nurses-seeking-to-work-in-canada/)
+![Colin R. Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
+###  [ Nova Scotia Tightens Licensing Rules For Internationally Educated Nurses Seeking To Work In Canada ](https://immigration.ca/nova-scotia-tightens-licensing-rules-for-internationally-educated-nurses-seeking-to-work-in-canada/)
+[ Read More » ](https://immigration.ca/nova-scotia-tightens-licensing-rules-for-internationally-educated-nurses-seeking-to-work-in-canada/)
+Colin R. Singer  December 21, 2026 
 [![Manitoba Issues 234 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/wp-content/uploads/2024/10/Manitoba-Issues-234-Canada-Immigration-Invitations-In-New-PNP-Draw-300x157.jpg)](https://immigration.ca/manitoba-issues-424-letters-of-advice-to-apply-mpnp-draw-286-december-17-2026/)
 ![Colin Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
 ###  [ Manitoba Issues 424 Letters of Advice to Apply in MPNP Draw #286 ](https://immigration.ca/manitoba-issues-424-letters-of-advice-to-apply-mpnp-draw-286-december-17-2026/)
 [ Read More » ](https://immigration.ca/manitoba-issues-424-letters-of-advice-to-apply-mpnp-draw-286-december-17-2026/)
-Colin Singer  December 18, 2026 
-[![Alberta Targets Healthcare Skilled Workers With 41 Canada Immigration Invitations](https://immigration.ca/wp-content/uploads/2024/08/Alberta-Targets-Healthcare-Skilled-Workers-With-41-Canada-Immigration-Invitations-300x169.jpg)](https://immigration.ca/alberta-issues-678-invitations-three-aaip-draws-december-15-17-2026/)
-![Colin Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
-###  [ Alberta Issues 678 Invitations In Three AAIP Draws After Meeting 2026 Nomination Allocation ](https://immigration.ca/alberta-issues-678-invitations-three-aaip-draws-december-15-17-2026/)
-[ Read More » ](https://immigration.ca/alberta-issues-678-invitations-three-aaip-draws-december-15-17-2026/)
 Colin Singer  December 18, 2026 
 ###  [ Livestream Video: Latest News in World of Canadian Immigration Analyzed ](https://immigration.ca/livestream-video-latest-news-world-canadian-immigration-analyzed/)
 Immigration.ca’s first livestream sees Canadian Immigration Lawyer and Managing Partner Colin Singer bring you up to date with the latest developments in the world of
@@ -66,6 +66,8 @@ Colin R. Singer  March 26, 2018
 Canada’s latest Express Entry draw issued 646 Invitations to Apply (ITAs) in the Provincial Nominee Program category.
 [ Read More » ](https://immigration.ca/canada-issues-646-invitations-in-latest-provincial-nominee-program-express-entry-draw/)
 Melissa Gosselin  February 17, 2025 
+[![Discover the escalating crisis of nursing shortages in Ontario, risking the province's healthcare system. With projections soaring to 33,200 vacant positions by 2032, urgent measures are needed.](https://immigration.ca/wp-content/uploads/2024/05/Ontarios-Nursing-Shortage-Risks-Putting-Healthcare-System-On-Life-Support-40x40.jpg)](https://immigration.ca/nova-scotia-tightens-licensing-rules-for-internationally-educated-nurses-seeking-to-work-in-canada/)
+[Nova Scotia Tightens Licensing Rules For Internationally Educated Nurses Seeking To Work In Canada](https://immigration.ca/nova-scotia-tightens-licensing-rules-for-internationally-educated-nurses-seeking-to-work-in-canada/)December 21, 2026
 [![Manitoba Issues 234 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/wp-content/uploads/2024/10/Manitoba-Issues-234-Canada-Immigration-Invitations-In-New-PNP-Draw-40x40.jpg)](https://immigration.ca/manitoba-issues-424-letters-of-advice-to-apply-mpnp-draw-286-december-17-2026/)
 [Manitoba Issues 424 Letters of Advice to Apply in MPNP Draw #286](https://immigration.ca/manitoba-issues-424-letters-of-advice-to-apply-mpnp-draw-286-december-17-2026/)December 18, 2026
 [![Alberta Targets Healthcare Skilled Workers With 41 Canada Immigration Invitations](https://immigration.ca/wp-content/uploads/2024/08/Alberta-Targets-Healthcare-Skilled-Workers-With-41-Canada-Immigration-Invitations-40x40.jpg)](https://immigration.ca/alberta-issues-678-invitations-three-aaip-draws-december-15-17-2026/)
@@ -74,7 +76,5 @@ Melissa Gosselin  February 17, 2025
 [British Columbia Invites 273 Care And Construction Workers In December 17 BC PNP Draw](https://immigration.ca/british-columbia-invites-care-construction-workers-bc-pnp-draw-december-17-2026/)December 18, 2026
 [![Canada Express Entry Draw Issues 1,000 ITAs in French Language Proficiency Category](https://immigration.ca/wp-content/uploads/2024/09/Canada-Express-Entry-Draw-Issues-1000-ITAs-in-French-Language-Proficiency-Category-40x40.jpg)](https://immigration.ca/canada-invites-500-researchers-express-entry-crs-518-december-17-2026/)
 [Canada Invites 500 Researchers With Canadian Work Experience in December 17 Express Entry Draw](https://immigration.ca/canada-invites-500-researchers-express-entry-crs-518-december-17-2026/)December 18, 2026
-[![](https://immigration.ca/wp-content/uploads/2012/12/Federal-Skilled-Worker-Program-Requirements-40x40.jpg)](https://immigration.ca/international-experience-canada-to-prioritize-working-holiday-visa-candidates-with-qualifying-job-offers-in-2027/)
-[International Experience Canada To Prioritize Working Holiday Visa Candidates With Qualifying Job Offers In 2027](https://immigration.ca/international-experience-canada-to-prioritize-working-holiday-visa-candidates-with-qualifying-job-offers-in-2027/)December 17, 2026
-[![Immigrate to Prince Edward Island, Canada](https://immigration.ca/wp-content/uploads/2012/12/Immigrate-to-Prince-Edward-Island-Canada-40x40.jpg)](https://immigration.ca/prince-edward-island-issues-103-invitations-december-16-2026-pnp-draw/)
-[Prince Edward Island Issues 103 Invitations in December 16 PNP Draw](https://immigration.ca/prince-edward-island-issues-103-invitations-december-16-2026-pnp-draw/)December 17, 2026
+[![](https://immigration.ca/wp-content/uploads/2026/12/Homebuying-40x40.jpg)](https://immigration.ca/pei-introduces-new-restrictions-on-non-resident-property-purchases-from-january-2027/)
+[PEI Introduces New Restrictions On Non-Resident Property Purchases From January 2027](https://immigration.ca/pei-introduces-new-restrictions-on-non-resident-property-purchases-from-january-2027/)December 18, 2026
