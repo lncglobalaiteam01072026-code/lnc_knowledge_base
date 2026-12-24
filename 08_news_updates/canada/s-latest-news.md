@@ -1,12 +1,12 @@
 ---
 access_level: internal
 chunk_strategy: standard
-content_hash: 15ca2c0fe6e876ef
+content_hash: 1a924f0dbefd7f5e
 country: CA
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-12-23'
+last_updated: '2026-12-24'
 priority_weight: 0.8
 program: NEWS
 retrieval_strategy: direct
@@ -34,7 +34,7 @@ Colin R. Singer  December 30, 2016
 ###  [ Canada Immigration Application Processing Times 2027 ](https://immigration.ca/canada-immigration-applications-processing-times/)
 Canada immigration processing times for 2027: IRCC’s latest wait times for Express Entry, PNP, spousal and family sponsorship, visas, permits and citizenship.
 [ Read More » ](https://immigration.ca/canada-immigration-applications-processing-times/)
-Colin R. Singer  December 14, 2026 
+Colin R. Singer  December 23, 2026 
 ###  [ CRS Score Drops To 444 In Latest Canada Express Entry Draw ](https://immigration.ca/crs-score-drops-444-latest-canada-express-entry-draw/)
 January 24, 2017 – Canadian immigration authorities conducted the 2nd round of invitations under Express Entry in 2018 and 82nd overall, with 2,750 candidates issued Invitations to Apply
 [ Read More » ](https://immigration.ca/crs-score-drops-444-latest-canada-express-entry-draw/)
@@ -43,29 +43,30 @@ Colin R. Singer  March 26, 2018
 November 8, 2017 – Canadian immigration authorities conducted the 27th round of invitations under Express Entry in 2017 and 77th overall, with 2,000 candidates issued Invitations to Apply
 [ Read More » ](https://immigration.ca/latest-canada-express-entry-draw-sees-new-ranking-format-2000-invites-issued/)
 Colin R. Singer  November 8, 2017 
-###  [ 3,000 Candidates Invited To Apply in Latest Canada Express Entry Draw ](https://immigration.ca/3000-candidates-invited-apply-latest-canada-express-entry-draw/)
-February 21, 2018 – Canadian immigration authorities have conducted another large Express Entry draw, with 3,000 candidates issued Invitations to Apply (ITAs) for permanent residence
-[ Read More » ](https://immigration.ca/3000-candidates-invited-apply-latest-canada-express-entry-draw/)
-Colin R. Singer  March 26, 2018 
-###  [ CRS Score Drops to 446 in Latest Canada Express Entry Immigration Draw ](https://immigration.ca/crs-score-drops-to-446-in-latest-canada-express-entry-immigration-draw/)
-March 26, 2018 – Canadian immigration authorities have conducted another large Express Entry draw, with 3,000 candidates issued Invitations to Apply (ITAs) for permanent residence
-[ Read More » ](https://immigration.ca/crs-score-drops-to-446-in-latest-canada-express-entry-immigration-draw/)
-Colin R. Singer  March 26, 2018 
 [![Ontario Express Entry Draw, 243 French-Speaking Skilled Workers Invited](https://immigration.ca/wp-content/uploads/2024/09/Ontario-Express-Entry-Draw-243-French-Speaking-Skilled-Workers-Invited-300x157.jpg)](https://immigration.ca/canada-issues-4500-invitations-to-french-speakers-in-latest-express-entry-draw/)
 ###  [ Canada Issues 4,500 Invitations to French Speakers in Latest Express Entry Draw ](https://immigration.ca/canada-issues-4500-invitations-to-french-speakers-in-latest-express-entry-draw/)
 Discover Canada’s latest Express Entry draw, which issued 4,500 Invitations to Apply (ITAs) in the French language proficiency category.
 [ Read More » ](https://immigration.ca/canada-issues-4500-invitations-to-french-speakers-in-latest-express-entry-draw/)
 Melissa Gosselin  March 6, 2025 
-[![Canada Issues 648 Invitations In New Provincial Nominee Program Express Entry Draw](https://immigration.ca/wp-content/uploads/2024/10/Canada-Issues-648-Invitations-In-New-Provincial-Nominee-Program-Express-Entry-Draw-300x157.jpg)](https://immigration.ca/canada-issues-646-invitations-in-latest-provincial-nominee-program-express-entry-draw/)
-###  [ Canada Issues 646 Invitations in Latest Provincial Nominee Program Express Entry Draw ](https://immigration.ca/canada-issues-646-invitations-in-latest-provincial-nominee-program-express-entry-draw/)
-Canada’s latest Express Entry draw issued 646 Invitations to Apply (ITAs) in the Provincial Nominee Program category.
-[ Read More » ](https://immigration.ca/canada-issues-646-invitations-in-latest-provincial-nominee-program-express-entry-draw/)
-Melissa Gosselin  February 17, 2025 
 [![Canadian Experience Class Express Entry Draw](https://immigration.ca/wp-content/uploads/2025/12/Canadian-Experience-Class-Express-Entry-Draw-300x169.jpg)](https://immigration.ca/latest-express-entry-draw-features-lowest-crs-of-2025-for-canadian-experience-class/)
 ###  [ Latest Express Entry Draw Features Lowest CRS of 2025 For Canadian Experience Class ](https://immigration.ca/latest-express-entry-draw-features-lowest-crs-of-2025-for-canadian-experience-class/)
 Canada has conducted a new Express Entry draw aimed at the Canadian Experience Class, issuing 5,000 Invitations to Apply (ITAs) on December 16. 
 [ Read More » ](https://immigration.ca/latest-express-entry-draw-features-lowest-crs-of-2025-for-canadian-experience-class/)
 Colin R. Singer  December 17, 2025 
+[![Indian Citizens Dominate Canada’s 2019 Permanent Resident Arrivals](https://immigration.ca/wp-content/uploads/2018/08/British-Columbia_162644667-300x200.jpeg)](https://immigration.ca/latest-canada-express-entry-draw-matches-lowest-crs-score-and-highest-number-of-invitations-in-2018/)
+###  [ Latest Canada Express Entry Draw Matches Lowest CRS Score and Highest Number of Invitations in 2018 ](https://immigration.ca/latest-canada-express-entry-draw-matches-lowest-crs-score-and-highest-number-of-invitations-in-2018/)
+Canada immigration authorities match the largest number of Invitations to Apply and the lowest Comprehensive Ranking System score in 2018 in the latest Express Entry
+[ Read More » ](https://immigration.ca/latest-canada-express-entry-draw-matches-lowest-crs-score-and-highest-number-of-invitations-in-2018/)
+Colin R. Singer  October 15, 2018 
+[![Canada Issues 648 Invitations In New Provincial Nominee Program Express Entry Draw](https://immigration.ca/wp-content/uploads/2024/10/Canada-Issues-648-Invitations-In-New-Provincial-Nominee-Program-Express-Entry-Draw-300x157.jpg)](https://immigration.ca/canada-issues-646-invitations-in-latest-provincial-nominee-program-express-entry-draw/)
+###  [ Canada Issues 646 Invitations in Latest Provincial Nominee Program Express Entry Draw ](https://immigration.ca/canada-issues-646-invitations-in-latest-provincial-nominee-program-express-entry-draw/)
+Canada’s latest Express Entry draw issued 646 Invitations to Apply (ITAs) in the Provincial Nominee Program category.
+[ Read More » ](https://immigration.ca/canada-issues-646-invitations-in-latest-provincial-nominee-program-express-entry-draw/)
+Melissa Gosselin  February 17, 2025 
+###  [ Latest Express Entry Draw Sees 3,000 Candidates Invited To Apply ](https://immigration.ca/latest-express-entry-draw-sees-3000-candidates-invited-to-apply/)
+March 14, 2018 – Canadian immigration authorities have conducted another large Express Entry draw, with 3,000 candidates issued Invitations to Apply (ITAs) for permanent residence
+[ Read More » ](https://immigration.ca/latest-express-entry-draw-sees-3000-candidates-invited-to-apply/)
+Colin R. Singer  March 26, 2018 
 [![](https://immigration.ca/wp-content/uploads/2026/05/Passport-40x40.jpg)](https://immigration.ca/left-canada-in-2024-you-may-still-have-time-to-save-your-permanent-resident-status/)
 [Left Canada in 2024? You May Still Have Time to Save Your Permanent Resident Status](https://immigration.ca/left-canada-in-2024-you-may-still-have-time-to-save-your-permanent-resident-status/)December 22, 2026
 [![](https://immigration.ca/wp-content/uploads/2012/12/New-Brunswick-Immigration-40x40.jpg)](https://immigration.ca/new-brunswick-issues-627-invitations-three-immigration-rounds-december-2026/)

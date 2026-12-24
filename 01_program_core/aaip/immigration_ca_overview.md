@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: dd5d13aa464577c4
+content_hash: b951e4e085914512
 file_role: immigration_ca_overview
 lang: en
-last_updated: '2026-12-23'
+last_updated: '2026-12-24'
 priority_weight: 0.7
 program: AAIP
 province: AB
@@ -34,13 +34,13 @@ Search
   * Immigration
     * [Canada Immigration Overview](https://immigration.ca/immigration-to-canada-overview/)
     * [Express Entry Overview](https://immigration.ca/canada-express-entry-immigration/)
-      * [Express Entry for Skilled Immigration](https://immigration.ca/express-entry-skilled-immigration/)
+      * [Express Entry for Skilled Immigration to Canada: 2027 Eligibility Guide](https://immigration.ca/express-entry-skilled-immigration/)
       * [Express Entry Draws in 2026](https://immigration.ca/express-entry-draws-2026/)
       * [Comprehensive Ranking System (CRS)](https://immigration.ca/comprehensive-ranking-system-crs/)
-      * [Express Entry Invitations to Apply (ITAs)](https://immigration.ca/invitations-apply-permanent-residence-itas/)
+      * [Express Entry Invitations to Apply (ITAs): 2027 Guide](https://immigration.ca/invitations-apply-permanent-residence-itas/)
     * [Federal Skilled Worker](https://immigration.ca/who-qualifies-for-canadian-permanent-residence-skilled-worker-immigration/)
       * [Federal Skilled Worker Program Eligible Occupations](https://immigration.ca/fast-track-high-demand-occupations/)
-    * [Federal Skilled Trades Program (FSTP): Eligibility and How to Apply](https://immigration.ca/federal-skilled-trades-program/)
+    * [Federal Skilled Trades Program (FSTP): 2027 Eligibility and How to Apply](https://immigration.ca/federal-skilled-trades-program/)
     * [Canadian Experience Class](https://immigration.ca/canadian-experience-class-cec/)
     * [Provincial Immigration](https://immigration.ca/canada-provincial-nominee-immigration-programs-overview/)
       * [Overview](https://immigration.ca/canada-provincial-nominee-immigration-programs-overview/)
@@ -169,13 +169,13 @@ Search
   * Immigration
     * [Canada Immigration Overview](https://immigration.ca/immigration-to-canada-overview/)
     * [Express Entry Overview](https://immigration.ca/canada-express-entry-immigration/)
-      * [Express Entry for Skilled Immigration](https://immigration.ca/express-entry-skilled-immigration/)
+      * [Express Entry for Skilled Immigration to Canada: 2027 Eligibility Guide](https://immigration.ca/express-entry-skilled-immigration/)
       * [Express Entry Draws in 2026](https://immigration.ca/express-entry-draws-2026/)
       * [Comprehensive Ranking System (CRS)](https://immigration.ca/comprehensive-ranking-system-crs/)
-      * [Express Entry Invitations to Apply (ITAs)](https://immigration.ca/invitations-apply-permanent-residence-itas/)
+      * [Express Entry Invitations to Apply (ITAs): 2027 Guide](https://immigration.ca/invitations-apply-permanent-residence-itas/)
     * [Federal Skilled Worker](https://immigration.ca/who-qualifies-for-canadian-permanent-residence-skilled-worker-immigration/)
       * [Federal Skilled Worker Program Eligible Occupations](https://immigration.ca/fast-track-high-demand-occupations/)
-    * [Federal Skilled Trades Program (FSTP): Eligibility and How to Apply](https://immigration.ca/federal-skilled-trades-program/)
+    * [Federal Skilled Trades Program (FSTP): 2027 Eligibility and How to Apply](https://immigration.ca/federal-skilled-trades-program/)
     * [Canadian Experience Class](https://immigration.ca/canadian-experience-class-cec/)
     * [Provincial Immigration](https://immigration.ca/canada-provincial-nominee-immigration-programs-overview/)
       * [Overview](https://immigration.ca/canada-provincial-nominee-immigration-programs-overview/)
@@ -479,4 +479,10 @@ Colin Singer, Managing Partner is an experienced authority on all aspects of Can
 
 [ Linkedin ](https://www.linkedin.com/company/immigration-ca?trk=cws-cpw-coname-0-0) [ Facebook ](https://www.facebook.com/immigrationca/?fref=nf) [ Instagram ](https://www.instagram.com/immigrationca/) [ Youtube ](https://www.youtube.com/channel/UCVFZoaRpiDQb2WL2Z6Fp9Og) [ Twitter ](https://twitter.com/immigrationca) [ Podcast ](https://www.podcast.immigration.ca/)
 [Go to Top](https://immigration.ca/alberta-immigration/<#>)
-![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=c900a6e3-b44c-458c-8cb9-9edfaea931dc&bo=1&sid=356da8f0fe9d11f196ebf7740d5e4411&vid=356ec580fe9d11f192ead70f0bd2a48e&vids=1&msclkid=N&clxid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1080&sh=600&sc=24&tl=Alberta%20Immigration%202027%3A%20AAIP%20Streams,%20EOI%20Fee%20%26%20Draws&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&r=&lt=796&evt=pageLoad&sv=2&cdb=AQAQ&rn=453276)![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=c900a6e3-b44c-458c-8cb9-9edfaea931dc&bo=2&sid=356da8f0fe9d11f196ebf7740d5e4411&vid=356ec580fe9d11f192ead70f0bd2a48e&vids=0&msclkid=N&clxid=N&tpp=1&ea=debug_test&en=Y&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&sw=1080&sh=600&sc=24&evt=custom&cdb=AQAQ&rn=75279)
+![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=c1e5ae01-9b96-4a7c-85a7-abd6d33b761b&bo=1&sid=95635600ff6711f18212ab7a815593b6&vid=9563ea30ff6711f1b46695b1a06bafbd&vids=1&msclkid=N&clxid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1080&sh=600&sc=24&tl=Alberta%20Immigration%202027%3A%20AAIP%20Streams,%20EOI%20Fee%20%26%20Draws&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&r=&lt=917&evt=pageLoad&sv=2&cdb=AQAQ&rn=498343)![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=c1e5ae01-9b96-4a7c-85a7-abd6d33b761b&bo=2&sid=95635600ff6711f18212ab7a815593b6&vid=9563ea30ff6711f1b46695b1a06bafbd&vids=0&msclkid=N&clxid=N&tpp=1&ea=debug_test&en=Y&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&sw=1080&sh=600&sc=24&evt=custom&cdb=AQAQ&rn=45640)
+[](https://immigration.ca/alberta-immigration/<#>)
+![Snow-dusted evergreen branches with red and gold ornaments and a maple leaf ornament](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-c78152e/immigration.ca/wp-content/uploads/2026/12/holiday-greeting-popup-banner-2026.jpg)
+## Happy holidays from all of us at Immigration.ca
+We wish you and your loved ones a warm and happy holiday season, and all the best for 2027.
+**Spending time with family?** It’s a good moment to ask about your Canadian roots. If one of your ancestors was born in Canada, you may already be a citizen.
+[ Book a citizenship by descent consultation ](https://immigration.ca/citizenship-by-descent-consultation/?utm_source=immigration.ca&utm_medium=website&utm_campaign=holiday_greeting_popup&utm_content=book_consultation)
