@@ -1,12 +1,12 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: be243d7a27bcf1a8
+content_hash: e119e1d958fe70fe
 country: NZ
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-12-21'
+last_updated: '2026-12-28'
 priority_weight: 0.9
 program: NZAEWV
 retrieval_strategy: direct
@@ -97,7 +97,7 @@ Login
 What would you like to do?
 Loading...
 [](https://www.immigration.govt.nz/about-us/news-centre/</> "Immigration NZ")
-![Waharoa Pattern](https://www.immigration.govt.nz/_resources/themes/app/dist/patterns/waharoa.svg?m=1797717680)
+![Waharoa Pattern](https://www.immigration.govt.nz/_resources/themes/app/dist/patterns/waharoa.svg?m=1797897077)
 # WelcomeNau mai, haere mai
   1. [ Home ](https://www.immigration.govt.nz/about-us/news-centre/</>) ... 
   2. [ About us ](https://www.immigration.govt.nz/about-us/)
@@ -171,7 +171,7 @@ Popular information
   * [ Documents and proof ](https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/)
 
 
-[Hīkina Whakatutuki](https://www.mbie.govt.nz/ "Ministry of Business, Innovation and Employment - ")[![Women’s Refuge Shielded Site](https://www.immigration.govt.nz/_resources/vendor/andrewandante/womens-refuge-shield/img/logos/custom-logo.png?m=1797717680)](https://www.immigration.govt.nz/about-us/news-centre/<#>)
+[Hīkina Whakatutuki](https://www.mbie.govt.nz/ "Ministry of Business, Innovation and Employment - ")[![Women’s Refuge Shielded Site](https://www.immigration.govt.nz/_resources/vendor/andrewandante/womens-refuge-shield/img/logos/custom-logo.png?m=1797897077)](https://www.immigration.govt.nz/about-us/news-centre/<#>)
 [New Zealand Government / Te Kāwanatanga o Aotearoa](https://www.govt.nz/)
   * [ Glossary ](https://www.immigration.govt.nz/about-us/glossary/)
   * [ Accessibility ](https://www.immigration.govt.nz/about-us/about-this-site/accessibility/)
@@ -181,7 +181,7 @@ Popular information
   * [Cookie preferences ](https://www.immigration.govt.nz/about-us/news-centre/<#>)
 
 
-Crown copyright © 2026
+Crown copyright © 2027
 ## Cookie Information
 We use cookies on this website to show you relevant information, understand how you use the site and to ensure the site functions properly. 
 [ Manage your cookie preferences ](https://www.immigration.govt.nz/about-us/news-centre/<#>)[ Privacy statement ](https://www.immigration.govt.nz/about-us/about-this-site/privacy-statement/)
