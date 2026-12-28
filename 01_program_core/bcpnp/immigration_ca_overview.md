@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 5310dcf82010a4ae
+content_hash: b7ff6e862b094e4e
 file_role: immigration_ca_overview
 lang: en
-last_updated: '2026-12-27'
+last_updated: '2026-12-28'
 priority_weight: 0.7
 program: BCPNP
 province: BC
@@ -471,7 +471,7 @@ Colin Singer, Managing Partner is an experienced authority on all aspects of Can
 
 [ Linkedin ](https://www.linkedin.com/company/immigration-ca?trk=cws-cpw-coname-0-0) [ Facebook ](https://www.facebook.com/immigrationca/?fref=nf) [ Instagram ](https://www.instagram.com/immigrationca/) [ Youtube ](https://www.youtube.com/channel/UCVFZoaRpiDQb2WL2Z6Fp9Og) [ Twitter ](https://twitter.com/immigrationca) [ Podcast ](https://www.podcast.immigration.ca/)
 [Go to Top](https://immigration.ca/british-columbia-immigration/<#>)
-![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=35a9ee09-985f-44ae-98af-c97e5d7a16c2&bo=1&sid=85e8940001c111f28dd79f06ad2adf32&vid=85e8928001c111f292e153dcb2759edd&vids=1&msclkid=N&clxid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1080&sh=600&sc=24&tl=British%20Columbia%20Immigration%202026%3A%20BC%20PNP%20Guide%20%26%20Draws&p=https%3A%2F%2Fimmigration.ca%2Fbritish-columbia-immigration%2F&r=&lt=642&evt=pageLoad&sv=2&cdb=AQAQ&rn=410794)![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=35a9ee09-985f-44ae-98af-c97e5d7a16c2&bo=2&sid=85e8940001c111f28dd79f06ad2adf32&vid=85e8928001c111f292e153dcb2759edd&vids=0&msclkid=N&clxid=N&tpp=1&ea=debug_test&en=Y&p=https%3A%2F%2Fimmigration.ca%2Fbritish-columbia-immigration%2F&sw=1080&sh=600&sc=24&evt=custom&cdb=AQAQ&rn=11595)
+![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=6c0761d2-1591-4737-9b61-d775bfbbbe68&bo=1&sid=f6d585d0029111f29a3907f7fc35ba67&vid=f6d59470029111f295257b73a2efc25c&vids=1&msclkid=N&clxid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1080&sh=600&sc=24&tl=British%20Columbia%20Immigration%202026%3A%20BC%20PNP%20Guide%20%26%20Draws&p=https%3A%2F%2Fimmigration.ca%2Fbritish-columbia-immigration%2F&r=&lt=813&evt=pageLoad&sv=2&cdb=AQAQ&rn=109454)![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=6c0761d2-1591-4737-9b61-d775bfbbbe68&bo=2&sid=f6d585d0029111f29a3907f7fc35ba67&vid=f6d59470029111f295257b73a2efc25c&vids=0&msclkid=N&clxid=N&tpp=1&ea=debug_test&en=Y&p=https%3A%2F%2Fimmigration.ca%2Fbritish-columbia-immigration%2F&sw=1080&sh=600&sc=24&evt=custom&cdb=AQAQ&rn=217501)
 [](https://immigration.ca/british-columbia-immigration/<#>)
 ![Snow-dusted evergreen branches with red and gold ornaments and a maple leaf ornament](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-68f4510/immigration.ca/wp-content/uploads/2026/12/holiday-greeting-popup-banner-2026.jpg)
 ## Happy holidays from all of us at Immigration.ca
