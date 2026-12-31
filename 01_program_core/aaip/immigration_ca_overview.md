@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 0e46cd1fce2b1e35
+content_hash: 1cc15d07c0618a52
 file_role: immigration_ca_overview
 lang: en
-last_updated: '2026-12-30'
+last_updated: '2026-12-31'
 priority_weight: 0.7
 program: AAIP
 province: AB
@@ -479,7 +479,7 @@ Colin Singer, Managing Partner is an experienced authority on all aspects of Can
 
 [ Linkedin ](https://www.linkedin.com/company/immigration-ca?trk=cws-cpw-coname-0-0) [ Facebook ](https://www.facebook.com/immigrationca/?fref=nf) [ Instagram ](https://www.instagram.com/immigrationca/) [ Youtube ](https://www.youtube.com/channel/UCVFZoaRpiDQb2WL2Z6Fp9Og) [ Twitter ](https://twitter.com/immigrationca) [ Podcast ](https://www.podcast.immigration.ca/)
 [Go to Top](https://immigration.ca/alberta-immigration/<#>)
-![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=7c302776-1c8e-442a-88b6-773d4cdfb7db&bo=1&sid=6a6e0040042311f2b83363b01db0f464&vid=6a6e5920042311f2a225ff051ac1f8ef&vids=1&msclkid=N&clxid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1080&sh=600&sc=24&tl=Alberta%20Immigration%202027%3A%20AAIP%20Streams,%20EOI%20Fee%20%26%20Draws&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&r=&lt=778&evt=pageLoad&sv=2&cdb=AQAQ&rn=651528)![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=7c302776-1c8e-442a-88b6-773d4cdfb7db&bo=2&sid=6a6e0040042311f2b83363b01db0f464&vid=6a6e5920042311f2a225ff051ac1f8ef&vids=0&msclkid=N&clxid=N&tpp=1&ea=debug_test&en=Y&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&sw=1080&sh=600&sc=24&evt=custom&cdb=AQAQ&rn=618935)
+![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=6ae12af5-1dfb-4180-ac92-e4498a8690c9&bo=1&sid=313fae3004ed11f29f9bf73bc13dfcb8&vid=313ff28004ed11f296860f667476f5ef&vids=1&msclkid=N&clxid=N&gtm_tag_source=1&pi=918639831&lg=en-US&sw=1080&sh=600&sc=24&tl=Alberta%20Immigration%202027%3A%20AAIP%20Streams,%20EOI%20Fee%20%26%20Draws&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&r=&lt=719&evt=pageLoad&sv=2&cdb=AQAQ&rn=738130)![](https://bat.bing.com/action/0?ti=343280034&tm=gtm002&Ver=2&mid=6ae12af5-1dfb-4180-ac92-e4498a8690c9&bo=2&sid=313fae3004ed11f29f9bf73bc13dfcb8&vid=313ff28004ed11f296860f667476f5ef&vids=0&msclkid=N&clxid=N&tpp=1&ea=debug_test&en=Y&p=https%3A%2F%2Fimmigration.ca%2Falberta-immigration%2F&sw=1080&sh=600&sc=24&evt=custom&cdb=AQAQ&rn=185522)
 [](https://immigration.ca/alberta-immigration/<#>)
 ![Snow-dusted evergreen branches with red and gold ornaments and a maple leaf ornament](https://immigration.ca/nitropack_static/LoajYdBTWDqCSJMggZglhyiUJEMYjedR/assets/images/optimized/rev-68f4510/immigration.ca/wp-content/uploads/2026/12/holiday-greeting-popup-banner-2026.jpg)
 ## Happy holidays from all of us at Immigration.ca
