@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 19a4ec92e055b1b3
+content_hash: a4a5b934ab7e150e
 file_role: faq
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: AAIP
 province: AB
@@ -80,12 +80,10 @@ To claim points for the highest level of education in Canada, the granting insti
 
 ## Regulated occupation certification
 Expand all
-  * ### When to claim points for regulated occupations
-    * Candidates can claim points if they have a job offer for a regulated occupation and meet certification or licensing requirements.
-    * Only the eligible professional occupations and their professional regulatory associations or issuing government ministry listed in [Step 2 of Foreign Qualification Recognition](https://www.alberta.ca/foreign-qualification-recognition "Foreign Qualification Recognition"), and designated trades, would be considered eligible for this points claim.
-      * A candidate must have the provisional or full licence from their regulating association or ministry.
-      * All Designated or regulated trades are eligible if the individual has a valid Alberta Qualification Certificate, or a trade certificate recognized by Alberta Apprenticeship and Industry Training, in their trade.
-      * Learn more about [becoming a certified Alberta journeyperson.](https://tradesecrets.alberta.ca/become-certified/)
+  * ### When to claim points for professional occupations
+To claim points for a professional occupation, you must:
+    * have a job offer in Alberta for an occupation included on the [Professional Occupations Eligible for Worker EOI Points list](https://www.alberta.ca/system/files/jeti-aaip-regulatory-professional-bodies-weoi-points.pdf)
+    * hold a provisional or full licence or certification issued by the authorized professional regulatory association or government ministry responsible for that occupation
   * ### Claiming points for regulated trades
 To claim the 10 points for working in a regulated occupation on your AAIP Worker Expression of Interest, you must hold one of the following:
     * A valid Alberta Qualification Certificate, or

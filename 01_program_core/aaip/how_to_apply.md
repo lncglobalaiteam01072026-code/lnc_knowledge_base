@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 0ca1d695272bce0f
+content_hash: 231cdace6b798582
 file_role: how_to_apply
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: AAIP
 province: AB
@@ -256,7 +256,7 @@ After receiving the work permit, you can move to Alberta to establish your busin
 #### Important
 The Business Application Approval Letter is **not** a nomination and cannot be used to apply for permanent residence. It recognizes that AAIP approves your Business Application and proposed business outlined in the Business Performance Agreement and expects that you will reside and operate your business in Alberta. The 205(a) Letter of Support will allow you to apply for a work permit to come to Alberta to establish your business.
 #### If your Business Application is declined
-If your Business Application is declined, you will be emailed a decision letter providing the reasons your Business Application was declined. If you identified an immigration representative to act on your behalf for your Business Application, the decision email will be sent to you and copied to your representative.
+If your Business Application is declined, you will be emailed a decision letter providing the reasons your Business Application was declined.
 If you can demonstrate an error was made in assessing your Business Application, you may be eligible to submit a Request for Reconsideration.
 ### Step 6. Establish your business in Alberta
 Upon receiving your Business Application Approval Letter and your work permit, you must:
@@ -323,11 +323,17 @@ A one-time nomination extension may be issued under the Rural Entrepreneur Strea
 IRCC will contact you for further clarification or additional documents for your Application for Permanent Residence. If IRCC approves your application, you and your dependents will receive a permanent resident visa from IRCC.
 Learn more about what to do [after you are nominated](https://www.alberta.ca/aaip-rural-entrepreneur-stream-after-you-are-nominated).
 #### If your Final Report for Nomination is declined
-If your Final Report for Nomination is declined, you will be emailed a decision letter providing the reasons your Business Application was declined. If you identified an immigration representative to act on your behalf for your Business Application, the decision email will be sent to you and copied to your representative.
+If your Final Report for Nomination is declined, you will be emailed a decision letter providing the reasons your Business Application was declined.
 If you can demonstrate an error was made in assessing your Business Application, you may be eligible to submit a Request for Reconsideration.
 ## Request for reconsideration
 All requests for reconsideration are subject to a service fee of $250. Information on how to pay the fee is provided below.
-You may only submit one request for reconsideration for each decision that you receive from AAIP on your Business Application.
+An applicant may submit a Request for Reconsideration for each of the following decisions:
+  * application decline
+  * AAIP withdrawal of a nomination
+  * any other decision expressly identified by AAIP as eligible for reconsideration
+
+
+Requests for reconsideration are only available for final decisions listed above. Procedural, administrative, interim, investigative, or information gathering steps leading to a final decision are not independently eligible for reconsideration.
 Requests will not be processed until full payment is received.
 ### Eligibility for reconsideration
 You may submit a request for reconsideration on the decision of your Business Application only if you meet the following criteria.

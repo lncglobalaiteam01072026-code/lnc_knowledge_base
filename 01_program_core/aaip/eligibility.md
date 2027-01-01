@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 493638fe81ef55e8
+content_hash: 6b7b3dbf71c8152f
 file_role: eligibility
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: AAIP
 province: AB
@@ -46,9 +46,9 @@ The Rural Entrepreneur Stream allows Alberta to nominate qualified and capable e
 ### Entrepreneurs
 An entrepreneur is a person who sets up a business with the aim to make a profit. An entrepreneur is commonly seen as an innovator, a source of new ideas, goods, services, and business/or procedures.
 Entrepreneurs play a key role in Alberta’s economy, using their skills and initiative to anticipate needs and create jobs for Albertans. Entrepreneurs who prove to be successful in taking on the risks of establishing a business are rewarded with profits and continued growth opportunities.
-The Alberta Advantage Immigration Program (AAIP) defines rural Alberta communities as any community with a population of less than 100,000. The AAIP uses the most recent census from [Statistics Canada](https://www12.statcan.gc.ca/census-recensement/2016/as-sa/fogs-spg/Facts-pr-eng.cfm?Lang=Eng&GK=PR&GC=48&TOPIC=1) to determine a community’s population. In addition, the community must be outside of the Calgary and Edmonton Census Metropolitan Area. More information can be found at:
-  * [Calgary Census Metropolitan Area](https://www12.statcan.gc.ca/census-recensement/2016/as-sa/fogs-spg/Facts-cma-eng.cfm?LANG=eng&GK=CMA&GC=825)
-  * [Edmonton Census Metropolitan Area](https://www12.statcan.gc.ca/census-recensement/2016/as-sa/fogs-spg/Facts-cma-eng.cfm?LANG=Eng&GK=CMA&GC=835)
+The Alberta Advantage Immigration Program (AAIP) defines rural Alberta communities as any community with a population of less than 100,000. The AAIP uses the most recent census from [Statistics Canada](https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1348193&CVD=1348194&CPV=A&CST=01012021&CLV=1&MLV=3) to determine a community’s population. In addition, the community must be outside of the Calgary and Edmonton Census Metropolitan Area. More information can be found at:
+  * [Calgary Census Metropolitan Area](https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1348193&CVD=1348199&CPV=825&CST=01012021&CLV=2&MLV=3)
+  * [Edmonton Census Metropolitan Area](https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1348193&CVD=1348199&CPV=835&CST=01012021&CLV=2&MLV=3)
   * rural Alberta communities information is in the [Rural Entrepreneur Stream Community Guide](https://www.alberta.ca/system/files/custom_downloaded_images/lbr-aaip-rural-entrepreneur-stream-community-guide.pdf "lbr-aaip-rural-entrepreneur-stream-community-guide.pdf")
 
 

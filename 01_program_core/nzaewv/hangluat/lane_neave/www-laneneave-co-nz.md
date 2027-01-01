@@ -1,12 +1,12 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: a5a97862cb11f61a
+content_hash: 431d02de7dbe3c2d
 country: NZ
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 0.8
 program: NZAEWV
 retrieval_strategy: direct
@@ -17,6 +17,9 @@ topic: guide
 version: '1.0'
 ---
 
+![](https://www.laneneave.co.nz/wp-content/webp-express/webp-images/uploads/2026/12/Heading-3-300x300.png.webp)Our offices will be officially closed from **24 December 2026 to 13 January 2027** while our team takes a well-earned summer break. Our offices will reopen from 14 January 2027.
+We will have limited availability across some teams during this period to assist with urgent matters.
+From everyone at Lane Neave, we wish you a safe and happy holiday season.
 [![Lane Neave](https://www.laneneave.co.nz/wp-content/themes/lane-neave/images/logo.svg)](https://www.laneneave.co.nz)
 About  Our Services  [Our People](https://www.laneneave.co.nz/</our-people/?_people_roles=partners>) Careers  [News & Events](https://www.laneneave.co.nz/</news-events/>) [Contact](https://www.laneneave.co.nz/</contact/>)
 [Menu](https://www.laneneave.co.nz/<#>)
@@ -34,6 +37,7 @@ About  Our Services  [Our People](https://www.laneneave.co.nz/</our-people/?_peo
   * [Our Services](https://www.laneneave.co.nz/our-services/)
   * [Business Law](https://www.laneneave.co.nz/our-services/business-law/)
     * [Agribusiness Law](https://www.laneneave.co.nz/our-services/business-law/agribusiness/)
+    * [AI and Cybersecurity](https://www.laneneave.co.nz/our-services/business-law/ai-and-cybersecurity/)
     * [Banking & Financial Services Law](https://www.laneneave.co.nz/our-services/business-law/banking-finance-services-law/)
     * [Business Succession Planning Law](https://www.laneneave.co.nz/our-services/business-law/succession-planning/)
     * [Capital Raising & Investments](https://www.laneneave.co.nz/our-services/business-law/capital-raising-investments/)
@@ -55,10 +59,11 @@ About  Our Services  [Our People](https://www.laneneave.co.nz/</our-people/?_peo
     * [Privacy Law](https://www.laneneave.co.nz/our-services/business-law/privacy-law/)
     * [Property Law](https://www.laneneave.co.nz/our-services/business-law/property/)
     * [Public Law](https://www.laneneave.co.nz/our-services/business-law/public-law/)
-    * [Trust and wealth management](https://www.laneneave.co.nz/our-services/business-law/trust-wealth-management/)
-    * [Technology Law](https://www.laneneave.co.nz/our-services/business-law/technology-law/)
     * [Resource Management / Environmental / Planning Law](https://www.laneneave.co.nz/our-services/business-law/resource-management-environmental/)
     * [Retirement villages and aged care](https://www.laneneave.co.nz/our-services/business-law/retirement-villages-and-aged-care/)
+    * [Startups](https://www.laneneave.co.nz/our-services/business-law/startups/)
+    * [Technology Law](https://www.laneneave.co.nz/our-services/business-law/technology-law/)
+    * [Trust and wealth management](https://www.laneneave.co.nz/our-services/business-law/trust-wealth-management/)
     * [Web3 & Digital Assets](https://www.laneneave.co.nz/our-services/business-law/web3-digital-assets/)
     * [Workplace Law](https://www.laneneave.co.nz/our-services/business-law/workplace-law/)
   * [Personal Law](https://www.laneneave.co.nz/our-services/personal-law/)
@@ -96,6 +101,7 @@ About  Our Services  [Our People](https://www.laneneave.co.nz/</our-people/?_peo
   * [Our Services](https://www.laneneave.co.nz/our-services/)
   * [Business Law](https://www.laneneave.co.nz/our-services/business-law/)
     * [Agribusiness Law](https://www.laneneave.co.nz/our-services/business-law/agribusiness/)
+    * [AI and Cybersecurity](https://www.laneneave.co.nz/our-services/business-law/ai-and-cybersecurity/)
     * [Banking & Financial Services Law](https://www.laneneave.co.nz/our-services/business-law/banking-finance-services-law/)
     * [Business Succession Planning Law](https://www.laneneave.co.nz/our-services/business-law/succession-planning/)
     * [Capital Raising & Investments](https://www.laneneave.co.nz/our-services/business-law/capital-raising-investments/)
@@ -117,10 +123,11 @@ About  Our Services  [Our People](https://www.laneneave.co.nz/</our-people/?_peo
     * [Privacy Law](https://www.laneneave.co.nz/our-services/business-law/privacy-law/)
     * [Property Law](https://www.laneneave.co.nz/our-services/business-law/property/)
     * [Public Law](https://www.laneneave.co.nz/our-services/business-law/public-law/)
-    * [Trust and wealth management](https://www.laneneave.co.nz/our-services/business-law/trust-wealth-management/)
-    * [Technology Law](https://www.laneneave.co.nz/our-services/business-law/technology-law/)
     * [Resource Management / Environmental / Planning Law](https://www.laneneave.co.nz/our-services/business-law/resource-management-environmental/)
     * [Retirement villages and aged care](https://www.laneneave.co.nz/our-services/business-law/retirement-villages-and-aged-care/)
+    * [Startups](https://www.laneneave.co.nz/our-services/business-law/startups/)
+    * [Technology Law](https://www.laneneave.co.nz/our-services/business-law/technology-law/)
+    * [Trust and wealth management](https://www.laneneave.co.nz/our-services/business-law/trust-wealth-management/)
     * [Web3 & Digital Assets](https://www.laneneave.co.nz/our-services/business-law/web3-digital-assets/)
     * [Workplace Law](https://www.laneneave.co.nz/our-services/business-law/workplace-law/)
   * [Personal Law](https://www.laneneave.co.nz/our-services/personal-law/)
@@ -160,52 +167,52 @@ Our unique place in the legal services market allows us to provide the legal cap
 [Search for a lawyer](https://www.laneneave.co.nz/our-people/) [Contact us today](https://www.laneneave.co.nz/contact/)
 ## News, insights and events
 [View More](https://www.laneneave.co.nz/</news-events/>)
-[Immigration](https://www.laneneave.co.nz/news-events-category/immigration/) 18/09/2026
-##### Tougher Approach Being Applied to Active Investor Plus Managed Funds and Direct Investments
-Immigration New Zealand has announced significant changes to the requirements for approved managed funds and direct investments under the... Read More
-[](https://www.laneneave.co.nz/news-events/tougher-approach-active-investor-plus-managed-funds-direct-investments/)
-[Estate Planning and Wealth Management](https://www.laneneave.co.nz/news-events-category/estate-planning-and-wealth-management/)[Lifelaw](https://www.laneneave.co.nz/news-events-category/lifelaw/) 17/09/2026
-##### Four considerations for smooth succession planning
-Succession planning is a big job – it involves family, business and considerations for the future of each, which,... Read More
-[](https://www.laneneave.co.nz/news-events/four-considerations-succession-planning/)
-[Estate Planning and Wealth Management](https://www.laneneave.co.nz/news-events-category/estate-planning-and-wealth-management/)[Relationship property](https://www.laneneave.co.nz/news-events-category/relationship-property/) 15/09/2026
-##### Your Relationship Property Agreement will outlive you – is it up to the task?
-If you and your spouse or partner have signed a Contracting Out Agreement, a recent Supreme Court decision has... Read More
-[](https://www.laneneave.co.nz/news-events/relationship-property-agreement-rimmer-wilton/)
-[Immigration](https://www.laneneave.co.nz/news-events-category/immigration/) 29/09/2026
-##### New Invest NZ Guidance Released for Approvals and Recertification of Active Investor Plus Managed Funds and Direct Investments
-Invest NZ has published anticipated guidance updates designed to assist managed fund and direct investment applicants under the Active... Read More
-[](https://www.laneneave.co.nz/news-events/new-investnz-guidance-active-investor-plus-managed-funds-direct-investments/)
-[Employment](https://www.laneneave.co.nz/news-events-category/employment/) 23/09/2026
-##### Talk Is Expensive: The Cost of Breaching a Settlement Agreement
-Have you ever felt the urge to complain to friends, family or even social media followers, about that awful... Read More
-[](https://www.laneneave.co.nz/news-events/the-cost-of-breaching-a-settlement-agreement/)
-[Immigration](https://www.laneneave.co.nz/news-events-category/immigration/) 18/09/2026
-##### Tougher Approach Being Applied to Active Investor Plus Managed Funds and Direct Investments
-Immigration New Zealand has announced significant changes to the requirements for approved managed funds and direct investments under the... Read More
-[](https://www.laneneave.co.nz/news-events/tougher-approach-active-investor-plus-managed-funds-direct-investments/)
-[Estate Planning and Wealth Management](https://www.laneneave.co.nz/news-events-category/estate-planning-and-wealth-management/)[Lifelaw](https://www.laneneave.co.nz/news-events-category/lifelaw/) 17/09/2026
-##### Four considerations for smooth succession planning
-Succession planning is a big job – it involves family, business and considerations for the future of each, which,... Read More
-[](https://www.laneneave.co.nz/news-events/four-considerations-succession-planning/)
-[Estate Planning and Wealth Management](https://www.laneneave.co.nz/news-events-category/estate-planning-and-wealth-management/)[Relationship property](https://www.laneneave.co.nz/news-events-category/relationship-property/) 15/09/2026
-##### Your Relationship Property Agreement will outlive you – is it up to the task?
-If you and your spouse or partner have signed a Contracting Out Agreement, a recent Supreme Court decision has... Read More
-[](https://www.laneneave.co.nz/news-events/relationship-property-agreement-rimmer-wilton/)
-[Immigration](https://www.laneneave.co.nz/news-events-category/immigration/) 29/09/2026
-##### New Invest NZ Guidance Released for Approvals and Recertification of Active Investor Plus Managed Funds and Direct Investments
-Invest NZ has published anticipated guidance updates designed to assist managed fund and direct investment applicants under the Active... Read More
-[](https://www.laneneave.co.nz/news-events/new-investnz-guidance-active-investor-plus-managed-funds-direct-investments/)
-[Employment](https://www.laneneave.co.nz/news-events-category/employment/) 23/09/2026
-##### Talk Is Expensive: The Cost of Breaching a Settlement Agreement
-Have you ever felt the urge to complain to friends, family or even social media followers, about that awful... Read More
-[](https://www.laneneave.co.nz/news-events/the-cost-of-breaching-a-settlement-agreement/)
-[Immigration](https://www.laneneave.co.nz/news-events-category/immigration/) 18/09/2026
-##### Tougher Approach Being Applied to Active Investor Plus Managed Funds and Direct Investments
-Immigration New Zealand has announced significant changes to the requirements for approved managed funds and direct investments under the... Read More
-[](https://www.laneneave.co.nz/news-events/tougher-approach-active-investor-plus-managed-funds-direct-investments/)
+[Dispute Resolution and Litigation](https://www.laneneave.co.nz/news-events-category/dispute-resolution-and-litigation/)[Employment](https://www.laneneave.co.nz/news-events-category/employment/)[General News](https://www.laneneave.co.nz/news-events-category/general-news/) 11/12/2026
+##### Lane Neave ranked in three practice areas in Chambers 2027
+Lane Neave’s legal expertise has been recognised again by Chambers and Partners, with rankings across three practice areas. Lane... Read More
+[](https://www.laneneave.co.nz/news-events/lane-neave-ranked-three-practice-areas-chambers-2027/)
+[Property](https://www.laneneave.co.nz/news-events-category/property/) 08/12/2026
+##### Shake-Up: New Zealand’s EPB Regime Overhauled
+New Zealand’s earthquake-prone building (EPB) legislation has been overhauled again. The Building (Earthquake-prone Buildings) Amendment Act 2026 received Royal... Read More
+[](https://www.laneneave.co.nz/news-events/shake-up-new-zealands-epb-regime-overhauled/)
+[Dispute Resolution and Litigation](https://www.laneneave.co.nz/news-events-category/dispute-resolution-and-litigation/)[Property](https://www.laneneave.co.nz/news-events-category/property/) 07/12/2026
+##### When Parental Contributions Lead to Property Disputes: Lessons from Crimson v Blue
+In the recent decision of Crimson v Blue, the High Court considered whether a mother’s contribution towards the purchase... Read More
+[](https://www.laneneave.co.nz/news-events/parental-contributions-property-disputes-crimson-blue/)
+[General News](https://www.laneneave.co.nz/news-events-category/general-news/) 22/12/2026
+##### Making a difference: celebrating our pro bono year
+Over $137,000 of legal support for community organisations and individuals in 2026. Lane Neave is proud to share the... Read More
+[](https://www.laneneave.co.nz/news-events/making-a-difference-celebrating-our-pro-bono-year-2026/)
+[General News](https://www.laneneave.co.nz/news-events-category/general-news/) 15/12/2026
+##### Lane Neave announces new Partner and 2027 promotions
+Lane Neave is pleased to announce the appointment of Giana Fyfe to the Partnership, alongside six further promotions across... Read More
+[](https://www.laneneave.co.nz/news-events/lane-neave-announces-new-partner-2027-promotions/)
+[Dispute Resolution and Litigation](https://www.laneneave.co.nz/news-events-category/dispute-resolution-and-litigation/)[Employment](https://www.laneneave.co.nz/news-events-category/employment/)[General News](https://www.laneneave.co.nz/news-events-category/general-news/) 11/12/2026
+##### Lane Neave ranked in three practice areas in Chambers 2027
+Lane Neave’s legal expertise has been recognised again by Chambers and Partners, with rankings across three practice areas. Lane... Read More
+[](https://www.laneneave.co.nz/news-events/lane-neave-ranked-three-practice-areas-chambers-2027/)
+[Property](https://www.laneneave.co.nz/news-events-category/property/) 08/12/2026
+##### Shake-Up: New Zealand’s EPB Regime Overhauled
+New Zealand’s earthquake-prone building (EPB) legislation has been overhauled again. The Building (Earthquake-prone Buildings) Amendment Act 2026 received Royal... Read More
+[](https://www.laneneave.co.nz/news-events/shake-up-new-zealands-epb-regime-overhauled/)
+[Dispute Resolution and Litigation](https://www.laneneave.co.nz/news-events-category/dispute-resolution-and-litigation/)[Property](https://www.laneneave.co.nz/news-events-category/property/) 07/12/2026
+##### When Parental Contributions Lead to Property Disputes: Lessons from Crimson v Blue
+In the recent decision of Crimson v Blue, the High Court considered whether a mother’s contribution towards the purchase... Read More
+[](https://www.laneneave.co.nz/news-events/parental-contributions-property-disputes-crimson-blue/)
+[General News](https://www.laneneave.co.nz/news-events-category/general-news/) 22/12/2026
+##### Making a difference: celebrating our pro bono year
+Over $137,000 of legal support for community organisations and individuals in 2026. Lane Neave is proud to share the... Read More
+[](https://www.laneneave.co.nz/news-events/making-a-difference-celebrating-our-pro-bono-year-2026/)
+[General News](https://www.laneneave.co.nz/news-events-category/general-news/) 15/12/2026
+##### Lane Neave announces new Partner and 2027 promotions
+Lane Neave is pleased to announce the appointment of Giana Fyfe to the Partnership, alongside six further promotions across... Read More
+[](https://www.laneneave.co.nz/news-events/lane-neave-announces-new-partner-2027-promotions/)
+[Dispute Resolution and Litigation](https://www.laneneave.co.nz/news-events-category/dispute-resolution-and-litigation/)[Employment](https://www.laneneave.co.nz/news-events-category/employment/)[General News](https://www.laneneave.co.nz/news-events-category/general-news/) 11/12/2026
+##### Lane Neave ranked in three practice areas in Chambers 2027
+Lane Neave’s legal expertise has been recognised again by Chambers and Partners, with rankings across three practice areas. Lane... Read More
+[](https://www.laneneave.co.nz/news-events/lane-neave-ranked-three-practice-areas-chambers-2027/)
 ## Careers
-We're an award-winning firm that handles interesting and diverse work, and has a great culture; want to be part of it? 
+We’re an award-winning firm that handles interesting and diverse work, and has a great culture; want to be part of it? 
 [Careers at Lane Neave](https://www.laneneave.co.nz/careers/)
 [ ![](https://www.laneneave.co.nz/wp-content/webp-express/webp-images/uploads/2025/12/TeUruTaTangata_Logo_Members_colour-1000px-e1767816237546.jpg.webp) ](https://workplaceinclusion.org.nz/)
 [ ![](https://www.laneneave.co.nz/wp-content/webp-express/webp-images/uploads/2023/02/Group-57.jpg.webp) ](https://www.toitu.co.nz/)
@@ -213,13 +220,14 @@ We're an award-winning firm that handles interesting and diverse work, and has a
 [ ![](https://www.laneneave.co.nz/wp-content/webp-express/webp-images/uploads/2026/01/GEC-Signatory-Logo-2025-colour-e1767816265458.png.webp) ](https://lawsociety.org.nz)
 ![Lane Neave](https://www.laneneave.co.nz/wp-content/themes/lane-neave/images/logo-white.svg)
 **Newsletter Signup**
-Email
+Company
 This field is for validation purposes and should be left unchanged.
 Newsletter
 Sign me up
 Δ
 ##### Business Law
   * [Agribusiness](https://www.laneneave.co.nz/our-services/business-law/agribusiness/)
+  * [AI and Cybersecurity](https://www.laneneave.co.nz/our-services/business-law/ai-and-cybersecurity/)
   * [Banking & Financial Services](https://www.laneneave.co.nz/our-services/business-law/banking-finance-services-law/)
   * [Capital Raising & Investments](https://www.laneneave.co.nz/our-services/business-law/capital-raising-investments/)
   * [China Desk](https://www.laneneave.co.nz/our-services/business-law/china-desk/)
@@ -241,7 +249,7 @@ Sign me up
   * [Property](https://www.laneneave.co.nz/our-services/business-law/property/)
   * [Public Law](https://www.laneneave.co.nz/our-services/business-law/public-law/)
   * [Resource Management / Environmental / Planning](https://www.laneneave.co.nz/our-services/business-law/resource-management-environmental/)
-  * [Start-ups](https://www.laneneave.co.nz/our-services/business-law/start-ups-law/)
+  * [Startups](https://www.laneneave.co.nz/our-services/business-law/startups/)
   * [Technology Law](https://www.laneneave.co.nz/our-services/business-law/technology-law/)
   * [Trust and wealth management](https://www.laneneave.co.nz/our-services/business-law/trust-wealth-management/)
   * [Web3 & Digital Assets](https://www.laneneave.co.nz/our-services/business-law/web3-digital-assets/)
@@ -268,7 +276,7 @@ Sign me up
 **Queenstown / Tāhuna** Level 1, 2 Memorial Street Queenstown 9300 [+64 3 409 0321](tel:6434090321)
 [](https://www.facebook.com/laneneavelawyers/) [](https://www.linkedin.com/company/lane-neave)
 [Online Payments](https://www.laneneave.co.nz/</online-payments/>)
-© Lane Neave 2026
+© Lane Neave 2027
 [Privacy Policy](https://www.laneneave.co.nz/</privacy-policy/>) [Sitemap](https://www.laneneave.co.nz/</sitemap/>)
 We use cookies on our website to give you the most relevant experience by remembering your preferences and repeat visits. By clicking “Accept All”, you consent to the use of ALL the cookies. However, you may visit "Cookie Settings" to provide a controlled consent.
 Cookie SettingsAccept All
@@ -304,7 +312,6 @@ Others
 Other uncategorized cookies are those that are being analyzed and have not been classified into a category as yet. 
 SAVE & ACCEPT
 "*" indicates required fields
-This field is hidden when viewing the form
 Requested PDF
 First name*
 Last name*

@@ -1,11 +1,11 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 22fdf79269091b72
+content_hash: 7087b40e522f076f
 country: NZ
 file_role: work_visa_overview
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: NZAEWV
 retrieval_strategy: direct
@@ -138,7 +138,12 @@ You must provide evidence that the funds or assets you intend to use for your in
 
 This includes all entity shares, if you are purchasing your nominated business through a New Zealand resident entity (an organisation that is treated as a New Zealand resident for tax purposes). You might also be asked to provide evidence of the shareholding structure.
 
-If you own an investment jointly with someone who is not your partner or dependent child, you can nominate the value of your share for your investment.
+If you purchase the business through a New Zealand resident entity, all shares in that entity must be held either:
+
+- by you, or
+- jointly by you and another person included in your visa application.
+
+If you own an investment jointly with someone who is not included in your visa application, you can nominate the value of your share for your investment.
 
 #### Evidence of funds or assets
 
@@ -206,9 +211,10 @@ You must have at least 3 years of acceptable business experience for this visa.
 
 Acceptable business experience can be:
 
-- paid self-employment in a business, charity, or non-governmental organisation operating in a commercial environment, with:
-  - at least 5 full-time employees, or
-  - an annual revenue of at least NZD $1 million
+- paid self-employment in a business, charity, or non-governmental organisation operating in a commercial environment, where you:
+  - owned at least 25% of the business
+  - were actively involved full-time in managing and operating the business, and
+  - had at least 5 full-time employees or had an annual revenue of at least NZD $1 million.
 - paid senior management level experience in a business, charity, or non-governmental organisation operating in a commercial environment, with
   - at least 5 full-time employees under your direct management, and
   - an annual turnover of at least NZD $5 million.

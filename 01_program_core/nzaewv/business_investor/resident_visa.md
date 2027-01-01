@@ -1,11 +1,11 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: f358c903fcab8ad3
+content_hash: ddaf2c07145f27dd
 country: NZ
 file_role: resident_visa
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 0.9
 program: NZAEWV
 retrieval_strategy: direct
@@ -217,13 +217,17 @@ Partnership and how to prove it
 
 Bringing children
 
-If your partner or dependent children have, or applied for, a New Zealand temporary entry visa based on their relationship with you, you must include them in your residence application.
+If your partner or dependent children have, or have applied for, a New Zealand temporary entry visa based on their relationship with you, you must include them in your residence application.
+
+If your children are already in New Zealand, they must be here lawfully, even if you do not include them in your application. If they are not, for example they do not have a valid visa, your application will be declined.
+
+[If your child stays in New Zealand after their visa expires](/process-to-apply/once-you-have-a-visa/if-you-stay-in-new-zealand-after-your-visa-expires/if-your-child-stays-in-new-zealand-after-their-visa-expires/)
 
 #### English language requirement for family
 
 Your partner and dependent children aged 16 or older must speak English or pay for classes to learn English in New Zealand.
 
-There are 3 ways your partner and dependent children aged 16 or older can show us they speak Englis, through:
+There are 3 ways your partner and dependent children aged 16 or older can show us they speak English, through:
 
 - their citizenship, where they studied and the qualifications they gained
 - English language tests

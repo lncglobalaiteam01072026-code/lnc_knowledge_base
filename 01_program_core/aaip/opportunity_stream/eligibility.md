@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 97e3800fbb4f8455
+content_hash: e8d4228fb443bf16
 file_role: eligibility
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: AAIP
 province: AB
@@ -122,7 +122,7 @@ Individuals working in the following occupations at the time of submission and a
 *This National Occupation Classification (NOC) code consists of both eligible occupations and ineligible occupations. The ‘Occupation’ column specifies which occupations are ineligible for each NOC Code listed.NOC code (2021): 85121. NOC TEER category: 5. Occupation: Landscaping and grounds maintenance labourers.
 If you are unsure whether your occupation is on this list:
   * find your occupation on the [NOC website](https://noc.esdc.gc.ca/Home/), based on your job title and job duties
-  * [contact the Alberta Advantage Immigration Program](https://extern.labour.alberta.ca/FeedbackForm/Immigration/Opportunity)
+  * [contact the Alberta Advantage Immigration Program](https://www.alberta.ca/contact-opportunity-alberta "Contact Opportunity Alberta")
 
 
 ### Post-Graduation Work Permit holders

@@ -1,12 +1,12 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 27872c4a42392abd
+content_hash: e4e3ffa2cb394cee
 country: NZ
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 0.9
 program: NZAEWV
 retrieval_strategy: direct
@@ -53,10 +53,15 @@ Business stage or typeNgā momo āhuatanga pakihi
 ### [Maintaining](https://www.business.govt.nz/</business-stage-or-type/maintaining-your-business>)
 ### [Dealing with tough times](https://www.business.govt.nz/</business-stage-or-type/dealing-with-tough-times>)
 ### [Selling, closing or stepping away](https://www.business.govt.nz/</business-stage-or-type/selling-closing-or-stepping-away>)
-## Responding to a weather event
-Extreme weather events and natural hazards can happen throughout New Zealand, at any time. Make sure your business is prepared for the unexpected. Find out what to do during and after an emergency, and how to plan for future events.
-[Extreme weather information for businesses](https://www.business.govt.nz/</operations/extreme-weather-information>)
-![Red and white 'road closed' sign in the middle of a road, with orange road cones either side](https://admin.business.govt.nz/assets/Uploads/CTA-Images/road-closed-sign__FocusFillWyIwLjAwIiwiMC4wMCIsNDcwLDM2Nl0_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp)
+## Be ready for AI-enabled cyber scams and attacks
+AI is making cyber scams and attacks faster and harder to spot or detect. Find out how to protect your business, recognise suspicious activity and respond if something goes wrong.
+[Be ready for AI-enabled cyber scams and attacks](https://www.business.govt.nz/</operations/be-ready-for-ai-enabled-cyber-scams-and-attacks>)
+![Photo of a person standing at a computer and using a phone. The photo is shot through a glass which has made reflections in the foreground, and has a view out to houses on a hill in the background.](https://admin.business.govt.nz/assets/Uploads/CTA-Images/personstandingwith3screens780033-img_8206__FocusFillWyIwLjAwIiwiMC4wMCIsNDcwLDM2Nl0_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp)
+## Check your idea for a business name
+Choosing the perfect name for your business takes time, energy and patience. Use the ONECheck tool to make your job easier. 
+It's a free tool that checks availability of business names, web domains and trade marks in one search.
+[ONECheck](https://www.business.govt.nz/</browse-our-resource-library/onecheck>)
+![Two women talking to each other in an office.](https://admin.business.govt.nz/assets/Uploads/Featured/Two-women-talking__FocusFillWyIwLjAwIiwiMC4wMCIsNDcwLDM2Nl0_ExtRewriteWyJwbmciLCJ3ZWJwIl0.webp)
 ## Learn the skills you need to succeed
 [ See all learning resources ](https://www.business.govt.nz/</browse-our-resource-library?type=learning-resource>)
 Learn from experts on topics that will help your business start off well, grow and succeed. From AI tools that can help you, to tips for giving feedback to your employees, explore these learning resources when you want to build your business strengths.
@@ -81,28 +86,44 @@ Reducing the stress of financial management is good for your mental health and w
 Discover grants, tax incentives, and startup support to help you drive innovation in your business.
 Innovation Services can help you find funding for future talent, research and development initiatives, or taking innovations to market.
 [Innovation funding](https://www.business.govt.nz/</tax-and-money/innovation-funding>)
-![Young smiling woman selecting a button on a touch-screen monitor, in a manufacturing warehouse](https://admin.business.govt.nz/assets/Homepage/Innovation-services__FocusFillWyIwLjAwIiwiMC4wMCIsNDcwLDM2Nl0_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp)
+![Young smiling woman selecting a button on a touch-screen monitor, in a manufacturing warehouse](https://admin.business.govt.nz/assets/LearningResources/Homepage/Innovation-services__FocusFillWyIwLjAwIiwiMC4wMCIsNDcwLDM2Nl0_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp)
 ## Popular tools
 tool
-### [Cash Flow Forecaster ](https://www.business.govt.nz/</browse-our-resource-library/cash-flow-forecaster>)
-Start your cash flow forecast with our tool. Forecasting will help you understand your business health. 
+### [Choose Business Structure ](https://www.business.govt.nz/</browse-our-resource-library/choose-business-structure>)
+There are different ways to structure your business, and each comes with different legal and financial responsibilities. Most businesses in New Zealand are sole traders, companies, or partnerships. Try our tool to help you choose the best structure for your business. 
 tool
-### [Employee Cost Calculator ](https://www.business.govt.nz/</browse-our-resource-library/employee-cost-calculator>)
-The Employee Cost Calculator will help you gain the confidence you need to take that important next business step of employing staff.
-tool
-### [Employment agreement builder ](https://www.business.govt.nz/</browse-our-resource-library/employment-agreement-builder>)
-Our tool helps you create contracts tailored to your business and to each person you employ. 
+### [ONECheck ](https://www.business.govt.nz/</browse-our-resource-library/onecheck>)
+Use ONECheck to see if your business name idea is already being used. ONECheck searches business names, trade marks, website domains and social media usernames all in one place, making it quick and easy to see what’s available.
 tool
 ### [Funding Explorer ](https://www.business.govt.nz/</browse-our-resource-library/funding-explorer>)
-Finding the right funding can be challenging. Funding explorer brings together a range of opportunities from across government in one place, helping you discover options that may be suitable for your business. Use the filters to find funding relevant to your sector and business goals.
-## Check your idea for a business name
-Choosing the perfect name for your business takes time, energy and patience. Use the ONECheck tool to make your job easier. 
-It's a free tool that checks availability of business names, web domains and trade marks in one search.
-[ONECheck](https://www.business.govt.nz/</browse-our-resource-library/onecheck>)
-![Two women talking to each other in an office.](https://admin.business.govt.nz/assets/Uploads/Featured/Two-women-talking__FocusFillWyIwLjAwIiwiMC4wMCIsNDcwLDM2Nl0_ExtRewriteWyJwbmciLCJ3ZWJwIl0.webp)
+Finding the right funding can be challenging. Funding explorer brings together a range of opportunities from across government in one place, helping you discover options relevant to your sector and business goals.
+tool
+### [Cash Flow Forecaster ](https://www.business.govt.nz/</browse-our-resource-library/cash-flow-forecaster>)
+Forecast your cash flow for the next 12 months and see how money could move in and out of your business. Start with a typical month, adjust for changes you expect, and test different scenarios to help you plan with confidence.
+tool
+### [Employee Cost Calculator ](https://www.business.govt.nz/</browse-our-resource-library/employee-cost-calculator>)
+Work out the full cost of hiring a new employee, not just their salary. This calculator includes costs you’ll need to pay, such as KiwiSaver and ACC. It also covers additional and role-specific costs like recruitment, equipment and training. 
+tool
+### [Employment Agreement Builder ](https://www.business.govt.nz/</browse-our-resource-library/employment-agreement-builder>)
+Our tool helps you create contracts tailored to your business and to each person you employ. 
+tool
+### [Rules and Regulations ](https://www.business.govt.nz/</browse-our-resource-library/rules-and-regulations>)
+The Rules and Regulations directory makes managing government compliance easy. Save valuable time and discover what requirements apply to you and your business.
 ## Latest news and updates
 [ See all news ](https://www.business.govt.nz/</news>)
 Keep up to date with news from across government to help small businesses.
+![](https://admin.business.govt.nz/assets/Uploads/News-images/export-credit-news-image__FocusFillWyIwLjAwIiwiMC4wMCIsNTQwLDMwNV0_ExtRewriteWyJ3ZWJwIiwid2VicCJd.webp)
+ArticleDecember 17, 2026
+### [Our new business tools are ready to use ](https://www.business.govt.nz/</news/our-new-business-tools-are-ready-to-use>)
+We’ve rolled out a suite of interactive tools with enhanced features to help you save time, make smarter decisions, and grow your business.
+![Two women with their arms around each other high fiving and smiling](https://admin.business.govt.nz/assets/Uploads/News-images/666946-shutterstock_2176610639-web-optimised-1920px-webp__FocusFillWyIwLjAwIiwiMC4wMCIsNTQwLDMwNV0_ExtRewriteWyJ3ZWJwIiwid2VicCJd.webp)
+ArticleNovember 16, 2026
+### [Get ready for the holiday rush ](https://www.business.govt.nz/</news/black-friday-sales>)
+The Christmas period can be a busy time for businesses, with more promotions, more customers and potentially more sales. Before the rush begins, make sure you know your responsibilities to customers.
+![Light bulb which is lit with someone holding their hand over the top of it](https://admin.business.govt.nz/assets/Uploads/News-images/Light_bulb_Innovation__FocusFillWyItMC4wOCIsIjAuMTUiLDU0MCwzMDVd_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp)
+ArticleOctober 07, 2026
+### [New global ranking shows innovation opportunities ](https://www.business.govt.nz/</news/new-global-ranking-shows-innovation-opportunities>)
+The 2026 Global Innovation Index (GII) shows how New Zealand’s innovation ranks on a global scale. Read our key takeaways and how businesses can deliver practical innovation to achieve growth.
 ![Open laptop with hands on keyboard, looking at funding explorer tool page](https://admin.business.govt.nz/assets/Uploads/Featured/13049-BGOVT-Fundung-Explorer-Tool-Desktop-600x320__FocusFillWyIwLjAwIiwiMC4wMCIsNTQwLDMwNV0_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp)
 ArticleAugust 19, 2026
 ### [Funding explorer: helping businesses find funding opportunities in one place ](https://www.business.govt.nz/</news/looking-for-funding-try-funding-explorer>)
@@ -115,10 +136,6 @@ Discover how Business Mentors New Zealand is using AI to help small business own
 ArticleAugust 14, 2026
 ### [Know your obligations and keep your customers safe ](https://www.business.govt.nz/</news/know-your-obligations-and-keep-your-customers-safe>)
 Product safety is an important part of running a business. Learn from the Commerce Commission’s latest safety videos to cut your business risk.
-![A woman stands smiling in a busy warehouse office, holding her cellphone with a laptop behind her.](https://admin.business.govt.nz/assets/Uploads/Featured/Cyber-Smart-week-2026__FocusFillWyItMC4xMiIsIjAuMDkiLDU0MCwzMDVd_ExtRewriteWyJqcGciLCJ3ZWJwIl0.webp)
-ArticleAugust 14, 2026
-### [AI is changing cyber threats. Are you ready? ](https://www.business.govt.nz/</news/ai-is-changing-cyber-threats-are-you-ready>)
-With AI, scams are becoming more convincing, attacks are happening faster, and cyber criminals are finding new ways to target businesses every day.
 [ See all news ](https://www.business.govt.nz/</news>)
 Business.govt.nz makes it easier for small businesses in New Zealand to understand and comply with government, and succeed. We do this by packaging content and advice from across government into tools and resources designed with small business in mind.
 [Learn more about us](https://www.business.govt.nz/</about-us>)
@@ -126,11 +143,6 @@ Business.govt.nz makes it easier for small businesses in New Zealand to understa
 Sign up to the business.govt.nz newsletter to get useful updates and a monthly newsletter with the latest law changes and government news for business.
 Subscribe 
 Close dialog
-## Stay up to date with our newsletter.
-Sign up to the business.govt.nz newsletter to get useful updates and a monthly newsletter with the latest law changes and government news for business.
-Submitting your request...
-Enter your email address 
-Subscribe 
 ### Help make Business.govt.nz better
   * [Contribute to our content](https://www.business.govt.nz/</contribute-to-our-content>)
 
@@ -140,4 +152,4 @@ Subscribe
 [ Ministry of Business, Innovation and Employment Hīkina Whakatutuki](https://www.mbie.govt.nz)Access Shielded Site for safe help with domestic violence
 [New Zealand GovernmentTe Kāwanatanga O Aotearoa](https://www.govt.nz)
 [Contact us](https://www.business.govt.nz/</contact-us>)[Disclaimers](https://www.business.govt.nz/</disclaimers>)[Privacy policy](https://www.business.govt.nz/</privacy-policy>)[Copyright](https://www.business.govt.nz/</copyright>)[About us](https://www.business.govt.nz/</about-us>)
-Crown copyright © 2026
+Crown copyright © 2027

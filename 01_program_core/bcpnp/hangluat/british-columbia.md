@@ -1,11 +1,11 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: a3d7df25d2444f4a
+content_hash: cd1ba836061d929b
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: BCPNP
 province: BC
@@ -17,558 +17,455 @@ topic: entrepreneur_stream
 version: '1.0'
 ---
 
-[Home](https://sobirovs.com/) » [Business Immigration](https://sobirovs.com/business-immigration/) » [Canada’s Provincial Nominee Programs: A Complete PNP Guide for Entrepreneurs](https://sobirovs.com/business-immigration/pnp-canada/) » BC PNP Entrepreneur Immigration: A Comprehensive Guide
-![5 stars](https://sobirovs.com/wp-content/uploads/2024/07/5-stars.svg)
-Specializing in Canadian Business & Investor Immigration | [![phone](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2016%2016'%3E%3C/svg%3E) +1 416 895 3026](tel:14168953026) | [![phone](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2016%2016'%3E%3C/svg%3E) +1 888 505-3026](tel:18885053026)
-Search
-  * [ ![Four square icons featuring math symbols: plus, minus, multiplication, and equals, each enclosed in a dark border on a light background and arranged in a 2x2 grid.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20194%20194'%3E%3C/svg%3E) Fee Calculator ](https://sobirovs.com/legal-cost-estimator)
+[ Skip to content ](#main)
+[ ![Sobirovs Law Firm](https://sobirovs.com/wp-content/themes/sobirovs/public/build/assets/logo-DMo_-xSK.png) ](https://sobirovs.com/) About Us Business Work Permits Business Immigration Employers Resources
+[ Check your eligibility ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-eligibility-calculator/canadian-business-immigration-pnp-entrepreneur-streams-calculator/>) [ Fee Calculator ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</legal-cost-estimator/>)
+Who We Are 
+###  Experienced Canadian Business Immigration Lawyers 
+Learn about our legal team and how we assist entrepreneurs, investors, and companies in navigating Canadian business immigration with strategic, compliant, and results-focused solutions. 
+[ Explore about us ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/>)
+[ Who We Are  Navigate Canada’s complex immigration system seamlessly with our dedicated business immigration lawyers. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/>) [ Service Standards  Discover the five core principles driving our commitment to exceptional Canadian immigration legal services. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/service-standards/>) [ Our Team  Meet the lawyers behind 14+ years of Canadian business immigration practice. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/our-team/>) [ Our Results  Explore our proven global track record of successful Canadian visa and immigration applications. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/our-results/>) [ Careers  Join our dynamic law firm and advance your legal career shaping the future of Canadian immigration. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/careers/>) [ Contact Us  Call, email or visit our Toronto and Vancouver offices, or send us your question. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</contact/>)
+Business Work Permits 
+###  Canadian Work Permits for Entrepreneurs and Investors 
+Work permit pathways for business owners, senior managers, and skilled professionals relocating to Canada, including intra-company transfers, provincial nominee candidates, and country-specific routes. 
+[ Entrepreneur Work Permits (C11)  Buy or start a business in Canada and run it yourself on an owner-operator work permit. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/c11-work-permit/>) [ Intra-Company Transfers (C61, C62, C63)  Open a Canadian branch or move executives, managers and specialized staff to your Canadian affiliate. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/intra-company-transfer-program/>) [ Work Permits for PNP Candidates (C60)  Work in Canada while you complete a provincial entrepreneur stream on the way to permanent residence. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/c60-work-permit/>) [ C11 Work Permit Renewals  Renew your C11 work permit before it expires and keep your Canadian business running. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</news-publications/c11-work-permit-renewal-as-a-business-owner-what-you-should-know/>) [ Work Permits for US & Mexican Citizens (CUSMA T34–T38)  Trader, investor, professional and intra-company transfer work permits under CUSMA. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/cusma-nafta-work-permit-for-canada/>) [ Work Permits for EU Nationals (CETA T41–T48)  Intra-company transfer, investor and professional work permits for EU citizens and companies. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/ceta-benefits-for-eu-companies/>)
+  * [ Australia ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-australia-to-canada/>)
+  * [ China ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-china-to-canada/>)
+  * [ Hong Kong ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-hongkong-to-canada/>)
+  * [ India ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-india-to-canada/>)
+  * [ Indonesia ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-indonesia-to-canada/>)
+  * [ Japan ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/moving-to-canada-from-japan/>)
+  * [ Mexico ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-mexico-to-canada/>)
+  * [ Nigeria ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-nigeria-to-canada/>)
+  * [ Russia ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-russia-to-canada/>)
+  * [ Singapore ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-singapore-to-canada/>)
+  * [ Vietnam ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-vietnam-to-canada/>)
+  * [ South Africa ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-south-africa-to-canada/>)
+  * [ South Korea ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-south-korea-to-canada/>)
+  * [ Türkiye ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/moving-to-canada-from-turkey/>)
+  * [ UAE ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-uae-to-canada/>)
+  * [ UK ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/moving-to-canada-from-uk/>)
+  * [ United States ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-united-states-to-canada/>)
 
 
-[![Sobirovs Law Firm](https://sobirovs.com/wp-content/uploads/2024/07/logo-new-1.svg)](https://sobirovs.com/ "Sobirovs Law Firm")Sobirovs Law Firm
-  * [About Us](https://sobirovs.com/about-us/)
-    * Who We Are 
-[ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E) About Us We help our clients navigate Canada’s immigration system with ease and provide hassle-free immigration services. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2054%2054'%3E%3C/svg%3E) Service Standards View the five principles on which our service delivery standards are based. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/service-standards/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%200%200'%3E%3C/svg%3E) What to Expect Here are the principles that guide our work for clients. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/what-to-expect/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E) Our Results We filed 160+ applications for clients spanning across 6 continents in 2024. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/our-results/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2054%2043'%3E%3C/svg%3E) Our Team We put our 20+ years of combined legal experience to work to achieve your business & immigration goals in Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/our-team/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2054%2054'%3E%3C/svg%3E) Careers View our current job openings and learn more about starting a career at our firm. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/careers/>)
-Hassle-Free Immigration For Companies, Business Owners, Foreign Entrepreneurs & Investors
-Schedule a meeting with a licensed Canadian immigration lawyer right now or chat instantly with LIA, our AI-powered Legal Immigration Assistant. 
-[Talk to a lawyer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</talk-to-a-lawyer/>) [Talk to LIA](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</lia-disclaimer/>)
-  * [Services](https://sobirovs.com/immigration-services/)
-    * We Help With 
-[ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2051%2060'%3E%3C/svg%3E) Residency by Investment Acquire Canadian residency by investing in the country's economy. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/residency-by-investment/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2056%2056'%3E%3C/svg%3E) Staff Transfers Facilitate global mobility with seamless staff transfers to Canada for business operations. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/staff-transfers-canada/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2056%2056'%3E%3C/svg%3E) Establishing Foreign Companies Expand globally by establishing your company in Canada, tapping into new markets. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/establish-foreign-companies-canada/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2052%2056'%3E%3C/svg%3E) Bringing Foreign Start-Ups Bring your start-ups to Canada, and work toward permanent residency. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/bring-foreign-start-up-canada/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2055'%3E%3C/svg%3E) Residency for the Self-Employed Full-service business immigration for bringing your foreign company to Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/immigrate-canada-self-employed/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2056%2055'%3E%3C/svg%3E) Employing Foreign Workers Address talent needs by hiring foreign workers in Canada, close skill gaps and boost productivity. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/hire-foreign-workers-in-canada>)
-Hassle-Free Immigration For Companies, Business Owners, Foreign Entrepreneurs & Investors
-Schedule a meeting with a licensed Canadian immigration lawyer right now or chat instantly with LIA, our AI-powered Legal Immigration Assistant. 
-[Talk to a lawyer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</talk-to-a-lawyer/>) [Talk to LIA](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</lia-disclaimer/>)
-  * [Start-Ups](https://sobirovs.com/startups/)
-    * Starting Your Business In Canada 
-[ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2048%2056'%3E%3C/svg%3E) Start-Up Visa Program Learn how entrepreneurs can gain Canadian permanent residency through the Start-Up Visa program. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/start-up-visa-program/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E) Provincial Business Candidate Work Permit Establish and operate your business in Canada with a work permit that can lead to permanent residence. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/provincial-business-candidate-work-permit/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E) Entrepreneur Work Permit Program Establish and operate your business in Canada with a work permit that can lead to permanent residence. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/entrepreneur-work-permit-programs/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2051%2056'%3E%3C/svg%3E) C11 Work Permit Uncover the unique opportunities provided by the C11 Work Permit for entrepreneurs to enter and do business in Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/c11-work-permit/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E) Start-Up Immigration Options Launch your business in Canada with top entrepreneur immigration programs. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/options-for-enterpreneur-immigration-canada/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2043%2056'%3E%3C/svg%3E) Start a Business in Canada Discover five effective strategies for entrepreneurs to establish a business in Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/start-a-business-in-canada/>)
-Hassle-Free Immigration For Companies, Business Owners, Foreign Entrepreneurs & Investors
-Schedule a meeting with a licensed Canadian immigration lawyer right now or chat instantly with LIA, our AI-powered Legal Immigration Assistant. 
-[Talk to a lawyer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</talk-to-a-lawyer/>) [Talk to LIA](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</lia-disclaimer/>)
-  * [Business Immigration](https://sobirovs.com/business-immigration/)
-    * Federal and Provincial Business Immigration 
-[ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2051%2056'%3E%3C/svg%3E) C60 Work Permit C60 work permit offers a structured, province-backed transition into Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/c60-work-permit/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20100%20100'%3E%3C/svg%3E) Express Entry for Senior Managers Fast-track your senior management team to Canada through Express Entry with strategic immigration solutions. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/business-immigration-express-entry-canada/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2060'%3E%3C/svg%3E) Buying a Business in Canada Essential insights for foreign investors looking to acquire Canadian businesses. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/buying-business-for-foreign-investors/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E) Provincial Nominee Programs Explore the Provincial Nominee Programs available in Canada for 2026. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E) Immigration Business Plan Guide Strengthen your Canada investment immigration application with a solid business plan. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/canadian-immigration-business-plan/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2060'%3E%3C/svg%3E) Intra-Company Transfer Program Master the ICT program with a complete overview of its features and benefits. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/intra-company-transfer-program/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2056%2055'%3E%3C/svg%3E) Canadian Citizenship for Business Owners Understand the process to obtain Canadian citizenship through business ownership. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/business-owner-citizenship/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2060'%3E%3C/svg%3E) Buying a Franchise in Canada Strategies for foreign investors to purchase franchises and leverage them for business and immigration objectives. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/buy-franchise-canada-foreigner/>)
-[ **Alberta** ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/alberta/>)
-[ **British Columbia** ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/british-columbia/>)
-[ Manitoba ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/manitoba-entrepreneur-pnp/>)
-[ **New Brunswick** ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/new-brunswick/>)
-[ Newfoundland and Labrador ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</>)
-[ **Nova Scotia** ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/nova-scotia/>)
-[ PEI ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</>)
-[ Quebec ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</>)
-[ Saskatchewan ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</>)
-Hassle-Free Immigration For Companies, Business Owners, Foreign Entrepreneurs & Investors
-Schedule a meeting with a licensed Canadian immigration lawyer right now or chat instantly with LIA, our AI-powered Legal Immigration Assistant. 
-[Talk to a lawyer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</talk-to-a-lawyer/>) [Talk to LIA](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</lia-disclaimer/>)
-  * [Employers](https://sobirovs.com/employers/)
-    * Bring Talent To YourCanadian Company 
-[ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2051%2060'%3E%3C/svg%3E) Global Talent Stream in Canada Bring your foreign talent to work in Canada fast. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/global-talent-stream-canada/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2054%2047'%3E%3C/svg%3E) Work Permits for Executives Work permits and compliance for business executives, both in Canada and internationally. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/work-permits-executives/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2060'%3E%3C/svg%3E) Hiring Foreign Workers Navigate the process of recruiting and bringing foreign workers to your Canadian business. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/hire-foreign-workers-canada/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2047'%3E%3C/svg%3E) Labour Market Impact Assessment (LMIA) Master the LMIA process: processing times, requirements, and more. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/labour-market-impact-assessment-lmia/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2054%2049'%3E%3C/svg%3E) Business Travel to Canada Compliant and confident travel to Canada for business purposes. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/business-travel-canada/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2051%2054'%3E%3C/svg%3E) High-Wage Labour Market Impact Assessment LMIA for foreign workers earning above the prevailing wage in Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/high-wage-lmia-workers-canada/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2060'%3E%3C/svg%3E) International Mobility Program Canada A temporary immigration program for international talent looking to relocate to Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/international-mobility-program-canada/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2060%2058'%3E%3C/svg%3E) Tech Immigration for Employers Overview of Canadian tech immigration programs for employers. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/tech-immigration-canada-tech-visa/>)
-Hassle-Free Immigration For Companies, Business Owners, Foreign Entrepreneurs & Investors
-Schedule a meeting with a licensed Canadian immigration lawyer right now or chat instantly with LIA, our AI-powered Legal Immigration Assistant. 
-[Talk to a lawyer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</talk-to-a-lawyer/>) [Talk to LIA](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</lia-disclaimer/>)
-  * [Resources](https://sobirovs.com/news-publications/)
-    * Useful Resources and Success Stories 
-[ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E) News and Publications Be up-to-date on the latest Canadian immigration news ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</news-publications/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20200'%3E%3C/svg%3E) Frequently Asked Questions Find expert insights on Canadian business immigration. Get answers on work permits, LMIA, startup visas, and more. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</faqs/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2054%2054'%3E%3C/svg%3E) Success Stories See how we’ve helped our clients. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</success-stories/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2054%2055'%3E%3C/svg%3E) Country Guides Explore our tailor-made business immigration country guides. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2054%2054'%3E%3C/svg%3E) Resources Check our documentation and resources for immigration and business opportunities. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2047'%3E%3C/svg%3E) Video Library View our past live streams and videos. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</video-library/>) [ ![icon](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2053%2060'%3E%3C/svg%3E) Client Testimonials Read words directly from our clients. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</testimonials/>)
-[ Australia ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-australia-to-canada/>)
-[ China ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-china-to-canada/>)
-[ European Union ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/ceta-benefits-for-eu-companies/>)
-[ Hong Kong ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-hongkong-to-canada/>)
-[ India ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-india-to-canada/>)
-[ US ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-united-states-to-canada/>)
-[ Mexico ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-mexico-to-canada/>)
-[ Nigeria ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-nigeria-to-canada/>)
-[ Russia ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-russia-to-canada/>)
-[ Singapore ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-singapore-to-canada/>)
-[ South Africa ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-south-africa-to-canada/>)
-[ Indonesia ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-indonesia-to-canada/>)
-[ South Korea ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-south-korea-to-canada/>)
-[ UAE ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-uae-to-canada/>)
-[ Vietnam ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-vietnam-to-canada/>)
-Hassle-Free Immigration For Companies, Business Owners, Foreign Entrepreneurs & Investors
-Schedule a meeting with a licensed Canadian immigration lawyer right now or chat instantly with LIA, our AI-powered Legal Immigration Assistant. 
-[Talk to a lawyer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</talk-to-a-lawyer/>) [Talk to LIA](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</lia-disclaimer/>)
-  * [Contact](https://sobirovs.com/contact/)
+Federal and Provincial Business Immigration 
+###  Business and Investor Immigration Programs to Canada 
+Legal guidance for intra-company transfers, investor programs, owner-operator strategies, and corporate immigration solutions designed for international expansion. 
+[ Explore business immigration ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/>)
+[ Alberta Provincial Nominee Program  Entrepreneur and farm streams under the Alberta Advantage Immigration Program (AAIP). ](https://sobirovs.com/business-immigration/pnp-canada/alberta/) [ Manitoba Provincial Nominee Program  Business Investor Stream for entrepreneurs and farm investors in Manitoba. ](https://sobirovs.com/business-immigration/pnp-canada/manitoba-entrepreneur-pnp/) [ Alberta Farm Stream  For experienced farmers buying or starting a farm in Alberta. ](https://sobirovs.com/resources/alberta-pnp-farm-stream-guide/) [ New Brunswick Provincial Nominee Program  Entrepreneurial and post-graduate entrepreneurial streams in New Brunswick. ](https://sobirovs.com/business-immigration/pnp-canada/new-brunswick/) [ Alberta Graduate Entrepreneur Stream  For graduates of Alberta post-secondary schools starting or buying a business in the province. ](https://sobirovs.com/resources/alberta-graduate-entrepreneur-stream-complete-eligibility-guide/) [ Newfoundland and Labrador Provincial Nominee Program  International Entrepreneur category for business owners and senior managers starting or buying a business in the province. ](https://sobirovs.com/business-immigration/pnp-canada/newfoundland-entrepreneur-pnp/) [ British Columbia Provincial Nominee Program  BC PNP entrepreneur options for business owners and investors. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/) [ Nova Scotia Provincial Nominee Program  Entrepreneur and International Graduate Entrepreneur streams in Nova Scotia. ](https://sobirovs.com/business-immigration/pnp-canada/nova-scotia/)
+  * [ Express Entry for Senior Managers ](https://sobirovs.com/business-immigration/business-immigration-express-entry-canada/)
+  * [ Bring Your Start-Up to Canada ](https://sobirovs.com/immigration-services/bring-foreign-start-up-canada/)
+  * [ Business Plans for Immigration ](https://sobirovs.com/business-immigration/canadian-immigration-business-plan/)
+  * [ Buy a Business ](https://sobirovs.com/business-immigration/buying-business-for-foreign-investors/)
+  * [ Buy a Franchise ](https://sobirovs.com/business-immigration/buy-franchise-canada-foreigner/)
+  * [ Start a Business ](https://sobirovs.com/startups/start-a-business-in-canada/)
+  * [ Exploratory Visits ](https://sobirovs.com/resources/how-to-conduct-a-business-exploratory-visit-to-canada/)
 
 
-  * [About Us](https://sobirovs.com/about-us/)
-    * Who We Are 
-[ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/about-us-1.svg) About Us We help our clients navigate Canada’s immigration system with ease and provide hassle-free immigration services. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/about-us-2.svg) Service Standards View the five principles on which our service delivery standards are based. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/service-standards/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2025/05/Client-Safety.png) What to Expect Here are the principles that guide our work for clients. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/what-to-expect/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/about-us-3.svg) Our Results We filed 160+ applications for clients spanning across 6 continents in 2024. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/our-results/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/about-us-4.svg) Our Team We put our 20+ years of combined legal experience to work to achieve your business & immigration goals in Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/our-team/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/about-us-5.svg) Careers View our current job openings and learn more about starting a career at our firm. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/careers/>)
-Hassle-Free Immigration For Companies, Business Owners, Foreign Entrepreneurs & Investors
-Schedule a meeting with a licensed Canadian immigration lawyer right now or chat instantly with LIA, our AI-powered Legal Immigration Assistant. 
-[Talk to a lawyer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</talk-to-a-lawyer/>) [Talk to LIA](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</lia-disclaimer/>)
-  * Services
-    * We Help With 
-[ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/residency-by-investment.svg) Residency by Investment Acquire Canadian residency by investing in the country's economy. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/residency-by-investment/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/staff-transfers.svg) Staff Transfers Facilitate global mobility with seamless staff transfers to Canada for business operations. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/staff-transfers-canada/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/establishing-foreign-companies.svg) Establishing Foreign Companies Expand globally by establishing your company in Canada, tapping into new markets. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/establish-foreign-companies-canada/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/cad-employees.svg) Bringing Foreign Start-Ups Bring your start-ups to Canada, and work toward permanent residency. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/bring-foreign-start-up-canada/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/start-ups-3.svg) Residency for the Self-Employed Full-service business immigration for bringing your foreign company to Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/immigrate-canada-self-employed/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/employing-foreign-workers.svg) Employing Foreign Workers Address talent needs by hiring foreign workers in Canada, close skill gaps and boost productivity. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/hire-foreign-workers-in-canada>)
-Hassle-Free Immigration For Companies, Business Owners, Foreign Entrepreneurs & Investors
-Schedule a meeting with a licensed Canadian immigration lawyer right now or chat instantly with LIA, our AI-powered Legal Immigration Assistant. 
-[Talk to a lawyer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</talk-to-a-lawyer/>) [Talk to LIA](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</lia-disclaimer/>)
-  * Start-Ups
-    * Starting Your Business In Canada 
-[ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/start-ups-1.svg) Start-Up Visa Program Learn how entrepreneurs can gain Canadian permanent residency through the Start-Up Visa program. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/start-up-visa-program/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2025/05/Provincial-Business-Candidate-Work-Permit.webp) Provincial Business Candidate Work Permit Establish and operate your business in Canada with a work permit that can lead to permanent residence. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/provincial-business-candidate-work-permit/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2025/05/Entrepreneur-Work-Permit-Program.webp) Entrepreneur Work Permit Program Establish and operate your business in Canada with a work permit that can lead to permanent residence. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/entrepreneur-work-permit-programs/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/start-ups-4.svg) C11 Work Permit Uncover the unique opportunities provided by the C11 Work Permit for entrepreneurs to enter and do business in Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/c11-work-permit/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2025/05/Start-Up-Immigration-Options.webp) Start-Up Immigration Options Launch your business in Canada with top entrepreneur immigration programs. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/options-for-enterpreneur-immigration-canada/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/start-ups-5.svg) Start a Business in Canada Discover five effective strategies for entrepreneurs to establish a business in Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/start-a-business-in-canada/>)
-Hassle-Free Immigration For Companies, Business Owners, Foreign Entrepreneurs & Investors
-Schedule a meeting with a licensed Canadian immigration lawyer right now or chat instantly with LIA, our AI-powered Legal Immigration Assistant. 
-[Talk to a lawyer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</talk-to-a-lawyer/>) [Talk to LIA](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</lia-disclaimer/>)
-  * Business Immigration
-    * Federal and Provincial Business Immigration 
-[ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/start-ups-4.svg) C60 Work Permit C60 work permit offers a structured, province-backed transition into Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/c60-work-permit/>) [ ![icon](https://sobirovs.com/wp-content/themes/gngf-sobirovs/assets/images/express-entry.svg) Express Entry for Senior Managers Fast-track your senior management team to Canada through Express Entry with strategic immigration solutions. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/business-immigration-express-entry-canada/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/business-immigration-1.svg) Buying a Business in Canada Essential insights for foreign investors looking to acquire Canadian businesses. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/buying-business-for-foreign-investors/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2025/05/Provincial-Nominee-Programs.webp) Provincial Nominee Programs Explore the Provincial Nominee Programs available in Canada for 2026. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2025/05/Immigration-Business-Plan-Guide.webp) Immigration Business Plan Guide Strengthen your Canada investment immigration application with a solid business plan. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/canadian-immigration-business-plan/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/business-immigration-4.svg) Intra-Company Transfer Program Master the ICT program with a complete overview of its features and benefits. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/intra-company-transfer-program/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/business-immigration-2.svg) Canadian Citizenship for Business Owners Understand the process to obtain Canadian citizenship through business ownership. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/business-owner-citizenship/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/business-immigration-3.svg) Buying a Franchise in Canada Strategies for foreign investors to purchase franchises and leverage them for business and immigration objectives. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/buy-franchise-canada-foreigner/>)
-[ **Alberta** ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/alberta/>)
-[ **British Columbia** ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/british-columbia/>)
-[ Manitoba ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/manitoba-entrepreneur-pnp/>)
-[ **New Brunswick** ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/new-brunswick/>)
-[ Newfoundland and Labrador ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</>)
-[ **Nova Scotia** ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/nova-scotia/>)
-[ PEI ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</>)
-[ Quebec ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</>)
-[ Saskatchewan ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</>)
-Hassle-Free Immigration For Companies, Business Owners, Foreign Entrepreneurs & Investors
-Schedule a meeting with a licensed Canadian immigration lawyer right now or chat instantly with LIA, our AI-powered Legal Immigration Assistant. 
-[Talk to a lawyer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</talk-to-a-lawyer/>) [Talk to LIA](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</lia-disclaimer/>)
-  * Employers
-    * Bring Talent To YourCanadian Company 
-[ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/employers-1.svg) Global Talent Stream in Canada Bring your foreign talent to work in Canada fast. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/global-talent-stream-canada/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/employers-4.svg) Work Permits for Executives Work permits and compliance for business executives, both in Canada and internationally. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/work-permits-executives/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/employers-2.svg) Hiring Foreign Workers Navigate the process of recruiting and bringing foreign workers to your Canadian business. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/hire-foreign-workers-canada/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/employers-5.svg) Labour Market Impact Assessment (LMIA) Master the LMIA process: processing times, requirements, and more. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/labour-market-impact-assessment-lmia/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/employers-3.svg) Business Travel to Canada Compliant and confident travel to Canada for business purposes. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/business-travel-canada/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/employers-6.svg) High-Wage Labour Market Impact Assessment LMIA for foreign workers earning above the prevailing wage in Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/high-wage-lmia-workers-canada/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/12/international-mobility.svg) International Mobility Program Canada A temporary immigration program for international talent looking to relocate to Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/international-mobility-program-canada/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/employers-7.svg) Tech Immigration for Employers Overview of Canadian tech immigration programs for employers. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/tech-immigration-canada-tech-visa/>)
-Hassle-Free Immigration For Companies, Business Owners, Foreign Entrepreneurs & Investors
-Schedule a meeting with a licensed Canadian immigration lawyer right now or chat instantly with LIA, our AI-powered Legal Immigration Assistant. 
-[Talk to a lawyer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</talk-to-a-lawyer/>) [Talk to LIA](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</lia-disclaimer/>)
-  * [Insights](https://sobirovs.com/news-publications/)
-    * Useful Resources and Success Stories 
-[ ![icon](https://sobirovs.com/wp-content/uploads/2025/05/News-and-Publications.webp) News and Publications Be up-to-date on the latest Canadian immigration news ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</news-publications/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2025/05/Frequently-Asked-Questions.webp) Frequently Asked Questions Find expert insights on Canadian business immigration. Get answers on work permits, LMIA, startup visas, and more. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</faqs/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/stories-1.svg) Success Stories See how we’ve helped our clients. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</success-stories/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/stories-5.svg) Country Guides Explore our tailor-made business immigration country guides. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/about-us-2.svg) Resources Check our documentation and resources for immigration and business opportunities. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/stories-2.svg) Video Library View our past live streams and videos. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</video-library/>) [ ![icon](https://sobirovs.com/wp-content/uploads/2024/07/stories-4.svg) Client Testimonials Read words directly from our clients. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</testimonials/>)
-[ Australia ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-australia-to-canada/>)
-[ China ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-china-to-canada/>)
-[ European Union ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/ceta-benefits-for-eu-companies/>)
-[ Hong Kong ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-hongkong-to-canada/>)
-[ India ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-india-to-canada/>)
-[ US ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-united-states-to-canada/>)
-[ Mexico ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-mexico-to-canada/>)
-[ Nigeria ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-nigeria-to-canada/>)
-[ Russia ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-russia-to-canada/>)
-[ Singapore ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-singapore-to-canada/>)
-[ South Africa ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-south-africa-to-canada/>)
-[ Indonesia ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-indonesia-to-canada/>)
-[ South Korea ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-south-korea-to-canada/>)
-[ UAE ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-uae-to-canada/>)
-[ Vietnam ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-vietnam-to-canada/>)
-Hassle-Free Immigration For Companies, Business Owners, Foreign Entrepreneurs & Investors
-Schedule a meeting with a licensed Canadian immigration lawyer right now or chat instantly with LIA, our AI-powered Legal Immigration Assistant. 
-[Talk to a lawyer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</talk-to-a-lawyer/>) [Talk to LIA](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</lia-disclaimer/>)
-  * [Contact](https://sobirovs.com/contact/)
+Bring Talent To Your Canadian Company 
+###  Employer Work Permits and International Hiring Solutions 
+Assistance for Canadian employers hiring foreign talent, managing LMIA applications, and ensuring compliance with immigration regulations while supporting workforce growth. 
+[ Explore employers ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/>)
+[ LMIA  Secure authorization to hire foreign talent by mastering the Canadian Labour Market Impact Assessment process. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/labour-market-impact-assessment-lmia/>) [ Senior Managers and Executives  Secure strategic work permits and ensure ongoing immigration compliance for your global executive leadership. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/work-permits-executives/>) [ High-Wage Workers  Hire top global professionals for your Canadian operations through the specialized High-Wage LMIA stream. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/high-wage-lmia-workers-canada/>) [ Low-Wage Workers  Address essential labour shortages by legally hiring foreign talent through the Canadian Low-Wage LMIA stream. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/low-wage-lmia-workers-canada/>) [ GTS LMIAs  Expedite Canadian work permits for highly skilled tech talent via the fast-tracked Global Talent Stream. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/global-talent-stream-canada/>) [ Company Transfers: Key Employees  Optimize corporate mobility by seamlessly transferring essential specialized staff to your Canadian branches. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/staff-transfers-canada/>) [ Hiring Foreign Workers  Streamline your international recruitment and smoothly integrate global talent into your Canadian workforce. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/hire-foreign-workers-canada/>) [ International Mobility Program  Bypass the LMIA process to efficiently hire LMIA-exempt international talent for your Canadian enterprise. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/international-mobility-program-canada/>) [ Business Travel to Canada  Ensure seamless, compliance-focused entry for corporate travel and short-term business visits to Canada. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/business-travel-canada/>)
+Useful Resources and Success Stories 
+###  Canadian Business Immigration Insights and Updates 
+Analysis and commentary on business immigration developments affecting entrepreneurs, investors, and employers considering or operating in Canada. 
+[ Explore resources ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/>)
+[ News & Publications  Stay informed with the latest Canadian business immigration news, policy updates, and legal insights. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</news-publications/>) [ Success Stories  Explore real-world case studies detailing our global clients' Canadian business and corporate immigration victories. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</success-stories/>) [ FAQs  Find quick, expert answers to common questions about Canadian work permits, LMIAs, and business visas. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</faqs/>) [ Video Library  Watch expert webinars, live streams, and tutorials focused on Canadian corporate immigration strategies. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</videos/>) [ Free Tools  Leverage our free calculators and self-assessments to strategically plan your Canadian immigration journey. ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-eligibility-calculator/>)
+[ SOBIROVS ](https://sobirovs.com/)
+About Us 
+[ Who We Are ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/>) [ Service Standards ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/service-standards/>) [ Our Team ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/our-team/>) [ Our Results ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/our-results/>) [ Careers ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</about-us/careers/>) [ Contact Us ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</contact/>)
+Business Work Permits 
+[ Entrepreneur Work Permits (C11) ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/c11-work-permit/>) [ Intra-Company Transfers (C61, C62, C63) ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/intra-company-transfer-program/>) [ Work Permits for PNP Candidates (C60) ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/c60-work-permit/>) [ C11 Work Permit Renewals ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</news-publications/c11-work-permit-renewal-as-a-business-owner-what-you-should-know/>) [ Work Permits for US & Mexican Citizens (CUSMA T34–T38) ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/cusma-nafta-work-permit-for-canada/>) [ Work Permits for EU Nationals (CETA T41–T48) ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/ceta-benefits-for-eu-companies/>)
+  * [ Australia ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-australia-to-canada/>)
+  * [ China ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-china-to-canada/>)
+  * [ Hong Kong ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-hongkong-to-canada/>)
+  * [ India ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-india-to-canada/>)
+  * [ Indonesia ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-indonesia-to-canada/>)
+  * [ Japan ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/moving-to-canada-from-japan/>)
+  * [ Mexico ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-mexico-to-canada/>)
+  * [ Nigeria ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-nigeria-to-canada/>)
+  * [ Russia ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-russia-to-canada/>)
+  * [ Singapore ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-singapore-to-canada/>)
+  * [ Vietnam ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-vietnam-to-canada/>)
+  * [ South Africa ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-south-africa-to-canada/>)
+  * [ South Korea ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-south-korea-to-canada/>)
+  * [ Türkiye ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/moving-to-canada-from-turkey/>)
+  * [ UAE ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-uae-to-canada/>)
+  * [ UK ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/moving-to-canada-from-uk/>)
+  * [ United States ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</country-guides/immigrate-united-states-to-canada/>)
 
 
-Search
-#  BC PNP Entrepreneur Immigration: A Comprehensive Guide. 
-Last updated: March 23, 2026 - Written by Sobirovs Law Firm
-[ Talk To A Lawyer ](https://calendly.com/sobirovslaw/strategy-meeting) [ Free Assessment ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-eligibility-calculator/>)
-[Home](https://sobirovs.com/) » [Business Immigration](https://sobirovs.com/business-immigration/) » [Canada’s Provincial Nominee Programs: A Complete PNP Guide for Entrepreneurs](https://sobirovs.com/business-immigration/pnp-canada/) » BC PNP Entrepreneur Immigration: A Comprehensive Guide
-Published: June 23, 2025 Updated: July 29, 2026
-## Executive Summary
-The BC PNP Entrepreneur program is British Columbia’s invitation to business owners around the world: come build something here, create jobs, and make Canada your permanent home. It is one of the most established entrepreneur immigration pathways in the country, and for good reason – British Columbia offers a world-class business environment, a mild climate, and some of the most beautiful cities in North America. The program runs three streams to match three different types of entrepreneurs: the Base stream for established business owners, the Regional stream for those willing to build in a smaller community, and the Strategic Projects stream for international companies ready to open a Canadian operation.
-Here is how the journey works from start to finish. You register an Expression of Interest (EOI) through the BC PNP’s online portal, and the province scores your profile based on your background and your business idea. If your score is high enough, you receive an Invitation to Apply (ITA). You then have four months to submit a full application. If it is approved, you sign a Performance Agreement that spells out exactly what you must do. The province issues you a Letter of Support, you apply to the federal government for a work permit, and you move to B.C. with your family. You run your business for up to 20 months, prove you have met your commitments, and receive a provincial nomination. That nomination lets you apply to the federal government for permanent residence.
-## Why Choose British Columbia?
-British Columbia sits at Canada’s Pacific edge, bordered by Alberta to the east and the Pacific Ocean and the United States to the south and west. It is Canada’s third most populous province, home to roughly 5.7 million people. Victoria is the capital city – a compact, charming city often described as more British than Britain – and Vancouver is the commercial centre, a global city with skyscrapers, mountains, and ocean all visible at once.
-B.C.’s economy runs on several strong pillars: technology, real estate and construction, film and TV production, tourism, clean energy, natural resources, and professional services. The Lower Mainland has attracted major North American and Asian tech firms, and Vancouver consistently ranks alongside Toronto as one of Canada’s two most important business cities. For entrepreneurs, this means a deep talent pool, strong local suppliers, and a city that understands business from around the world. If you move outside Metro Vancouver, to cities like Kelowna, Kamloops, or Prince George, your operating costs drop significantly while the quality of life stays very high.
-The province has a public healthcare system, excellent schools, and universities ranked among the best in the world, including the University of British Columbia and Simon Fraser University. If you are moving to be near children or grandchildren who already call Canada home, B.C. offers the kind of environment where families put down roots. The winters on the coast are mild, and inland, cities like Kelowna offer sunny summers, ski resorts within an hour, and wine country in your backyard.
-[ ![Dark blue banner with a gold letter S on the left. White text reads, Your chance in the BC Entrepreneur PNP Program? with British Columbia’s highlighted in yellow. Button on right says Free Calculator in white.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201233%20146'%3E%3C/svg%3E) ](https://sobirovs.com/immigration-eligibility-calculator/british-columbia-business-immigration-eligibility/)
-## What is the BC Entrepreneur PNP?
-The BC PNP Entrepreneur program is part of the British Columbia Provincial Nominee Program (BC PNP), which is a formal agreement between the federal government and the Province of B.C. that gives B.C. the authority to nominate specific immigrants for permanent residence based on the province’s own economic needs. In plain terms: B.C. gets to choose entrepreneurs it believes will contribute to the province, and those entrepreneurs get a faster, more direct path to Canadian permanent residence than they would through purely federal channels.
-There are three streams under the BC PNP Entrepreneur program, and choosing the right one is the most important early decision you will make. **The Base Stream** is the most flexible – it accepts entrepreneurs anywhere in B.C., allows you to buy an existing business or start a new one, and has no restrictions on the type of community you settle in. **The Regional Stream** trades higher flexibility for lower financial thresholds – you can qualify with less net worth and a smaller investment, but you must start a brand new business in a participating smaller community and earn a referral from that community first. **The Strategic Projects Stream** is fundamentally different: it is for established foreign companies, not individual entrepreneurs, and it allows a corporation to bring up to five key employees to manage the B.C. operation, with each of those employees eligible for a provincial nomination.
-### Across all three streams, a few rules apply to everyone:
-  * Your funds must come from a lawful, documented source
-  * You must have valid immigration status in your current country of residence
-  * You must actively manage the business day-to-day — you cannot run it from abroad or delegate full management to someone else
-  * You must meet the minimum language standard: Canadian Language Benchmark (CLB) level 4 in English or French
-  * You must live in B.C. during the performance period
-  * Your proposed business must not be on the ineligible business types list
+Business Immigration 
+[ Alberta Provincial Nominee Program ](https://sobirovs.com/business-immigration/pnp-canada/alberta/) [ Manitoba Provincial Nominee Program ](https://sobirovs.com/business-immigration/pnp-canada/manitoba-entrepreneur-pnp/) [ Alberta Farm Stream ](https://sobirovs.com/resources/alberta-pnp-farm-stream-guide/) [ New Brunswick Provincial Nominee Program ](https://sobirovs.com/business-immigration/pnp-canada/new-brunswick/) [ Alberta Graduate Entrepreneur Stream ](https://sobirovs.com/resources/alberta-graduate-entrepreneur-stream-complete-eligibility-guide/) [ Newfoundland and Labrador Provincial Nominee Program ](https://sobirovs.com/business-immigration/pnp-canada/newfoundland-entrepreneur-pnp/) [ British Columbia Provincial Nominee Program ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/) [ Nova Scotia Provincial Nominee Program ](https://sobirovs.com/business-immigration/pnp-canada/nova-scotia/)
+  * [ Express Entry for Senior Managers ](https://sobirovs.com/business-immigration/business-immigration-express-entry-canada/)
+  * [ Bring Your Start-Up to Canada ](https://sobirovs.com/immigration-services/bring-foreign-start-up-canada/)
+  * [ Business Plans for Immigration ](https://sobirovs.com/business-immigration/canadian-immigration-business-plan/)
+  * [ Buy a Business ](https://sobirovs.com/business-immigration/buying-business-for-foreign-investors/)
+  * [ Buy a Franchise ](https://sobirovs.com/business-immigration/buy-franchise-canada-foreigner/)
+  * [ Start a Business ](https://sobirovs.com/startups/start-a-business-in-canada/)
+  * [ Exploratory Visits ](https://sobirovs.com/resources/how-to-conduct-a-business-exploratory-visit-to-canada/)
 
 
-### Additional requirements specific to each stream of the BC Entrepreneur PNP:
-#### Base stream
-  * At least 3 years of experience as a business owner-manager in the last 10 years, or 4 years as a senior manager
-  * A post-secondary degree, diploma or certificate, or experience as an active business owner-manager with 100% ownership of the business for at least 3 years in the last 5 years.
-  * Minimum personal net worth of $600,000 CAD and a minimum investment of $200,000 CAD
-  * Create at least one full-time job for a Canadian citizen or permanent resident
+Employers 
+[ LMIA ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/labour-market-impact-assessment-lmia/>) [ Senior Managers and Executives ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/work-permits-executives/>) [ High-Wage Workers ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/high-wage-lmia-workers-canada/>) [ Low-Wage Workers ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/low-wage-lmia-workers-canada/>) [ GTS LMIAs ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/global-talent-stream-canada/>) [ Company Transfers: Key Employees ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/staff-transfers-canada/>) [ Hiring Foreign Workers ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/hire-foreign-workers-canada/>) [ International Mobility Program ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/international-mobility-program-canada/>) [ Business Travel to Canada ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/business-travel-canada/>)
+Resources 
+[ News & Publications ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</news-publications/>) [ Success Stories ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</success-stories/>) [ FAQs ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</faqs/>) [ Video Library ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</videos/>) [ Free Tools ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-eligibility-calculator/>)
+[ Check your eligibility ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-eligibility-calculator/canadian-business-immigration-pnp-entrepreneur-streams-calculator/>) [ Fee Calculator ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</legal-cost-estimator/>)
+Toronto office · [+1 416 895 3026](tel:+14168953026) wecare@sobirovs.com
+Search for: Esc 
+Type at least 3 characters to search. 
+Searching… 
+No matches for “ ” 
+Try a different term.
+[Home](https://sobirovs.com/) / [Business Immigration to Canada](https://sobirovs.com/business-immigration/) / [Canada’s PNP Entrepreneur Streams Explained](https://sobirovs.com/business-immigration/pnp-canada/) / BC PNP Entrepreneur Immigration: Base, Regional and Strategic Projects Streams
+#  BC PNP Entrepreneur Immigration: Base, Regional and Strategic Projects Streams 
+![Feruza Djamalova](https://sobirovs.com/wp-content/uploads/2020/06/Canada-Business-Immigration-Feruza-Djamalova-200x300.jpg) Feruza Djamalova Senior Business Immigration Lawyer Last updated:  December 18, 2026  14 mins read 
+See which programs you qualify for
+Pick a calculator to check your eligibility
+Select a calculator  ![](https://sobirovs.com/wp-content/themes/sobirovs/public/build/assets/icon-chevron-down-BsCx8Hh3.svg)
+  * British Columbia Business Immigration Eligibility Calculator 
+  * Canadian Business Immigration PNP Entrepreneur Streams Calculator 
+  * Express Entry CRS Calculator 
+  * New Brunswick Business Immigration Eligibility Calculator 
 
 
-#### Regional stream
-  * At least 3 years of experience as a business owner-manager in the last 10 years, or 4 years as a senior manager
-  * A post-secondary degree, diploma or certificate, or experience as an active business owner-manager with 100% ownership of the business for at least 3 years in the last 5 years.
-  * Minimum net worth of $300,000 CAD and a minimum investment of $100,000 CAD in a new business
-  * You must visit the community, earn a referral from it, and propose a business that fits the community’s economic priorities
+Check my eligibility 
+Free · No obligation · Takes 2 minutes 
+Table of contents Get in touch
+Table of contents  Get in touch 
+On this page
+![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E) Get in touch 
+Ask an Expert
+Our experts will review your question and will get back to you in two days.
+Website
+Full name
+Work Email
+Phone Number (with Country Code)
+Which service does your business require? Which service does your business require?  I want to move my company to Canada I want to buy a business in Canada I want to start my own company in Canada I want to apply for Start-up Visa We are a tech company and need guidance We want to move our team to Canada I want to hire foreign workers I want to work in Canada None of the above ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E)
+Tell us about your business and immigration goals
+Please describe your situation
+Submit Submitting…
+Program at a glance 
+##  What is the BC PNP Entrepreneur program? 
+The BC PNP Entrepreneur Immigration program lets experienced business owners and established foreign companies move to British Columbia, run a business and earn a provincial nomination for permanent residence.
+It works in two stages. First, you get a work permit and run your business in B.C. under a performance agreement. Once you meet the terms of that agreement, B.C. nominates you, and you apply to IRCC for permanent residence with your family.
+##  BC PNP Entrepreneur Immigration at a glance 
+01  Three streams: Base, Regional and Strategic Projects 
+02  Minimum personal investment of $200,000 (Base) or $100,000 (Regional) 
+03  At least 1 new full-time job for a Canadian citizen or permanent resident 
+04  English or French at CLB 4 for the Base and Regional streams 
+05  Invitation only: you register, get a score out of 200 and wait for a draw 
+06  Work permit first, then permanent residence once you meet your performance agreement 
+### Key takeaway
+Meeting the minimums only gets you into the pool. In 2026, B.C. has held regular Base and Regional draws, each inviting only a small number of people, with minimum scores of 115 to 124 for Base and 105 to 129 for Regional (as of December 15, 2026). Your score and your business concept decide whether you are invited. 
+Not sure where you stand? 
+Find out which stream and score you can realistically reach
+Our lawyers review your experience, funds and business concept, estimate your score and tell you which stream gives you the best chance.
+[ Book Your 1-Hour Strategy Meeting ](https://calendly.com/sobirovslaw/strategy-meeting)
+Compare the streams 
+##  Which BC PNP Entrepreneur stream fits you? 
+The right stream depends on how much you can invest, where in B.C. you want to live, and whether you are applying as an individual or as a company.
+This page compares the three streams. For the full rules, read our [BC PNP Base stream guide](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/bc-base-category/>) and our [BC PNP Regional stream guide](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/bc-regional-stream/>). Strategic Projects is covered in full below.
+Requirement  |  Base  |  Regional  |  Strategic Projects   
+---|---|---|---  
+Who it is for  |  Experienced owners and senior managers  |  Owners starting a business in a smaller community  |  Foreign companies opening a B.C. branch   
+Personal net worth  |  $600,000  |  $300,000  |  Company must be in good financial standing   
+Minimum investment  |  $200,000  |  $100,000  |  $500,000 (company equity)   
+Jobs to create  |  1 full-time job  |  1 full-time job  |  3 full-time jobs per key staff member (up to 5)   
+Where and what  |  Anywhere in B.C.; start or buy a business  |  A participating community outside Metro Vancouver; new business only  |  A new B.C. branch or subsidiary   
+Minimum registration score  |  115 out of 200  |  105 out of 200  |  No points; invitation after contacting the BC PNP   
+Based on the BC PNP Entrepreneur Immigration program guide and WelcomeBC, checked October 2026. Draw cut-offs are usually higher than the minimum score.
+###  Business experience
+**Base:** in the last 10 years, more than 3 years as an active owner-manager, more than 4 years as a senior manager, or at least 1 year as an owner-manager plus 2 years as a senior manager.
+**Regional:** the same options, but within the last 5 years.
+**Strategic Projects:** key staff must be senior people essential to the company.
+###  Education
+**Base and Regional:** a post-secondary credential, or at least 3 of the last 5 years as an active owner-manager with 100% ownership.
+**Strategic Projects:** no published minimum.
+###  Ownership
+**Base:** at least 33.33% of the business, and you may register with a business partner.
+**Regional:** at least 51%, with no co-registrant.
+###  Language
+**Base:** CLB 4 in English or French, proven by the final report unless you claimed language points at registration.
+**Regional:** CLB 4, with a test result at registration.
+**Strategic Projects:** no published minimum.
+###  Community visit and referral
+**Base:** not required, but a visit to B.C. is recommended and can earn points.
+**Regional:** you must visit the community and get a referral before you register. The referral is valid for 90 days.
+Who it is for 
+##  Who is the BC PNP Entrepreneur program designed for? 
+The program rewards real business experience and active management, not passive investment. It tends to suit these applicants:
+  * Proven business owners 
+You have run your own company for at least three years and want to grow it in a stable, connected market. 
+  * Senior managers ready to own 
+Four or more years as a senior manager counts, so you do not need to have owned a business before. 
+  * Entrepreneurs with moderate capital 
+The Regional stream halves the net worth and investment minimums if you will build in a smaller community outside Metro Vancouver. 
+  * Companies expanding to Canada 
+Strategic Projects lets a foreign company open a B.C. operation and propose up to five key staff for nomination. 
+  * Families planning a long-term move 
+Your spouse and dependent children can come with you, and they are included in your permanent residence application. 
 
 
-#### Strategic Projects stream
-  * Your corporation must be generate at least CAD $20 million in annual revenue and be prepared to invest at least $500,000 CAD in its B.C. operation
-  * Your company must create at least 3 full-time jobs for every key staff member you want to nominate
-  * Key staff must be current permanent employees in executive, managerial, or specialized roles with at least 1 year of experience with your company
+Why British Columbia 
+##  Why choose British Columbia for your business? 
+B.C. is Canada’s Pacific gateway. The Port of Vancouver is the country’s largest port and moved a record 170 million tonnes of cargo in 2025, and Vancouver International Airport connects directly to major cities across Asia. If your customers, suppliers or investors are in the Asia-Pacific region, a B.C. base puts you closest to them.
+Vancouver is a major business centre with deep talent in technology, film, clean energy and professional services. Outside Metro Vancouver, cities such as Kelowna, Kamloops and Prince George offer lower costs and a high quality of life, which is where the Regional stream comes in. Planning a business in the city? Meet our [business immigration lawyers for Vancouver](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/vancouver-lawyers/>).
+![Mountains and forest in British Columbia, where entrepreneurs can settle through the BC PNP Entrepreneur program](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%202000%20844'%3E%3C/svg%3E)
+Common requirements 
+##  What rules apply to every BC PNP Entrepreneur stream? 
+  * Lawful, documented funds 
+Your net worth and investment must come from legal sources you can prove. For Base and Regional, a BC PNP-approved accounting firm verifies this after you are invited. 
+  * Legal status where you live 
+You must have lawful immigration status in your current country of residence. 
+  * Active management 
+You must run the business day to day. Passive or speculative investments do not qualify. 
+  * Live near your business 
+Base: within 50 km of the business by road. Regional: in the community that referred you. In both, you must be in B.C. for at least 75% of your work permit time. 
+  * An eligible business 
+Some business types are excluded. Check the ineligible list in the program guide before you build your plan. 
+  * Money spent early is at your risk 
+Investments made before your invitation do not count, and anything you spend before your performance agreement and work permit is at your own risk. 
 
 
-### Who is the BC Entrepreneur PNP Designed For?
-  * Business owners with a track record — people who have run their own company for at least three years and are ready to bring that experience to Canada
-  * Entrepreneurs who want to be close to family already living in B.C. and are looking for a program that rewards genuine business experience over passive investment
-  * People with solid but not extraordinary capital — the Regional stream is specifically designed for entrepreneurs who cannot meet the higher thresholds of the Base stream but are willing to build in a growing smaller community
-  * International companies — particularly from Asia-Pacific, the United States, or Europe — that are ready to establish a Canadian headquarters and bring their top people with them
-  * Families who want B.C.’s quality of life: good schools, public healthcare, and the kind of outdoor lifestyle that is genuinely hard to find elsewhere
-  * Senior managers who have spent years working for others and are now ready to own something — the program accepts senior management experience in addition to direct business ownership
+Application process 
+##  How does the BC PNP Entrepreneur process work? 
+These are the steps for the Base and Regional streams. Strategic Projects follows a company-led process, explained in the next section. Your work permit comes through the [C60 work permit](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/c60-work-permit/>) for provincial entrepreneurs.
+  1. ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E) Step 01 
+###  Prepare and research 
+Confirm you qualify and gather proof of your funds and experience. For Regional, make your exploratory visit and get a community referral, which is valid for 90 days. 
+  2. ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E) Step 02 
+###  Register online 
+Submit your profile and business concept. You get your score in about 6 weeks, and your profile stays in the pool for up to 6 months. 
+  3. ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E) Step 03 
+###  Get invited 
+B.C. invites the top-scoring profiles in regular draws. Once invited, you have 4 months to submit your application. 
+  4. ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E) Step 04 
+###  Apply with verified net worth 
+Submit your full application with a net worth verification report. The BC PNP may ask you to attend an interview. Decisions take about 4 months. 
+  5. ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E) Step 05 
+###  Sign your performance agreement 
+The agreement sets your investment, job and business commitments. B.C. then issues a letter of support for your work permit application. 
+  6. ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E) Step 06 
+###  Build the business 
+Arrive in B.C., file an arrival report within 60 days, then invest and hire. Base final reports are due 18 to 20 months after your work permit is issued; for Regional, it can be as early as 12 months. 
+  7. ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3C/svg%3E) Step 07 
+###  Nomination and permanent residence 
+If you met your commitments, B.C. nominates you. You then apply to IRCC for permanent residence for you and your family. 
 
 
-## BC Entrepreneur PNP Overview
-If you wish to apply for the BC PNP Entrepreneur Immigration (EI) stream, you need to meet several key criteria:
-Base Stream| Regional Stream| Strategic Projects  
+### Before you register
+Your performance agreement is built from the numbers in your application. Do not inflate your investment or hiring plans to raise your score; you will have to deliver every one of them to be nominated. 
+For companies 
+##  How does the Strategic Projects stream work? 
+Strategic Projects is for established foreign companies, not individual entrepreneurs. Your company opens a branch or subsidiary in B.C. and can propose up to five key staff for provincial nomination.
+There is no public points registration. Your company contacts the BC PNP first, discusses the project and is invited to apply if it fits.
+  * Company standing 
+Well established, in good financial standing and able to expand internationally. Successful companies are often large, with around 150 staff and $20 million or more in annual revenue, but that is not a published minimum. 
+  * $500,000 equity investment 
+The company must invest at least $500,000 in its B.C. operation. 
+  * 3 jobs per key staff member 
+Create at least three new full-time jobs for Canadian citizens or permanent residents for each key staff member, up to five. 
+  * Qualified key staff 
+Permanent, full-time senior people with the experience to manage the B.C. business. 
+  * Fees 
+$300 registration, $3,500 application, plus $1,000 for each additional key staff member. 
+
+
+###  1 Contact the BC PNP
+Discuss your project with the BC PNP and confirm it fits the stream before you register.
+###  2 Register and apply
+If the BC PNP invites your company, submit the complete application within 90 days.
+###  3 Performance agreement and work permits
+After approval, the company and key staff sign a performance agreement. Key staff use the letter of support to apply for work permits within 90 days and must arrive in B.C. within 6 months.
+###  4 Arrive and report
+File an arrival report within 2 months of arriving, then deliver the investment and hiring commitments.
+###  5 Final report and nomination
+Submit the final report 12 to 24 months after arrival. Once the BC PNP confirms the commitments are met, key staff are nominated and apply to IRCC for permanent residence.
+Costs and timelines 
+##  How much does it cost and how long does it take? 
+Government fees are small next to the investment itself. Budget for the investment, professional fees and enough money to support your family while the business grows.
+Cost  |  Amount (CAD)  |  Notes   
 ---|---|---  
-**Who Can Apply?**|  Must have a minimum of 3 years experience* as a business owner-manager OR 4 years of experience as a senior manager in the last 10 years| Must have a minimum of 3 years experience* as a business owner-manager OR 4 years of experience as a senior manager in the last 5 years *community referral and exploratory visit required*| corporations with established international operations   
-**Education**|  Post-secondary degree/diploma or experience as a business owner-manager for the last 3/5 years with 100% ownership in the business| Post-secondary degree/diploma or experience as a business owner-manager for the last 3/5 years with 100% ownership in the business| N/A  
-**Financial Requirements**|  $600,000 net worth; $200,000 investment | $300,000 net worth; $100,000 investment| $500,000 equity investment; at least 3 full-time jobs per key staff member nominated; key staff in permanent full-time roles  
-**Active Management**|  Entrepreneurs must actively manage their business's day-to-day operations.| Entrepreneurs must actively manage their business's day-to-day operations.| Key Staff must be actively involved in the day-to-day business operations  
-**Residency**|  Applicants must live within a set distance of their business and in B.C. for at least 75% of the duration of their work permit.| Applicants must live within a set distance of their business and in B.C. for at least 75% of the duration of their work permit.| Applicants must live within a set distance of their business and in B.C. for at least 75% of the duration of their work permit.  
-**Language Proficiency**|  A minimum of CLB 4 in English or French is required.| A minimum of CLB 4 in English or French is required.| A minimum of CLB 4 in English or French is preferred.  
-**Program Benefits**|  A provincial nomination that leads to permanent residence for you and your eligible family members A work permit so you and your family can move to B.C. while you build your business Access to B.C.'s Pacific Rim trade networks, deep talent market, and thriving tech and clean energy sectors Ability to set up business anywhere in the province | A provincial nomination that leads to permanent residence for you and your eligible family members A work permit so you and your family can move to B.C. while you build your business Access to B.C.'s Pacific Rim trade networks, deep talent market, and thriving tech and clean energy sectors Lower minimum investment and net worth requirements| A provincial nomination that leads to permanent residence for you and your eligible family members A work permit so you and your family can move to B.C. while you build your business Access to B.C.'s Pacific Rim trade networks, deep talent market, and thriving tech and clean energy sectors Up to 5 senior employees can be nominated under a single corporate application  
-**Key Considerations**|  Check the ineligible business types list before developing your proposal — several common business categories are not accepted Your investments and business activities only count from the date you sign your Performance Agreement — not from when you register | The regional stream requires an exploratory visit and a community referral before you can even register Your investments and business activities only count from the date you sign your Performance Agreement — not from when you register| The strategic projects stream requires an initial information meeting with BC PNP before your company can register a proposal Your investments and business activities only count from the date you sign your Performance Agreement — not from when you register  
-![Vancouver British Columbia is one of the most livable cities in the world and an option under the BC Entrepreneur PNP](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%202000%201000'%3E%3C/svg%3E)
-### Stream-Specific Details:
-Base Stream  
----  
-**Eligibility:**|  Open to entrepreneurs with at least 3 years of owner-manager experience or 4 years as a senior manager within the last 10 years.  
-**Education:**|  Post-secondary degree/diploma or experience as a business owner-manager for the last 3/5 years with 100% ownership in the business  
-**Net Worth Requirement:**|  Minimum $600,000 in personal net worth.  
-**Investment:**|  At least $200,000 in a new or existing business.  
-**Business Purchase Conditions:**|  If purchasing an existing business, the entrepreneur must maintain all existing jobs and create at least one additional full-time job for a Canadian citizen or permanent resident.  
-**Job Creation:**|  Create at least one full-time job for a Canadian citizen or permanent resident.  
-**Location:**|  Any location within B.C.  
-**Process Overview:**|  Submit a detailed business proposal and online registration. After an invitation, submit a full application and attend an interview. Operate the business for at least 18 months before applying for nomination.  
-Regional Stream  
----  
-**Eligibility:**|  Aimed at smaller communities; candidates must secure a community referral before applying.  
-**Education:**|  Post-secondary degree/diploma or experience as a business owner-manager for the last 3/5 years with 100% ownership in the business  
-**Net Worth:**|  Minimum $300,000.  
-**Investment:**|  At least $100,000 in a new business aligned with community economic goals. Purchasing an existing business is not an eligible investment.  
-**Job Creation:**|  Create at least one full-time job for a Canadian citizen or permanent resident.  
-**Exploratory Visit:**|  A visit to the community is mandatory to engage with local contacts and finalize the business plan.  
-**Process Overview:**| 
-  * Identify a participating community and conduct an exploratory visit.
-  * Obtain a referral and submit your registration.
-  * Apply upon receiving an invitation and operate the business for at least 12 months before seeking nomination.
-
-_*Purchasing an existing business is not allowed under this stream_  
-Strategic Projects  
----  
-**Eligibility:**|  For corporations generating at least CAD $20 million in revenue per year, planning to expand into B.C.  
-**Investment:**|  Minimum of $500,000 to establish a branch or subsidiary.  
-**Job Creation:**|  Employ at least three full-time staff members for each key staff member nominated.  
-**Key Staff Qualifications:**|  Must be employed in a permanent, full-time capacity and have the experience needed to actively manage the business in B.C.  
-**Process Overview:**| 
-  * Submit a detailed application outlining the project.
-  * Secure approval and nominate up to five senior staff for permanent residency.
-  * Operate the subsidiary in alignment with the strategic business plan.
-
-_*Key staff eligibility applies ONLY to this stream_  
-## Step-by-Step Application Process of the BC Entrepreneur PNP
-Step| Base Stream & Regional Stream| Strategic Projects Stream  
+BC PNP registration  |  $300  |  Per registration   
+BC PNP application  |  $3,500  |  Strategic Projects adds $1,000 per additional key staff member   
+Request for review  |  $500  |  Only if you are refused and ask for a review   
+Net worth verification  |  Varies  |  Paid to a BC PNP-approved accounting firm (Base and Regional)   
+Work permit (IRCC)  |  $155 + $85 biometrics  |  Per person; a spouse’s open work permit adds a $100 holder fee   
+Permanent residence (IRCC)  |  $1,590 per adult  |  $270 per dependent child; fees in effect since April 30, 2026   
+Minimum investment  |  $100,000 to $500,000  |  Depends on the stream   
+Professional fees  |  Starting at $25,000  |  Legal, business plan and accounting support; varies by case   
+Government fees as of October 2026. Check WelcomeBC and IRCC for current fees before you pay.
+Stage  |  Base and Regional  |  Strategic Projects   
 ---|---|---  
-**Preparation**| 
-  * Assess eligibility for the chosen stream.
-  * Gather documents, including proof of net worth and language proficiency.
-  * Regional Stream: Conduct exploratory visits where applicable.
-
-| 
-  * Evaluate corporate eligibility, ensuring financial standing and expansion capability.
-  * Assess key staff eligibility and business expansion plans.
-  * Attend an introductory call with BC PNP about the program.
-
-_*Key staff eligibility may vary by program_  
-**Registration / Expression of Interest (EOI)**| 
-  * Register through the BC PNP online system and submit a business concept.
-  * Await scoring and an invitation to apply.
-
-_*You must score a minimum of 115 to be eligible_ | 
-  * Complete and submit an EOI through BC PNP.
-  * Detail the business plan, proposed investment, and key staff members.
-
-_*EOI submission does not guarantee an invitation to apply_  
-**Invitation to Apply (ITA)**| 
-  * Receive an invitation to apply based on the business concept score.
-
-_*Invitation is competitive and based on scoring_ | 
-  * Receive an invitation to apply if eligibility criteria is met.
-
-  
-**Application Submission**| 
-  * Submit a complete application with completed net worth verification report.
-  * Attend an in-person interview in Vancouver if required.
-
-_*Interviews are conducted at the discretion of BC PNP_ | 
-  * Submit a detailed business plan, financial documents, and information about key staff members.
-  * Pay the application fees.
-
-_*Each key staff member with at least 10% shares in the foreign company must provide a net worth verification report_  
-**Application Assessment**| 
-  * BC PNP reviews the application for compliance.
-  * Applicants may be asked for further documentation or clarifications.
-
-_*Additional documents may be requested during the review process_ | 
-  * BC PNP reviews the application.
-  * Key staff may be required to attend an interview.
-
-_*Interviews are conducted at BC PNP's discretion_  
-**Performance Agreement Signing**| 
-  * Sign the performance agreement outlining commitments for investment, job creation, and business operations in B.C.
-
-_*Failure to meet commitments may affect nomination eligibility_ | 
-  * The corporation representative and the key staff sign a Performance Agreement outlining commitments regarding investment, job creation, and operations.
-
-_*Failure to meet commitments may affect nomination eligibility_  
-**Work Permit Application**| 
-  * Obtain a C60 work permit to establish and operate the business in B.C.
-
-_*Once you arrive, you will be expected to stay within 100km of your business for at least 75% of your time until you receive PR_| 
-  * Key staff members use BC PNP’s support letter to apply for work permits through IRCC.
-  * They can relocate to B.C. upon approval.
-
-_*Work permit approval is subject to IRCC requirements_  
-**Business Operation & Monitoring**| 
-  * Start the business, meet investment and job creation targets.
-  * Submit progress reports to BC PNP.
-
-_*Ongoing compliance is required for nomination_ | 
-  * Begin operations and fulfill the investment and job creation commitments.
-  * Submit progress reports.
-
-_*Compliance with commitments is required for nomination_  
-**Nomination for Permanent Residence**| 
-  * Apply for nomination after fulfilling the performance agreement terms.
-
-_*Nomination is subject to meeting all program requirements_ | 
-  * BC PNP nominates key staff members after fulfilling the performance agreement.
-  * Submit a Final Report to BC PNP.
-
-_*Nomination is subject to meeting all program requirements_  
-**Permanent Residence Application**| 
-  * Use the nomination to apply for permanent residency with IRCC.
-
-_*Permanent residency approval is subject to IRCC requirements_ | 
-  * The nominated staff members apply for permanent residence through IRCC under the Provincial Nominee Program.
-
-_*Permanent residency approval is subject to IRCC requirements_  
-## Financial Requirements & Costs
-The British Columbia Provincial Nominee Program (BC PNP) involves several financial commitments beyond the minimum investment. Entrepreneurs should prepare for various costs, including:
-Category| Cost (in CAD)  
----|---  
-Minimum Investment (Base)| $200,000  
-Minimum Investment (Regional)| $100,000  
-Minimum Investment (Strategic Projects)| $500,000  
-Expression of Interest Fee| $300  
-Application Fee (Base and Regional)| $3,500  
-Application Fee (Strategic Projects)| $3,500 + $1000 for each key staff member  
-Net Worth Verification Fee| $5,500 +  
-IRCC Fees (Work Permit stage)| $470+  
-IRCC Fees (Permanent Residence stage)| $1,610+  
-Professional Fees| Starting at $25,000+  
-## **Key Advantages of the BC PNP Entrepreneur Program**
-### **You Can See Where You Stand Before You Commit**
-The BC PNP Entrepreneur program uses a points-based Expression of Interest system that scores your profile out of 200 before you submit a full application. This matters because it reduces much of the uncertainty that makes immigration stressful. You know what factors are being assessed – business experience, investment level, language ability, and the quality of your business concept. You can calculate a rough score before you register. Our team can work with you to identify where you are losing points and what you can realistically do to improve your position.
-### **Three Different Pathways**
-This program offers three genuinely distinct streams – not just one stream with minor variations. If you have strong capital and want full flexibility about where in B.C. to operate, the Base stream gives you the whole province. Alternatively, if your capital is more modest but you are willing to build roots in a smaller community, the Regional stream cuts the investment threshold in half and gives you access to communities that are actively looking for entrepreneurs like you. Lastly, if you lead an established international company, the Strategic Projects stream provides a formal corporate pathway that can bring your most important people to Canada alongside you. Very few provinces offer this range in a single program.
-### **British Columbia Is Where Asia Meets North America**
-This is not a marketing phrase – it is a geographic and commercial reality. The Port of Vancouver handles more than $300 billion in trade annually, and Vancouver International Airport has direct connections to dozens of cities across Asia. For entrepreneurs whose customer base, supply chain, or investor relationships are in China, South Korea, Japan, India, Vietnam, or elsewhere in the Asia-Pacific region, a B.C.-based business means you are operating from Canada’s closest point to those markets. That is a meaningful competitive advantage — and one that no other Canadian province can offer in quite the same way.
-
-## **Success Factors for the BC PNP Entrepreneur Program**
-### Business Concept Quality
-A strong EOI score starts with a business concept that is specific, credible, and grounded in real research about B.C.’s economy. The province scores your concept separately from your personal qualifications, and a vague or generic proposal — the kind that could be submitted for any province — will cost you points. Identify a real gap in a specific B.C. market, explain how your experience qualifies you to fill it, and show how the business will create at least one job for a Canadian worker.
-### Clear Financial Documentation
-Your net worth verification report needs to show a clear, documented story of how your wealth was accumulated. Funds that arrived as unexplained transfers, informal gifts, or from undocumented business activities create problems — both at the BC PNP assessment stage and later at the IRCC permanent residence stage. Prepare bank statements, tax returns, property records, and business financial statements for the last three to five years, well before your ITA arrives.
-### Community Fit for the Regional Stream
-Each participating Regional stream community has its own economic priorities — some want food processing businesses, others want tourism operations, trades services, or technology companies. Your business concept needs to genuinely match what the community is looking for, not simply be proposed in that location for immigration convenience. Communities that have issued referrals to entrepreneurs who later abandoned the region have learned to be selective. A referral earned through a real conversation and a genuine fit is worth far more than one obtained with a polished but hollow pitch.
-### Realistic Performance Agreement Commitments
-The numbers you put in your application become the numbers in your Performance Agreement, and those become your legal obligations. Do not inflate your investment projections or your job creation plans to improve your EOI score. If you promise to invest $300,000 but only have the means to invest $200,000, you will face a serious problem at the final report stage. A credible, achievable plan that you can actually execute is worth more than an ambitious one that looks good on paper but cannot be delivered.
-[ ![Dark blue banner with a gold letter S on the left. White text reads, Your chance in the BC Entrepreneur PNP Program? with British Columbia’s highlighted in yellow. Button on right says Free Calculator in white.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201233%20146'%3E%3C/svg%3E) ](https://sobirovs.com/immigration-eligibility-calculator/british-columbia-business-immigration-eligibility/)
-## FAQs People Ask About the BC PNP Entrepreneur Program
-### **What is the minimum investment required for the BC Entrepreneur PNP?**
-It depends on which stream you apply to. The Base stream requires a minimum eligible personal investment of $200,000 in the business. The Regional stream is lower – $100,000 – but in exchange, you must establish your business in a participating smaller community outside Metro Vancouver. The Strategic Projects stream is for corporations rather than individual entrepreneurs, and requires a minimum equity investment of $500,000 CAD directed toward the company’s B.C. operations.
-### **Can my spouse be part of my application?**
-Your spouse or common-law partner is not a formal co-applicant in the BC PNP Entrepreneur program, the way they might be in some other programs. However, their assets can generally be counted toward your personal net worth calculation, as long as those assets are declared and verified through the BC PNP-authorized accounting firm review. Your spouse can also be included as a dependent in your work permit and permanent residence applications, and they may be eligible for an open work permit that allows them to work in B.C. without restrictions while your business is being established. For the Strategic Projects stream, a corporation can propose up to five key staff members, each of whom can bring their own dependents and spouses.
-### **What kinds of businesses are not accepted?**
-The BC PNP maintains a detailed list of ineligible business types on its official website. Businesses that cannot be proposed include:
-  * bed and breakfasts,
-  * hobby farms,
-  * home-based businesses,
-  * payday loan and cheque cashing operations,
-  * pawnbrokers,
-  * tanning salons,
-  * DVD rental stores,
-  * coin-operated laundries,
-  * automated car wash operations,
-  * scrap metal recycling,
-  * businesses that sell used goods without adding value through repairs or refurbishing,
-  * real estate development or brokerage,
-  * insurance brokerage,
-  * business brokerage, and
-  * goods trading or import/export businesses unless a clear value-add component is demonstrated.
+Registration score  |  About 6 weeks  |  Not applicable; contact the BC PNP first   
+Deadline to apply after invitation  |  4 months  |  90 days   
+Application decision  |  About 4 months  |  Not published   
+Running the business  |  Base: 18 to 20 months. Regional: 12 to 20 months  |  12 to 24 months after arrival   
+Final report decision  |  About 4 months  |  Not published   
+Permanent residence (IRCC)  |  Often 20 months or more  |  Often 20 months or more   
+BC PNP processing times cover about 80% of cases. Check IRCC’s website for current permanent residence processing times.
+### Plan for the long run
+From registration to permanent residence, plan for three to four years or more. Build your family’s budget, schooling and housing plans around that timeline, not just the nomination. 
+Plan your budget 
+Get a realistic budget and timeline for your move
+We map out your investment, fees and timeline so your family is not caught short between the work permit and permanent residence.
+[ Book Your 1-Hour Strategy Meeting ](https://calendly.com/sobirovslaw/strategy-meeting)
+Avoid these mistakes 
+##  What mistakes sink BC PNP Entrepreneur applications? 
+01
+### Inflating your commitments
+High risk 
+Why it hurts 
+The numbers in your application become your performance agreement. Missing them can cost you the nomination after you have already moved.
+What works instead
+Commit only to the investment and hiring you can actually deliver.
+02
+### Unclear source of funds
+High risk 
+Why it hurts 
+Unexplained transfers, informal gifts or undocumented income cause problems at the BC PNP stage and again at IRCC.
+What works instead
+Gather three to five years of bank, tax, property and business records before you are invited.
+03
+### A generic business concept
+Medium risk 
+Why it hurts 
+Your concept is scored separately, and Base requires at least 40 of 80 concept points. A plan that could fit any province loses points.
+What works instead
+Show a real gap in a specific B.C. market and why your experience fits it.
+04
+### Poor community fit (Regional)
+Medium risk 
+Why it hurts 
+Communities refer businesses that match their economic priorities. A location chosen only for immigration rarely earns a referral.
+What works instead
+Visit, talk to the community and propose a business it actually needs.
+Talk to a lawyer 
+Choose the right BC stream before you commit capital
+Book a strategy meeting to compare the Base, Regional and Strategic Projects streams against your experience, funds and family plans.
+[ Book Your 1-Hour Strategy Meeting ](https://calendly.com/sobirovslaw/strategy-meeting)
+FAQ 
+##  BC PNP Entrepreneur FAQs 
+###  What is the minimum investment for the BC PNP Entrepreneur program? 
+It depends on the stream: $200,000 for Base, $100,000 for Regional (a new business in a participating community), and a $500,000 company equity investment for Strategic Projects. Base and Regional also require personal net worth of at least $600,000 and $300,000.
+###  Is the BC PNP Entrepreneur program open in 2026? 
+Yes. B.C. has held regular Base and Regional draws in 2026, although each one invites only a small number of people. Strategic Projects runs by invitation after a company contacts the BC PNP. Rules change often, so check the current status before you register.
+###  Can my spouse and children come with me? 
+Yes. Your spouse or partner and dependent children can join you in B.C. while you hold your work permit, and your spouse may qualify for an open work permit. They are included in your permanent residence application once you are nominated.
+###  Can I buy an existing business? 
+Only in the Base stream. The business must have been run by the same owner for at least five years, you must keep all existing jobs, and at least $50,000 of your investment must go to improving or expanding it. The Regional stream requires a new business. See our [Base stream guide](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/bc-base-category/>) for details.
+###  What happens if I cannot meet my performance agreement? 
+The BC PNP may refuse to nominate you, which ends your path to permanent residence through this program. If your plans change, get legal advice early rather than waiting until the final report.
+###  What English or French level do I need? 
+CLB 4 for Base and Regional, which is a basic level. Base applicants can prove it by the final report unless they claimed language points at registration. Regional applicants need a test result when they register. Higher scores earn more registration points.
+###  How long does the process take? 
+Plan for several years. Scoring takes about 6 weeks, then you wait for an invitation, have 4 months to apply and wait about 4 months for a decision. You then run the business for 12 to 20 months before your final report, and IRCC permanent residence processing adds more time.
+Keep reading 
+##  BC PNP guides and official resources 
+**Our guides**
+  * [BC PNP Base stream: full guide](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/bc-base-category/>)
+  * [BC PNP Regional stream: full guide](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/bc-regional-stream/>)
+  * [C60 work permit for provincial entrepreneurs](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/c60-work-permit/>)
+  * [Canada’s PNP entrepreneur streams explained](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/pnp-canada/>)
 
 
-The program also excludes passive investments and immigration-linked investment schemes.
-### **What happens if I cannot meet the terms of my Performance Agreement?**
-This is one of the most important questions to ask before you sign. If you do not meet the terms of your Performance Agreement, the BC PNP can decline to nominate you — even if you have been living in B.C. and running a business for the full performance period. The Agreement is legally binding, and the obligations are specific: a certain investment amount, a particular type of business, a job created for a Canadian worker, all within the stated timeframe. In our experience, the most common problems come not from bad intentions but from business circumstances that change – a location that does not work out, an employee who leaves, an investment that is delayed. If something goes off track, contact the BC PNP proactively and document any approved changes in writing. Do not wait until your final report to disclose significant deviations from your original plan.
-### **What is the language requirement, and is it hard to achieve?**
-All three streams require a minimum Canadian Language Benchmark (CLB) level 4 in English or French. CLB 4 is one of the lowest thresholds in any Canadian immigration program – it reflects a basic working proficiency, roughly equivalent to an IELTS score of around 4.0 in each skill area (reading, writing, listening, and speaking). Most entrepreneurs who have been conducting business in English internationally for several years will meet or exceed this threshold without much difficulty. Tests accepted by the BC PNP include IELTS General Training, CELPIP General, and TEF Canada. You can find the current list of accepted tests and providers [here](https://www.welcomebc.ca/immigrate-to-b-c/bc-pnp-ei-program-guide-pdf).
-### **How long does the process take?**
-It can take 6-8 months after submitting your Expression of Interest or Registration to reach the work permit stage. From there, it can take 18 months + to apply for and receive your PR. When you receive your work permit, you can move with your family to BC to live and run your business while you make your way to permanent residence.
-## Tools & Resources for the BC PNP Entrepreneur Program
-### **Eligibility and Assessment Tools**
-  * [British Columbia Entrepreneur PNP Eligibility Calculator](https://sobirovs.com/immigration-eligibility-calculator/british-columbia-business-immigration-eligibility/)
-  * [Legal Fee Estimator](https://sobirovs.com/legal-cost-estimator/)
+**Official resources**
+  * [WelcomeBC: Entrepreneur Immigration](https://www.welcomebc.ca/immigrate-to-b-c/for-entrepreneurs-and-businesses)
+  * [BC PNP Entrepreneur Immigration program guide](https://www.welcomebc.ca/immigrate-to-b-c/bc-pnp-ei-program-guide-pdf)
+  * [Participating communities (Regional stream)](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/regional-immigration)
 
 
-### **Official Government Resources**
-  * [BC PNP Entrepreneur Immigration Program Guide](https://www.welcomebc.ca/immigrate-to-b-c/bc-pnp-ei-program-guide-pdf)
-  * [BC PNP Participating Communities (Regional Stream)](https://www.welcomebc.ca/immigrate-to-b-c/about-the-bc-provincial-nominee-program/regional-immigration)
+## About the author
+![Feruza Djamalova](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20200%20300'%3E%3C/svg%3E)
+[ Feruza Djamalova ](https://sobirovs.com/team/feruza-djamalova/)
+Feruza is a Senior Business Immigration Lawyer at Sobirovs Law Firm (LSO No. 60068U) who advises international entrepreneurs on provincial nominee business streams. She works with founders and established owner-managers choosing between the BC PNP’s Base, Regional, and Strategic Projects streams — a decision that sets the investment threshold, the community commitments, and how soon a family reaches permanent residence. Her focus is on the parts applicants tend to underestimate: building a proposal a regional community will actually endorse, documenting source of funds to the standard British Columbia expects, and planning around a process that runs well beyond two years from first filing to permanent residence.
+##  Get Legal Advice ![line](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20151%2014'%3E%3C/svg%3E)
+Get Expert Legal Guidance for Your Canadian Immigration Case
+  * ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2012%2010'%3E%3C/svg%3E) 14+ years of legal experience 
+  * ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2012%2010'%3E%3C/svg%3E) Licensed Canadian immigration lawyers 
+  * ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2012%2010'%3E%3C/svg%3E) 5-Star reviews on Google 
+
+[ Book a consultation ](https://calendly.com/sobirovslaw/strategy-meeting)
+Memberships & Recognitions
+![Ontario Bar Association](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20165%2042'%3E%3C/svg%3E)
+![Legal 500](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2071%2076'%3E%3C/svg%3E)
+![American Bar Association Member 2025](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20167%2077'%3E%3C/svg%3E)
+![Forbes](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2091%2024'%3E%3C/svg%3E)
+![CILA](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20135%2033'%3E%3C/svg%3E)
+![Accredited Business Immigration Law Firm](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2084%2076'%3E%3C/svg%3E)
+![CBA](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20109%2053'%3E%3C/svg%3E)
+![CICC](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20229%2075'%3E%3C/svg%3E)
+![Ontario Bar Association](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20165%2042'%3E%3C/svg%3E)
+![Legal 500](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2071%2076'%3E%3C/svg%3E)
+![American Bar Association Member 2025](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20167%2077'%3E%3C/svg%3E)
+![Forbes](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2091%2024'%3E%3C/svg%3E)
+![CILA](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20135%2033'%3E%3C/svg%3E)
+![Accredited Business Immigration Law Firm](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2084%2076'%3E%3C/svg%3E)
+![CBA](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20109%2053'%3E%3C/svg%3E)
+![CICC](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20229%2075'%3E%3C/svg%3E)
+![Ontario Bar Association](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20165%2042'%3E%3C/svg%3E)
+![Legal 500](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2071%2076'%3E%3C/svg%3E)
+![American Bar Association Member 2025](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20167%2077'%3E%3C/svg%3E)
+![Forbes](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2091%2024'%3E%3C/svg%3E)
+![CILA](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20135%2033'%3E%3C/svg%3E)
+![Accredited Business Immigration Law Firm](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2084%2076'%3E%3C/svg%3E)
+![CBA](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20109%2053'%3E%3C/svg%3E)
+![CICC](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20229%2075'%3E%3C/svg%3E)
+SOBIROVS 
+Business immigration lawyers 
+  * [ ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3C/svg%3E) ](https://www.linkedin.com/company/sobirovslawfirm/)
+  * [ ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3C/svg%3E) ](https://www.facebook.com/sobirovslawfirm/)
+  * [ ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3C/svg%3E) ](https://www.instagram.com/sobirovslawfirm/)
+  * [ ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3C/svg%3E) ](https://www.youtube.com/c/SobirovsLawFirm)
+  * [ ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2040%2040'%3E%3C/svg%3E) ](https://www.tiktok.com/@sobirovslawfirm)
 
 
-### **Supporting Document Resources**
-  * [Educational Credential Assessment (ECA) Organizations](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/education-assessment.html)
-    * Designated agencies authorized to assess foreign education credentials for Canadian equivalency.
-  * [Approved Language Testing Providers](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/language-requirements.html)
-    * Information on accepted English and French language tests for business immigration programs.
-  * [British Columbia Government Starting a Small Business Guide](https://www2.gov.bc.ca/gov/content/employment-business/business/managing-a-business/starting-a-business)
-
-
-### Related Articles:
-  * [Entrepreneur Programs of the Canadian Provinces](https://sobirovs.com/startups/provincial-business-candidate-work-permit/)
-  * [PNP Canada: Provincial Nominee Programs – All You Need to Know](https://sobirovs.com/business-immigration/pnp-canada/)
-  * [Canada’s Best City Name for Business, Startups and Entrepreneurs in 2025](https://sobirovs.com/news-publications/best-cities-in-canada-for-business-startups-and-entrepreneurs/)
-  * [How a Business Plan Led to Canadian Immigration Success](https://sobirovs.com/news-publications/how-a-business-plan-led-to-canadian-immigration-success/)
-  * [Summer of Success at Sobirovs – 25 Application Approvals](https://sobirovs.com/success-stories/summer-of-success-at-sobirovs-multiple-application-approvals/)
-  * [Navigating Canadian Immigration: A Success Story for Arts Professionals](https://sobirovs.com/success-stories/arts-professionals-immigration-canada/)
-
-
-## About Sobirovs Law Firm
-Sobirovs Law Firm focuses exclusively on Canadian business immigration. We are a team of Licensed Immigration Lawyers and Consultants who help entrepreneurs, investors, and business owners navigate provincial and federal business immigration pathways. Our team combines legal expertise with practical business understanding to turn complex situations into successful outcomes. Learn more at sobirovs.com.
-[ ![Book a strategy call with Sobirovs Law Firm](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201233%20146'%3E%3C/svg%3E) ](https://calendly.com/sobirovslaw/strategy-meeting)
-## On This Page
-  * [ Executive Summary ](#executive-summary)
-  * [ Why Choose British Columbia? ](#why-choose-bc)
-  * [ What is the BC Entrepreneur PNP? ](#what-bc-pnp)
-    * [ Across all three streams, a few rules apply to everyone ](#general-rules)
-    * [ Additional requirements specific to each stream of the BC Entrepreneur PNP ](#additional-rules)
-  * [ Who is the BC Entrepreneur PNP Designed For? ](#who-eligible)
-  * [ BC Entrepreneur PNP Overview ](#bc-pnp-overview)
-    * [ Stream-Specific Details ](#stream-specific)
-  * [ Step-by-Step Application Process of the BC Entrepreneur PNP ](#step-by-step-process)
-  * [ Financial Requirements & Costs ](#financials-costs)
-  * [ Key Advantages of the BC PNP Entrepreneur Program ](#bc-pnp-advantages)
-  * [ Success Factors for the BC PNP Entrepreneur Program ](#success-factors)
-  * [ FAQs People Ask About the BC PNP Entrepreneur Program ](#bc-pnp-faq)
-  * [ Tools & Resources for the BC PNP Entrepreneur Program ](#bc-pnp-tools)
-
-
-### Bringing You, Your Talent & Your Business To Canada
-Get started and make your first step towards Canada. Book your 1-hour strategy meeting with a licensed Canadian immigration lawyer.
-Immigration to Canada can be very complicated for businesses, business owners, and foreign employees. Hiring business immigration lawyers with the skill, experience, and patience is often crucial to successfully navigating this complex process. The experienced professionals at Sobirovs Law Firm offer tailored legal services in all business and corporate immigration matters. Contact us for more information on how we can help you meet your immigration needs.
-We have worked with & represented clients from all walks of life. Always just one call – or click – away, weʼre happy to help you begin your & your familyʼs journey to Canada.
-[ Talk to a Lawyer ](https://calendly.com/sobirovslaw/strategy-meeting)
-### Our Clients Say…
-Posted on Google
-Atiq 
-Trustindex verifies that the original source of the review is Google.
-We had an amazing experience working with Sobirovs Law Firm. Madina, Feruza, and the entire team supported us throughout our Canadian immigration application with great care, professionalism, and attention to detail. They were always responsive, clear, and proactive, which gave us a lot of confidence during the process. Our application was approved, and we are truly grateful for all the hard work and guidance they provided from start to finish. I highly recommend Sobirovs Law Firm to anyone looking for professional and reliable immigration support.
-Posted on Google
-Moe 
-Trustindex verifies that the original source of the review is Google.
-These guys are really good. I went to somebody else to see if they could get a visa for one of my top AI employees, and they said no. Then I asked Sobirovs Law Firm, and within two weeks I had the visa granted. Yeah, they're good. They may be a little bit expensive, but trust me, it's worth it.
-Posted on Google
-Nur 
-Trustindex verifies that the original source of the review is Google.
-I had an extremely complex immigration case involving the BC PNP Strategic Projects stream and choosing this firm was one of the best decisions I made. From the very first day, Mariam handled my intake with great professionalism. She took the time to understand my situation in detail and explained everything clearly, which immediately gave me confidence that I was working with a highly experienced Canadian immigration law team. Throughout the entire process, Judy was truly exceptional. She was always by my side, day and night, helping me navigate a very demanding and sometimes stressful documentation process, including business immigration filings, supporting documents, and application preparation. I specifically mentioned at the beginning how important timely communication was for me, and I can confidently say that the entire team exceeded my expectations. Every email was answered promptly, every meeting was attended on time and never once did I feel ignored or left waiting. I would also like to highlight Feruza, whose expertise as a senior immigration lawyer specializing in business immigration and BC PNP was instrumental in the success of our case. Her guidance, along with the strength of her team, made a real difference in achieving a positive outcome. A special shout-out as well to Vie, who was our case specialist her coordination, attention to detail, and support throughout the process played a key role in keeping everything on track and moving smoothly. What stood out the most is that they treat your case as if it were their own. There is genuine care, responsibility, and commitment behind their work, which is very rare to find in the business immigration and legal services industry in Canada. I would highly recommend this team to anyone, whether you have a straightforward application or a complex case involving BC PNP Strategic Projects, business immigration, or permanent residence (PR). You can trust them to handle your case with professionalism, dedication, and real expertise. Thank you once again for everything.
-Posted on Google
-Agil 
-Trustindex verifies that the original source of the review is Google.
-I would like to sincerely thank the Sobirovs team for their professional support and dedication throughout my application process. From the very beginning, the team demonstrated deep knowledge, strategic thinking, and strong attention to detail. They guided me clearly through every stage, responded promptly to my questions, and handled complex matters with confidence and expertise. Thanks to their hard work and structured approach, my application has been approved successfully. I truly appreciate their commitment and the level of care they provided. I would confidently recommend Sobirovs to anyone seeking reliable and professional immigration legal services.
-Posted on Google
-Stewart 
-Trustindex verifies that the original source of the review is Google.
-I've had the pleasure of working with two lawyers at the firm and they've made sure that all of the fine detail in our immigration needs are considered. WE have had a 100% success rate so far! -Horizon Aircraft
-Posted on Google
-M 
-Trustindex verifies that the original source of the review is Google.
-Working with Sobirovs Law Firm has given my co-founders and I the best possible start in Canada. We are incredibly passionate about our business, and securing this pathway is a huge milestone for our families’ futures. What stood out most was their expert advice, which was front-and-center from day one and remained a constant throughout the journey. They were incredibly meticulous and detail-oriented when gathering our requirements, ensuring every piece of our application was airtight. From their straightforward guidance to their seamless follow-through and quick responsiveness, the team made the complex process of securing our work permits feel manageable. While we are still in the early stages of launching, we feel confident knowing we have such a rigorous team in our corner. We’re excited to keep working with Sobirovs as we fully establish our business and our lives here. If you’re an entrepreneur looking for a guide who is as invested in your vision as you are, look no further!
-Posted on Google
-Iliya 
-Trustindex verifies that the original source of the review is Google.
-I retained Sobirovs Law Firm to handle my CETA Intra-Company Transfer application, and I could not have been more satisfied with their service. The team demonstrated exceptional expertise throughout the entire process. They ensured I understood every step, provided clear guidance on required documentation, and kept me informed at all times. What impressed me most was the remarkable speed at which they processed my application and secured approval - a testament to their efficiency and the strength of their work. The firm’s professionalism, diligence, and positive approach made what could have been a complex and stressful process straightforward and manageable. Their attention to detail and commitment to their clients’ success is evident in every interaction. I would recommend Sobirovs without hesitation to anyone navigating immigration matters.​​​​​​​​​​​​​​​​
-Posted on Google
-Avazbek 
-Trustindex verifies that the original source of the review is Google.
-Super professional team of lawyers! Recommended 100%. Special thanks to Mr. Rakhmad aka, Feruza and Judy!
-Load more
-Verified by Trustindex 
-Trustindex verified badge is the Universal Symbol of Trust. Only the greatest companies can get the verified badge who has a review score above 4.5, based on customer reviews over the past 12 months. [Read more](https://www.trustindex.io/?a=sys&c=wp-verified-badge&url=/the-trustindex-verified-badge/)
-[ see all reviews ](https://www.trustindex.io/reviews/sobirovs.com)
-### Our Lastest Insights
-We publish helpful tips about Canadian immigration programs and are happy to share our knowledge with you. 
-[ ![Four men sit on a couch in an office, looking serious. Two are holding signs that say Startup Visa Closed, highlighting the ongoing issues with the Canada Start-Up Visa program. Coffee cups, papers, and a laptop sit on the table in front of them as they consider their options amid the growing Backlog 2026. Shelves with decor are in the background.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20683'%3E%3C/svg%3E) ](https://sobirovs.com/news-publications/canada-start-up-visa-backlog-options/) September 18, 2026
-  * [Business Immigration](https://sobirovs.com/news-publications/category/business-immigration/)
-
-
-####  [ Canada Start-Up Visa Backlog 2026: What Your Options Are Now ](https://sobirovs.com/news-publications/canada-start-up-visa-backlog-options/)
-Key Takeaways: The Start-Up Visa is closed. No new applications. The last day to apply was June 30, 2026. The wait is very long. About...
-[ ![Business owner reviewing an IRCC refusal letter with an immigration lawyer in Toronto](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20540'%3E%3C/svg%3E) ](https://sobirovs.com/resources/refusals/) August 3, 2026
-####  [ Refused by IRCC? Your Options and Next Steps ](https://sobirovs.com/resources/refusals/)
-A refusal letter is a decision, not a verdict. It can be reconsidered, reapplied on, or challenged in the Federal Court — but each route...
-[ ![Federal Court of Canada, where judicial review of an IRCC refusal is heard](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20683'%3E%3C/svg%3E) ](https://sobirovs.com/resources/judicial-review-immigration-canada/) August 3, 2026
-####  [ Judicial Review of an IRCC Refusal: How It Works, and Whether It Is Worth It ](https://sobirovs.com/resources/judicial-review-immigration-canada/)
-Judicial review is not an appeal. The Federal Court does not re-decide your application or form its own view about whether you deserve a visa....
-[ ![Entrepreneur operating a Canadian business after a C11 work permit refusal](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20683'%3E%3C/svg%3E) ](https://sobirovs.com/resources/c11-work-permit-refusal/) August 3, 2026
-####  [ C11 and Intra-Company Transfer Work Permit Refusals: Why They Happen and What Works ](https://sobirovs.com/resources/c11-work-permit-refusal/)
-Business work permit refusals are unusually predictable. Officers rely on a narrow set of grounds, they express them in recognisable language, and each ground has...
-[ ![Applicant opening a procedural fairness letter from IRCC with a response deadline approaching](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20683'%3E%3C/svg%3E) ](https://sobirovs.com/resources/procedural-fairness-letter/) August 3, 2026
-####  [ You Received a Procedural Fairness Letter. This Is the Most Important Letter in Your File ](https://sobirovs.com/resources/procedural-fairness-letter/)
-A procedural fairness letter means an officer has a concern serious enough to refuse your application, and is giving you a chance to answer it...
-[ ![Start-up founders reviewing options after a Canada Start-Up Visa refusal](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201024%20683'%3E%3C/svg%3E) ](https://sobirovs.com/resources/start-up-visa-refusal/) August 3, 2026
-####  [ Start-Up Visa Refusal: What to Do If You Were Refused or Are Still Waiting ](https://sobirovs.com/resources/start-up-visa-refusal/)
-The Start-Up Visa is closed. New applications stopped being accepted on 30 June 2026, and no replacement pilot has opened. That means the only people...
-Sign Up To Be
-### The First in Canadian Business Immigration News
-Comments
-This field is for validation purposes and should be left unchanged.
-Email
-Get Our Weekly Newsletter
-Δ
-[![Sobirovs Law Firm](https://sobirovs.com/wp-content/uploads/2024/07/logo-new-1.svg)](https://sobirovs.com/ "Sobirovs Law Firm")
-Monday – Friday: 9:00 A.M.- 6:00 P.M. Saturday – Sunday: Closed
-[+1 416 895 3026](tel:+14168953026) [+1 888 505 3026](tel:18885053026) **(24/7 Toll-free)**
+[ +1 888 505-3026 ](tel:+18885053026) (24/7 Toll-Free)
+[ +1 416 895 3026 ](tel:+14168953026)
 wecare@sobirovs.com
-[**Toronto office:** 5343 Dundas Street West, Suite 601 Etobicoke, ON M9B 6H8, Canada](https://maps.app.goo.gl/PByWosZrUwTcZD8bA)
-[**Vancouver office:** 777 Hornby St, Suite 602, Vancouver, British Columbia V6Z 1S4, Canada](https://g.co/kgs/6w7uz6U)
-[Terms of Use](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</terms-of-use/>) | [Privacy Policy](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</privacy-policy/>) | [Disclaimer](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</disclaimer/>)
-  * [Talk to a Lawyer](https://calendly.com/sobirovslaw/strategy-meeting)
-  * [Fee Calculator To Assess Immigration Cost](https://sobirovs.com/legal-cost-estimator/)
-  * [Frequently Asked Questions](https://sobirovs.com/faqs/)
+Toronto office: [ 5343 Dundas Street West, Suite 601, Toronto, ON M9B 6H8, Canada (opens Google Maps in a new tab) ](https://www.google.com/maps/search/?api=1&query=5343%20Dundas%20Street%20West%2C%20Suite%20601%2C%20Toronto%2C%20ON%20M9B%206H8%2C%20Canada)
+Vancouver office: [ 777 Hornby St, Suite 602, Vancouver, British Columbia V6Z 1S4, Canada (opens Google Maps in a new tab) ](https://www.google.com/maps/search/?api=1&query=777%20Hornby%20St%2C%20Suite%20602%2C%20Vancouver%2C%20British%20Columbia%20V6Z%201S4%2C%20Canada)
+### Work
+  * [ Entrepreneur Work Permits (C11) ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/c11-work-permit/>)
+  * [ Intra-Company Transfers ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/intra-company-transfer-program/>)
+  * [ Work Permits for PNP Candidates ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/c60-work-permit/>)
+  * [ Work Permit Extensions ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</news-publications/c11-work-permit-renewal-as-a-business-owner-what-you-should-know/>)
+  * [ Work Permits for US Citizens ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/cusma-nafta-work-permit-for-canada/>)
+  * [ Work Permits for EU Nationals ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/ceta-benefits-for-eu-companies/>)
 
 
-#### Services
-  * [Immigration Services](https://sobirovs.com/immigration-services/)
-  * [Start-Ups](https://sobirovs.com/startups/)
-  * [Business Immigration](https://sobirovs.com/business-immigration/)
-  * [Employers](https://sobirovs.com/employers/)
-  * [Tech Immigration](https://sobirovs.com/employers/tech-immigration-canada-tech-visa/)
+### Immigration
+  * [ Express Entry ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/business-immigration-express-entry-canada/>)
+  * [ Business Plans for Immigration ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/establish-foreign-companies-canada/>)
+  * [ Buy a Business ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/buying-business-for-foreign-investors/>)
+  * [ Buy a Franchise ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</business-immigration/buy-franchise-canada-foreigner/>)
+  * [ Start a Business ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</startups/start-a-business-in-canada/>)
+  * [ Exploratory Visits ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/how-to-conduct-a-business-exploratory-visit-to-canada/>)
 
 
-#### About Us
-  * [Who We Are](https://sobirovs.com/about-us/)
-  * [Our Values](https://sobirovs.com/about-us/service-standards/)
-  * [Our Results](https://sobirovs.com/about-us/our-results/)
-  * [Testimonials By Immigration Clients](https://sobirovs.com/testimonials/)
-  * [News & Insights](https://sobirovs.com/news-publications/)
-  * [Careers](https://sobirovs.com/about-us/careers/)
+### Hire
+  * [ LMIA ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/labour-market-impact-assessment-lmia/>)
+  * [ Senior Managers and Executives ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/work-permits-executives/>)
+  * [ High-Wage Workers ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/high-wage-lmia-workers-canada/>)
+  * [ Low-Wage Workers ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</resources/low-wage-lmia-workers-canada/>)
+  * [ GTS LMIAs ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/global-talent-stream-canada/>)
+  * [ Company Transfers: Key Employees ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-services/staff-transfers-canada/>)
+  * [ Hiring Foreign Workers ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/hire-foreign-workers-canada/>)
+  * [ International Mobility Program ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/international-mobility-program-canada/>)
+  * [ Business Travel to Canada ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</employers/business-travel-canada/>)
 
 
-#### Contact Us
-  * [Talk to a Lawyer](https://calendly.com/sobirovslaw/strategy-meeting)
-  * [Fee Calculator To Assess Immigration Cost](https://sobirovs.com/legal-cost-estimator/)
-  * [Frequently Asked Questions](https://sobirovs.com/faqs/)
-  * [Free Consultation Request](https://sobirovs.com/free-consultation-request/)
+### Resources
+  * [ News & Publications ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</news-publications/>)
+  * [ Success Stories ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</success-stories/>)
+  * [ FAQs ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</faqs/>)
+  * [ Video Library ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</videos/>)
+  * [ Free Tools ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</immigration-eligibility-calculator/>)
+  * [ Contact Us ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</contact/>)
 
 
-@ 2026 All rights reserved by Sobirovs Law Firm. Copying or repurposing content from this website is strictly forbidden.
-  * ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E) [](https://www.tiktok.com/@sobirovslawfirm)
-  * ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E) [](https://www.instagram.com/sobirovslawfirm/)
-  * ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E) [](https://www.youtube.com/c/SobirovsLawFirm)
-  * ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E) [](https://www.linkedin.com/company/sobirovslawfirm/)
-  * ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2050%2050'%3E%3C/svg%3E) [](https://www.facebook.com/sobirovslawfirm/)
-
-
-[ ![phone](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2016%2016'%3E%3C/svg%3E) +1 888 505-3026 ](tel:18885053026) (24/7 Toll-Free)
+Sobirovs Law Firm is a Canadian business immigration law firm. Our lawyers are licensed by the Law Society of Ontario: Rakhmad Sobirov, Managing Lawyer (LSO No. 62387E); Feruza Djamalova, Senior Business Immigration Lawyer (LSO No. 60068U); and Mariam Jammal, Senior Business Immigration Lawyer (LSO No. 82485Q). The information on this website is general information, not legal advice. Contacting us does not create a lawyer–client relationship. 
+© 2026 Sobirovs Law Firm. All rights reserved. Copying or repurposing content from this website is strictly forbidden.
+[ Privacy Policy ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</privacy-policy/>) [ Terms of Use ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</terms-of-use/>) [ Disclaimer ](https://sobirovs.com/business-immigration/pnp-canada/british-columbia/</disclaimer/>)

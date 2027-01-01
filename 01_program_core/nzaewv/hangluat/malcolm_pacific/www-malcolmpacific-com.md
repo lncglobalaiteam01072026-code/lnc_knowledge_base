@@ -1,12 +1,12 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: efa693e95ba32a3e
+content_hash: 2d7b7e30e9868e7b
 country: NZ
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 0.8
 program: NZAEWV
 retrieval_strategy: direct
@@ -17,7 +17,7 @@ topic: guide
 version: '1.0'
 ---
 
-Does your visa have a **December 2026** or **January 2027** deadline? **Now** is the time to get your application underway. [Apply here.](https://www.malcolmpacific.com/</free-consultation>)
+Our office is closed from **Saturday, 19 December 2026** and reopens **Wednesday, 6 January 2027.** If you need **urgent assistance** during this time, [phone 0800 800 612](tel:0800800612) and you’ll be connected with a Licensed Immigration Adviser. We wish everyone a happy and relaxing holiday season.
 [![New Zealand Immigration Partners Logo](https://cdn.prod.website-files.com/6912422caba1008597c10661/699e2af9231d35ef4633fb38_new-zealand-immigration-partners-logo.svg)](https://www.malcolmpacific.com/</>)
 [Call NZ 0800 800 612](tel:0800800612)[Call International + 64 9 3094187](tel:+6493094187)
 About
@@ -47,12 +47,12 @@ Investor
 Govt visa charges increase significantly on 01/10/2024. Read more [here](https://www.nzimmigrationpartners.com/news/visa-application-fees-going-up---limited-opportunity-to-save-money). 
 # People first, in a world that never stands still. 
 [Get a Free Assessment](https://www.nzimmigrationpartners.com/free-consultation)
-![The New Zealand Immigration Partners team pose for a group photo outdoors., standing in rows on a grassy area with the Auckland Domain Cenotaph and cloudy sky in the background.](https://cdn.prod.website-files.com/6912422caba1008597c10661/69891f0c1b44141b23d8e2e9_new-zealand-immigration-partners-team-hero-image-resized.jpg)
-![The New Zealand Investment Partners team, including licensed immigration advisers, pose for a group photo in a bright, modern room with large windows.](https://cdn.prod.website-files.com/6912422caba1008597c10661/69b9e3ffc7ea395b3a0a8a64_nz-immigration-investor-hero-2.jpg)
-![The New Zealand Immigration Partners team pose for a photo on the steps of a the Auckland Museum.](https://cdn.prod.website-files.com/6912422caba1008597c10661/69b9e446ad47d9e44db9061b_nz-immigration-investor-hero-3.jpg)
+![The New Zealand Immigration Partners team pose for a group photo outdoors., standing in rows on a grassy area with the Auckland Domain Cenotaph and cloudy sky in the background.](https://cdn.prod.website-files.com/6912422caba1008597c10661/6b2441105325845987d8dac0_new-zealand-immigration-hero-image-team-1webp.webp)
+![](https://cdn.prod.website-files.com/6912422caba1008597c10661/6b244112da98074f8411f87b_new-zealand-immigration-hero-image-team-2.webp)
+![](https://cdn.prod.website-files.com/6912422caba1008597c10661/6b24410b24229f6152afbc55_new-zealand-immigration-hero-image-team-3.webp)
 ## How we can help you
 [![Visitor Visas](https://cdn.prod.website-files.com/6912422caba1008597c10661/6912422caba1008597c107f0_ICONSVGS-3-08.svg)Visitor VisasIntending to visit New Zealand? You will need either a Visitor Visa or NZeTA.Read more](https://www.nzimmigrationpartners.com/temporary/visitor-visas)[![Student Visas](https://cdn.prod.website-files.com/6912422caba1008597c10661/6912422caba1008597c107f6_ICONSVGS-3-01.svg)Student VisasPlanning to study in New Zealand? Typically a student visa is required before the course starts.Read more](https://www.nzimmigrationpartners.com/temporary/student-visas)[![Work Visas](https://cdn.prod.website-files.com/6912422caba1008597c10661/6912422caba1008597c107ed_ICONSVGS-3-03.svg)Work VisasPlanning to work in New Zealand? In most cases a job offer and work visa must be secured.Read more](https://www.nzimmigrationpartners.com/temporary/work-visas)[![Live Permanently Icon](https://cdn.prod.website-files.com/6912422caba1008597c10661/6912422caba1008597c107ee_ICONSVGS-3-07.svg)Live PermanentlyLooking to live in New Zealand? Securing residence is complex. Specialist assistance is recommended.Read more](https://www.nzimmigrationpartners.com/residence/skilled-migrant)[![Family Icon](https://cdn.prod.website-files.com/6912422caba1008597c10661/6912422caba1008597c107ec_ICONSVGS-3-05.svg)Bring FamilyFamily is important. There are several visas available to reunite close family.Read more](https://www.nzimmigrationpartners.com/residence/partnership)[![Business or Investment icon](https://cdn.prod.website-files.com/6912422caba1008597c10661/6912422caba1008597c107f7_ICONSVGS-3-06.svg)Business or InvestmentNew Zealand welcomes people who want to invest. Investor and Entrepreneur visas are options.Read more](https://www.nzimmigrationpartners.com/investor-visa-team)[![Employers Icon](https://cdn.prod.website-files.com/6912422caba1008597c10661/6912422caba1008597c107f8_ICONSVGS-3-04.svg)EmployersAvoid the time and stress trying to sort immigration compliance. We have a specialist team to support employers.Read more](https://www.malcolmpacific.com/</employers>)[![Citizenship Icon](https://cdn.prod.website-files.com/6912422caba1008597c10661/6912422caba1008597c107ef_ICONSVGS-3-02.svg)CitizenshipBecoming a "Kiwi" is the last stage of the migration journey. Celebrate life as a new New Zealander. Read more](https://www.nzimmigrationpartners.com/information/citizenship)
-![Two men in business attire walk and talk in a modern office space with plants and contemporary furniture, discussing insights from licensed immigration advisers and the benefits of a free immigration assessment.](https://cdn.prod.website-files.com/6912422caba1008597c10661/6a45d132e8398402b757ace9_nzip-team-members-walking-through-the-office_sm.jpg)
+![](https://cdn.prod.website-files.com/6912422caba1008597c10661/6b244295da607198ef58e8cb_immigration-partners-homepage.webp)
 ## Get started with a free assessment today
 We are New Zealand’s largest and most experienced team of licensed immigration advisers. Our experts take away the stress and worry of navigating the complicated world of immigration. All you need to do is get in touch. Our team is on standby, ready to help.
 [Get started](https://www.nzimmigrationpartners.com/free-consultation)
@@ -103,30 +103,28 @@ Residency
 ## News
 New Zealand Immigration Partners keeps ahead of immigration changes. Sign up below to our newsletter to keep up to date. 
 [View all](https://www.malcolmpacific.com/</news>)
-[![](https://cdn.prod.website-files.com/6912422caba1008597c10665/6abc24ed4e93680a3159a4c9_video-thumbnailv2.jpg)](https://www.malcolmpacific.com/</news/working-with-breast-cancer-foundation-nz>)
-[Employers](https://www.malcolmpacific.com/</category/employers>)
-### [Working with Breast Cancer Foundation NZ](https://www.malcolmpacific.com/</news/working-with-breast-cancer-foundation-nz>)
-New Zealand Immigration Partners are proud to be supporters of the Breast Cancer Foundation NZ
-[Read more](https://www.malcolmpacific.com/</news/working-with-breast-cancer-foundation-nz>)
-[![](https://cdn.prod.website-files.com/6912422caba1008597c10665/6abc242672e72a96bd2b6356_post-accreditation-checks-email.jpg)](https://www.malcolmpacific.com/</news/post-accreditation-checks-put-employer-records-to-the-test>)
-[Employers](https://www.malcolmpacific.com/</category/employers>)
-### [Post-accreditation checks put employer records to the test](https://www.malcolmpacific.com/</news/post-accreditation-checks-put-employer-records-to-the-test>)
-Immigration New Zealand has completed more than 9,500 post-accreditation checks, highlighting the importance of keeping employer records, visa processes and accreditation obligations up to date.
-[Read more](https://www.malcolmpacific.com/</news/post-accreditation-checks-put-employer-records-to-the-test>)
-[![](https://cdn.prod.website-files.com/6912422caba1008597c10665/6abc22a28082ac38be14167d_partner-email.jpg)](https://www.malcolmpacific.com/</news/partnership-visa-changes-make-the-dates-of-your-evidence-important>)
+[![](https://cdn.prod.website-files.com/6912422caba1008597c10665/6b08df2d7266d8bc89a2c822_update-thumbnail2.webp)](https://www.malcolmpacific.com/</news/important-update-two-permanent-resident-visa-pathways-to-close-on-30-may-2027>)
 [Visa News](https://www.malcolmpacific.com/</category/visa-news>)
-### [Partnership visa changes make the dates of your evidence important](https://www.malcolmpacific.com/</news/partnership-visa-changes-make-the-dates-of-your-evidence-important>)
-New age and evidence rules now apply to specified partnership-based visas, affecting when couples can apply and which relationship evidence Immigration New Zealand can consider.
-[Read more](https://www.malcolmpacific.com/</news/partnership-visa-changes-make-the-dates-of-your-evidence-important>)
+### [Important update: two Permanent Resident Visa pathways to close on 30 May 2027](https://www.malcolmpacific.com/</news/important-update-two-permanent-resident-visa-pathways-to-close-on-30-may-2027>)
+Two pathways to a Permanent Resident Visa will close in May 2027. Find out who is affected and which pathways remain unchanged.
+[Read more](https://www.malcolmpacific.com/</news/important-update-two-permanent-resident-visa-pathways-to-close-on-30-may-2027>)
+[![](https://cdn.prod.website-files.com/6912422caba1008597c10665/6b08d8b57cf024f6b340c780_family-residence-thumbnail.webp)](https://www.malcolmpacific.com/</news/residence-rule-change-affects-families-with-dependent-children-unlawfully-in-new-zealand>)
+[Visa News](https://www.malcolmpacific.com/</category/visa-news>)
+### [Residence rule change affects families with dependent children unlawfully in New Zealand](https://www.malcolmpacific.com/</news/residence-rule-change-affects-families-with-dependent-children-unlawfully-in-new-zealand>)
+What the residence rule change means for families with dependent children unlawfully in New Zealand, and what to check before applying.
+[Read more](https://www.malcolmpacific.com/</news/residence-rule-change-affects-families-with-dependent-children-unlawfully-in-new-zealand>)
+[![](https://cdn.prod.website-files.com/6912422caba1008597c10665/6af28262346fdacc4c85095b_NZIP_Holiday_Blog_560x373.jpg)](https://www.malcolmpacific.com/</news/new-zealand-immigration-partners-holiday-closure>)
+[General](https://www.malcolmpacific.com/</category/general>)
+### [New Zealand Immigration Partners holiday closure](https://www.malcolmpacific.com/</news/new-zealand-immigration-partners-holiday-closure>)
+Our holiday closure dates and how to contact a licensed immigration adviser during the break.
+[Read more](https://www.malcolmpacific.com/</news/new-zealand-immigration-partners-holiday-closure>)
 [View all](https://www.malcolmpacific.com/</news>)
 ## Get started with a free assessment today
 We are New Zealand’s largest and most experienced team of licensed immigration advisers. Our experts take away the stress and worry of navigating the complicated world of immigration. All you need to do is get in touch. Our team is on standby, ready to help.
 [Get started](https://www.malcolmpacific.com/</free-consultation>)
 ![Panoramic view of coastal hills with grassy foreground, the ocean to the left, and the sun setting behind the hills on the right.](https://cdn.prod.website-files.com/6912422caba1008597c10661/69892793057d16cc18b26a38_cta-sm.jpg)
-Join our newsletter
+Join our client newsletter
 Enter your email address to receive the latest immigration news 
-Thank you! Your submission has been received!
-Oops! Something went wrong while submitting the form.
 Quick Links
 [Make a Payment](https://www.malcolmpacific.com/</payments>)[Employer Services](https://www.malcolmpacific.com/</employers>)[News & Updates](https://www.malcolmpacific.com/</news>)[Free Assessment](https://www.malcolmpacific.com/</free-consultation>)[Contact Us](https://www.malcolmpacific.com/</free-consultation>)
 About
@@ -162,4 +160,3 @@ Information
 © 2026 New Zealand Immigration Partners. All rights reserved.
 [Privacy Policy](https://www.malcolmpacific.com/</privacy-policy>)[Terms of Service](https://www.malcolmpacific.com/</terms-of-service>)
 [](https://www.facebook.com/nzimmigrationpartners/)[](https://www.linkedin.com/company/nzimmigrationpartners/)
-document.querySelectorAll('a[target="_blank"]').forEach(function(a){ if (a.hostname && a.hostname !== location.hostname) { var r = (a.getAttribute('rel') || '').split(' '); if (r.indexOf('noopener') === -1) { r.push('noopener'); a.setAttribute('rel', r.join(' ').trim()); } } });

@@ -1,11 +1,11 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: c16b616adbcbbd00
+content_hash: 351f0616c7db91bd
 country: NZ
 file_role: how_to_apply
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: NZAEWV
 retrieval_strategy: direct
@@ -77,9 +77,9 @@ If you do not provide the required documents when you apply, we may decline your
 
    If you apply online, whether you need an X-ray or medical examination will depend on the health information you give us. We will contact you if we need you to organise a medical appointment.
 
-   If they are needed, evidence of a chest X-ray or medical examination must be less than 3 months old when we receive them.
+   Your X-ray or medical examination must be less than 3 months old when we receive them. Allow yourself enough time to get these.
 
-   Allow yourself enough time to get these.
+   You must send us your evidence within 3 months of when we ask for them. If you do not provide this information, your application can be delayed or declined.
 
    How to get an X-ray or medical examination
 

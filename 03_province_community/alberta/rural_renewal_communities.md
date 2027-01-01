@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 88dc8c48c3e54b36
+content_hash: 83e99ef32cf447c0
 file_role: rural_renewal_communities
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: AAIP
 province: AB
@@ -81,7 +81,7 @@ An application will only be evaluated if all of the mandatory requirements below
   * rural communities with a population less than 100,000
     * rural communities in the same economic region may form a partnership to submit an application
     * annual [population figures](https://open.alberta.ca/publications/2368-7320) will be used to determine population count (population figures will be reviewed annually)
-    * communities must fall outside of the [Calgary](https://www12.statcan.gc.ca/census-recensement/2016/as-sa/fogs-spg/Facts-cma-eng.cfm?LANG=eng&GK=CMA&GC=825) and [Edmonton](https://www12.statcan.gc.ca/census-recensement/2016/as-sa/fogs-spg/Facts-cma-eng.cfm?LANG=Eng&GK=CMA&GC=835) census metropolitan area
+    * communities must fall outside of the [Calgary](https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1348193&CVD=1348199&CPV=825&CST=01012021&CLV=2&MLV=3) and [Edmonton](https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1348193&CVD=1348199&CPV=835&CST=01012021&CLV=2&MLV=3) census metropolitan area
   * one or more employers are interested in participating and have permanent (minimum 12 months), full-time, non-seasonal employment available
   * an endorsement letter of support from participating town or municipal councils signed by the mayor or reeve
   * application is signed and submitted by the economic development organization with a primary function in economic development
@@ -100,7 +100,7 @@ The Rural Renewal Stream cannot be used for:
 ## How to apply
 ### Before you apply
 Communities must have the capacity to attract, recruit and welcome newcomers in order to participate in the Rural Renewal Stream. A Rural Renewal Stream candidate is a foreign national who does not have permanent residence or Canadian citizenship. This person could be living in or outside of Canada.
-Read the [Rural Renewal Stream Factsheet](https://www.alberta.ca/system/files/im-rural-renewal-stream-fact-sheet.pdf "im-rural-renewal-stream-fact-sheet.pdf").
+Read the [Rural Renewal Stream Fact Sheet](https://www.alberta.ca/system/files/im-rural-renewal-stream-fact-sheet.pdf "im-rural-renewal-stream-fact-sheet.pdf").
 ### Community requirements
 Communities will be responsible for:
   * identifying and working with community employers that have permanent (minimum of 12 months, full-time, non-seasonal) jobs that need to be filled
@@ -115,6 +115,7 @@ Communities will be responsible for:
 There is no direct funding for the Rural Renewal Stream. However, the Government of Alberta offers grants to support capacity building of small centre or rural areas to attract, welcome and retain newcomers in rural Alberta. These grants are part of an annual call for proposals that support community capacity building.
 [Learn more about these grants](https://www.alberta.ca/alberta-settlement-and-integration-program)
 ### Complete the application form
+Fillable PDF forms may not open properly on some mobile devices and web browsers. See the [step-by-step guide](https://cfr.forms.gov.ab.ca/content/formopenhelp.html) or contact [PDF form technical support](https://www.alberta.ca/pdf-form-technical-support "PDF form technical support").
 An economic development organization fills out the application in partnership with the community.
   * [Rural Renewal Community Designation Application form](https://cfr.forms.gov.ab.ca/form/AINP12963)
 

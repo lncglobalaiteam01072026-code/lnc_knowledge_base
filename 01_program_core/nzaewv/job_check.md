@@ -1,11 +1,11 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: f1b0070ffffe46e7
+content_hash: 64096e15227c85ac
 country: NZ
 file_role: job_check
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: NZAEWV
 retrieval_strategy: direct
@@ -178,7 +178,7 @@ What you need to do before applying, and the evidence you must provide for a job
 
    4. In the Options drop-down list, choose 'View accreditation' to open the 'Employer accreditation certificate' page.
 
-   5. Choose 'Request a job check' and choose the type of job check from the drop-down list to start your application.
+   5. Choose 'Request a job check'. Once you have named your job check it will appear in your draft application list, select ‘Continue’ on the draft application.
 
    6. Complete and submit the online form. You will need to pay a fee.
 
@@ -264,7 +264,7 @@ What you need to do before applying, and the evidence you must provide for a job
    [Enhancements to Immigration Online — A guide for users  
 
    (pdf, 
-   8.9 MB)](/assets/inz/documents/online-systems/Enhancements-to-immigration-online-guide-for-users.pdf)
+   11 MB)](/assets/inz/documents/online-systems/Enhancements-to-immigration-online-guide-for-users.pdf)
 
    There is a maximum file size limit of 10 MB each file. If you have issues uploading a document, you can try:
 
@@ -303,7 +303,7 @@ Freephone from New Zealand landlines: [0508 558 855](tel:+64508558855)
   Before you can apply for an Accredited Employer Work Visa (AEWV) job check, you must advertise the job for at least 2 weeks, unless the job is exempt.](/work/for-employers/getting-accreditation-or-approval-to-hire/employer-accreditation-for-the-aewv/applying-for-a-job-check-process-steps/advertising-the-job-before-your-job-check/)
 - [## Engaging with Work and Income before you apply for a job check
 
-  If you want to hire a migrant for a job that is ANZSCO skill level 4 or 5, you must engage in good faith with Work and Income to check if there are any New Zealanders workers or residents who can do the job.](/work/for-employers/getting-accreditation-or-approval-to-hire/employer-accreditation-for-the-aewv/applying-for-a-job-check-process-steps/engaging-with-work-and-income-before-your-job-check/)
+  If you want to hire a migrant for a job that is ANZSCO skill level 4 or 5, you must engage in good faith with Work and Income to check if there are any New Zealand workers or residents who can do the job.](/work/for-employers/getting-accreditation-or-approval-to-hire/employer-accreditation-for-the-aewv/applying-for-a-job-check-process-steps/engaging-with-work-and-income-before-your-job-check/)
 - [## How we calculate pay rates for the AEWV
 
   When you apply for a job check we can look at the information you supply in the application form to calculate the worker's hourly rate (pay rate).](/work/for-employers/getting-accreditation-or-approval-to-hire/employer-accreditation-for-the-aewv/applying-for-a-job-check-process-steps/how-we-calculate-pay-rates-for-the-aewv/)

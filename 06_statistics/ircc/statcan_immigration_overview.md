@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: d6f3beba7b1fa110
+content_hash: e53c4a5359d33220
 file_role: statcan_immigration_overview
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 0.9
 program: IRCC
 retrieval_strategy: direct
@@ -15,11 +15,11 @@ topic: statistics
 version: '1.0'
 ---
 
-# Immigration ethnocultural diversity and Statistics
+# Immigration and Ethnocultural Diversity Statistics
 
 ![](https://www150.statcan.gc.ca/n1/images/subjects/43.png)
 
-# Immigration and ethnocultural diversity Statistics
+# Immigration and Ethnocultural Diversity Statistics
 
 ## Follow:
 
@@ -56,21 +56,21 @@ Bringing together data, tools and reports to provide you with the latest informa
 - [Tab 5](#slide5)
 - [Tab 6](#slide6)
 
-[![Study: Portrait of the Latin American populations in Canada](https://www150.statcan.gc.ca/n1/dai-quo/ssi/homepage/release_photo/10533.jpg)](https://www150.statcan.gc.ca/n1/daily-quotidien/260629/dq260629a-eng.htm)
+[![Early career economic outcomes of childhood immigrant and Canadian-born journeypersons in Canada](https://www150.statcan.gc.ca/n1/dai-quo/ssi/homepage/release_photo/9722.jpg)](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026009/article/00002-eng.htm)
+
+[Early career economic outcomes of childhood immigrant and Canadian-born journeypersons in Canada](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026009/article/00002-eng.htm)
+
+[![Black-owned enterprises in Canada: A profile of enterprise owners, employees and recipients of federal business innovation and growth support, 2022](/sites/default/files/images/2026-10/subject-immigration-feature-18-001-x.jpg)](https://www150.statcan.gc.ca/n1/pub/18-001-x/18-001-x2026001-eng.htm)
+
+[Black-owned enterprises in Canada: A profile of enterprise owners, employees and recipients of federal business innovation and growth support, 2022](https://www150.statcan.gc.ca/n1/pub/18-001-x/18-001-x2026001-eng.htm)
+
+[![Economic well-being among immigrant and Canadian-born families: The joint distribution of income and wealth](https://www150.statcan.gc.ca/n1/dai-quo/ssi/homepage/release_photo/9722.jpg)](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026008/article/00001-eng.htm)
+
+[Economic well-being among immigrant and Canadian-born families: The joint distribution of income and wealth](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026008/article/00001-eng.htm)
+
+[![Study: Portrait of the Latin American populations in Canada](https://www150.statcan.gc.ca/n1/dai-quo/ssi/homepage/release_photo/11198.jpg)](https://www150.statcan.gc.ca/n1/daily-quotidien/260629/dq260629a-eng.htm)
 
 [Study: Portrait of the Latin American populations in Canada](https://www150.statcan.gc.ca/n1/daily-quotidien/260629/dq260629a-eng.htm)
-
-[![Study: The homeownership trajectories of recent immigrants, 2017 to 2021](https://www150.statcan.gc.ca/n1/dai-quo/ssi/homepage/release_photo/11258.jpg)](https://www150.statcan.gc.ca/n1/daily-quotidien/260616/dq260616c-eng.htm)
-
-[Study: The homeownership trajectories of recent immigrants, 2017 to 2021](https://www150.statcan.gc.ca/n1/daily-quotidien/260616/dq260616c-eng.htm)
-
-[![Study: Portrait of the Filipino Populations in Canada](https://www150.statcan.gc.ca/n1/dai-quo/ssi/homepage/release_photo/11198.jpg)](https://www150.statcan.gc.ca/n1/daily-quotidien/260602/dq260602b-eng.htm)
-
-[Study: Portrait of the Filipino Populations in Canada](https://www150.statcan.gc.ca/n1/daily-quotidien/260602/dq260602b-eng.htm)
-
-[![Occupational match and economic outcomes of recent immigrants: A broad assessment](https://www150.statcan.gc.ca/n1/dai-quo/ssi/homepage/release_photo/9722.jpg)](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026005/article/00004-eng.htm)
-
-[Occupational match and economic outcomes of recent immigrants: A broad assessment](https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026005/article/00004-eng.htm)
 
 [![Canada in 2041: A larger, more diverse population, with greater differences between regions ](/sites/default/files/images/demography-statistics-feature-canada-in-2041-v2.png)](https://www150.statcan.gc.ca/n1/daily-quotidien/220908/dq220908a-eng.htm)
 
@@ -169,4 +169,4 @@ Visit Statistics Canada's Centre for [Gender, Diversity and Inclusion Statistics
 - [General Social Survey, an Overview (2019)](https://www150.statcan.gc.ca/n1/pub/89f0115x/89f0115x2019001-eng.htm)
 
 Date modified:
-:   2026-07-10
+:   2026-10-26

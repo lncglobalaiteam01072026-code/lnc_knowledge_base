@@ -4,7 +4,7 @@ chunk_strategy: standard
 content_hash: 2ccec9c9c5b04964
 file_role: points_grid
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: AAIP
 province: AB

@@ -5,7 +5,7 @@ content_hash: 1a9c1736bd4c29c6
 country: NZ
 file_role: business_investor_acceptable_investments
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 0.8
 program: NZAEWV
 retrieval_strategy: direct

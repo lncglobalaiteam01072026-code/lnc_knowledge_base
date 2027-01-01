@@ -1,11 +1,11 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 404b8bf51b3b81eb
+content_hash: a9a97b41a66fc1b9
 country: NZ
 file_role: visa_decision_stats
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: NZAEWV
 retrieval_strategy: direct
@@ -84,7 +84,7 @@ They are broken down by:
 [Statistics — Residence applications accepted  
 
 (pdf, 
-541 KB)](/assets/inz/documents/statistics/statistics-residence-applications-accepted.pdf)
+542 KB)](/assets/inz/documents/statistics/statistics-residence-applications-accepted.pdf)
 
 #### Occupation and region of employment
 
@@ -114,7 +114,7 @@ They are broken down by:
 [Statistics — Residence applications on hand by month  
 
 (pdf, 
-441 KB)](/assets/inz/documents/statistics/statistics-residence-applications-on-hand-by-month.pdf)
+444 KB)](/assets/inz/documents/statistics/statistics-residence-applications-on-hand-by-month.pdf)
 
 #### Returning resident visa applications
 
@@ -131,7 +131,7 @@ They are broken down by:
 [Statistics — Returning resident visa applications  
 
 (pdf, 
-878 KB)](/assets/inz/documents/statistics/statistics-returning-residence-applications-decided-by-year.pdf)
+884 KB)](/assets/inz/documents/statistics/statistics-returning-residence-applications-decided-by-year.pdf)
 
 
 Refugee and protection programmes
@@ -150,10 +150,10 @@ The statistics also provide information on the Refugee Family Support Category a
 - invitations to apply, and
 - nationality.
 
-[INZ refugee statistics pack for August 2026  
+[INZ refugee statistics pack for November 2026  
 
 (pdf, 
-519 KB)](/assets/INZ-refugee-statistics-pack-for-August-2026.pdf)
+421 KB)](/assets/inz/documents/statistics/INZ-refugee-statistics-pack-for-November-2026.pdf)
 
 
 Student visas and first-time students
@@ -175,7 +175,7 @@ They are broken down by:
 [Statistics — Student visa applications decided  
 
 (pdf, 
-850 KB)](/assets/inz/documents/statistics/statistics-student-applications-decided.pdf)
+859 KB)](/assets/inz/documents/statistics/statistics-student-applications-decided.pdf)
 
 
 
@@ -191,7 +191,7 @@ It also includes the number of first-time students changing from student visas t
 [Statistics — First-time students  
 
 (pdf, 
-325 KB)](/assets/inz/documents/statistics/statistics-first-time-students.pdf)
+326 KB)](/assets/inz/documents/statistics/statistics-first-time-students.pdf)
 
 
 Visitors to New Zealand
@@ -265,7 +265,7 @@ They also show the number of onshore RSE workers, broken down by:
 [RSE — Data report  
 
 (xlsx, 
-67 KB)](/assets/inz/documents/statistics/RSE-Website-Stats.xlsx)
+71 KB)](/assets/inz/documents/statistics/RSE-Website-Stats.xlsx)
 
 
 Limited visas
@@ -285,7 +285,7 @@ They are broken down by:
 [Statistics — Limited purpose applications by financial year  
 
 (pdf, 
-538 KB)](/assets/inz/documents/statistics/statistics-limited-purpose-applications-by-financial-year.pdf)
+543 KB)](/assets/inz/documents/statistics/statistics-limited-purpose-applications-by-financial-year.pdf)
 
 
 Arrivals and departures
@@ -299,9 +299,9 @@ These statistics show border movement data, including:
 [Statistics — Arrivals by month and visa type  
 
 (pdf, 
-170 KB)](/assets/inz/documents/statistics/statistics-arrivals-by-month-and-visa-type.pdf)
+172 KB)](/assets/inz/documents/statistics/statistics-arrivals-by-month-and-visa-type.pdf)
 
 [Statistics — Departures of all people not travelling on New Zealand passports  
 
 (pdf, 
-554 KB)](/assets/inz/documents/statistics/statistics-all-departures-by-month.pdf)
+551 KB)](/assets/inz/documents/statistics/statistics-all-departures-by-month.pdf)

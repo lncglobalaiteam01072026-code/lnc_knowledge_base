@@ -1,11 +1,11 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: a1c23a16c2a94645
+content_hash: a00861d111c11974
 country: NZ
 file_role: overview
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: NZAEWV
 retrieval_strategy: direct
@@ -482,7 +482,8 @@ When you apply, you will need to provide:
 
 - a signed copy of a New Zealand job offer
 - copy of the employment agreement and job description
-- a scan of your passport or
+- a high-quality scan of your passport or
+- a high-quality scan of other pages of your passport that contain visa records, entry and exit stamps — to include as supporting information
 - 1 acceptable photo
 - evidence of job experience, skills and qualifications
 - evidence of occupational registration, if applicable
@@ -552,6 +553,12 @@ If you are applying within China, Hong Kong or Macau, you must also provide a co
 
 (pdf, 
 240 KB)](/assets/inz/documents/forms-and-guides/inz1220.pdf)
+
+
+Citizens of Kuwait
+
+
+You should supply confirmation of your Citizenship certificate. This can be obtained through taking a screenshot of the Citizenship certificate on the Sahel App, Kuwait’s unified government e-services platform. The screenshot you provide must include the QR code, and must be dated within 1 week (7 calendar days) of your application submission.
 
 ### After you apply
 
@@ -627,9 +634,9 @@ If you do not provide the required documents when you apply, we may decline your
 
    If you apply online, whether you need an X-ray or medical examination will depend on the health information you give us. We will contact you if we need you to organise a medical appointment.
 
-   If they are needed, evidence of a chest X-ray or medical examination must be less than 3 months old when we receive them.
+   Your X-ray or medical examination must be less than 3 months old when we receive them. Allow yourself enough time to get these.
 
-   Allow yourself enough time to get these.
+   You must send us your evidence within 3 months of when we ask for them. If you do not provide this information, your application can be delayed or declined.
 
    How to get an X-ray or medical examination
 

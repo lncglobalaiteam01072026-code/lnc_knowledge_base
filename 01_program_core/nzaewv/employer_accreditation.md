@@ -1,11 +1,11 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 54f2addc3f03b4d5
+content_hash: f91128ac8489026b
 country: NZ
 file_role: employer_accreditation
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: NZAEWV
 retrieval_strategy: direct
@@ -26,7 +26,7 @@ version: '1.0'
 
 # Overview of AEWV employer accreditation and job check
 
-If you want to hire migrant workers, you need to be an Accredited Employer Work Visa (AEWV) accredited employer. This page explains how to get accredited, what visas you can use to hire people, and what is involved in the job check process.
+If you want to hire migrant workers, you need to be an Accredited Employer Work Visa (AEWV) accredited employer. This page explains how to get accredited, what visas you can support if you are AEWV accredited, and what is involved in the job check process.
 
 ## When you need AEWV employer accreditation
 
@@ -45,7 +45,7 @@ The AEWV:
 
 [Accredited Employer Work Visa](https://www.immigration.govt.nz/visas/accredited-employer-work-visa/)
 
-### Seasonal AEWV visas
+### Seasonal AEWV visas
 
 You need to be an AEWV accredited employer to hire seasonal migrant workers on seasonal AEWVs — the Global Workforce Seasonal Visa (GWSV) and the Peak Seasonal Visa (PSV). Most AEWV requirements apply to these seasonal visas, but there are some variations. For example, in English language requirements, visa duration, and work experience requirements.
 
@@ -96,6 +96,26 @@ You need to be an AEWV accredited employer to support a migrant worker on the fo
 For more information:
 
 [Support a candidate's resident visa application](https://www.immigration.govt.nz/visas/support-a-candidates-resident-visa-application/)
+
+### India Iconic Work Visa
+
+You need to be an AEWV accredited employer to support a migrant worker on an India Iconic Work Visa. You do not need a job check, but there are other requirements.
+
+For more information:
+
+[India Iconic Work Visa](/visas/india-iconic-work-visa/)
+
+[India Iconic Work Visa — support a candidate's application](/visas/india-iconic-work-visa-eo/)
+
+### India Skilled Work Visa
+
+You need to be an AEWV accredited employer to support a migrant worker on an India Skilled Work Visa. You do not need a job check, but there are other requirements.
+
+For more information:
+
+[India Skilled Work Visa](/visas/india-skilled-work-visa/)
+
+[India Skilled Work Visa — support a candidate's application](/visas/india-skilled-work-visa-eo/)
 
 ## How to apply for employer accreditation and a job check
 

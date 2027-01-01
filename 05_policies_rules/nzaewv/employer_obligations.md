@@ -5,7 +5,7 @@ content_hash: 03e88f3e27b36177
 country: NZ
 file_role: employer_obligations
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 0.9
 program: NZAEWV
 retrieval_strategy: direct

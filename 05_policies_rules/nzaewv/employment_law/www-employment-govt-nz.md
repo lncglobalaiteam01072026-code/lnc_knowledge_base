@@ -1,12 +1,12 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 3e736a45bd039d04
+content_hash: 0aa12f0c29787abe
 country: NZ
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 0.8
 program: NZAEWV
 retrieval_strategy: direct
@@ -17,8 +17,8 @@ topic: legal
 version: '1.0'
 ---
 
-[Skip to content](https://www.employment.govt.nz/</#page-content>) [Skip to search](https://www.employment.govt.nz/</#search-toggle>) [Skip to navigation](https://www.employment.govt.nz/</#nav-toggle>) [Skip to search](https://www.employment.govt.nz/</#search-box>) [Skip to main navigation](https://www.employment.govt.nz/</#main-nav>)
-[![Employment New Zealand](https://www.employment.govt.nz/_resources/themes/enz/images/logos/enz-logo.svg?m=1790543096)](https://www.employment.govt.nz/</>)
+[Skip to content](https://www.employment.govt.nz/</home#page-content>) [Skip to search](https://www.employment.govt.nz/</home#search-toggle>) [Skip to navigation](https://www.employment.govt.nz/</home#nav-toggle>) [Skip to search](https://www.employment.govt.nz/</home#search-box>) [Skip to main navigation](https://www.employment.govt.nz/</home#main-nav>)
+[![Employment New Zealand](https://www.employment.govt.nz/_resources/themes/enz/images/logos/enz-logo.svg?m=1797044142)](https://www.employment.govt.nz/</>)
   * [About](https://www.employment.govt.nz/</employment-new-zealand/about-us>)
   * [Contact](https://www.employment.govt.nz/</employment-new-zealand/contact-us>)
   * [News](https://www.employment.govt.nz/</news-and-updates>)
@@ -420,16 +420,19 @@ The Employment Leave Act 2026 has now passed into law. It will replace the Holid
 
 ## Latest news
 [News and updates](https://www.employment.govt.nz/</news-and-updates>)
-  * [15 Sept 2026Labour Inspectorate returns to Northland for compliance checksThe Labour Inspectorate has completed the third phase of Operation Orzo, a targeted Northland compliance operation to lift employment standards and increase awareness of workers' rights and employers' obligations.](https://www.employment.govt.nz/</news-and-updates/labour-inspectorate-returns-to-northland-for-compliance-checks>)
-  * [3 Sept 2026Restaurant and owner fined $130,000 for exploiting workersA restaurant and takeaway business with branches in Auckland and Cromwell, and its owner, have been ordered by the Employment Relations Authority (ERA) to pay NZD $130,000 in penalties for exploiting workers, after the Authority earlier ordered them to pay 5 former employees NZD $147,001 in wage arrears.](https://www.employment.govt.nz/</news-and-updates/restaurant-and-owner-fined-130000-for-exploiting-workers>)
-  * [19 Aug 2026Horticulture employer ordered to pay more than $400,000 after migrant worker exploitationA Bay of Plenty horticulture labour hire company and its former director have been ordered to pay more than $400,000 in arrears and penalties after exploiting migrant workers through unlawful premium payments and multiple breaches of employment standards.](https://www.employment.govt.nz/</news-and-updates/horticulture-employer-ordered-to-pay-more-than-400000-after-migrant-worker-exploitation>)
-  * [7 Aug 2026Employment Leave Act 2026The Employment Leave Act 2026 has now passed into law. It will replace the Holidays Act in August 2028.](https://www.employment.govt.nz/</news-and-updates/employment-leave-act-2026>)
+  * [17 Dec 2026What employers and employees need to know this holiday seasonAs the end of the year approaches, the Labour Inspectorate is reminding employers and employees to check their public holiday rights and responsibilities before wrapping up the year.
+    * Public holidays](https://www.employment.govt.nz/</news-and-updates/what-employers-and-employees-need-to-know-this-holiday-season>)
+  * [30 Nov 2026MBIE launches Operation Manuka to check on security sector complianceThe Ministry of Business, Innovation and Employment (MBIE) is undertaking an extended and targeted compliance operation focused on New Zealand's security sector.](https://www.employment.govt.nz/</news-and-updates/mbie-launches-operation-manuka-to-check-on-security-sector-compliance>)
+  * [17 Nov 2026MBIE operation targets employment and immigration risks in GisborneTeams from the Ministry of Business, Innovation and Employment (MBIE) last week carried out an operation in Gisborne to assess compliance with employment and immigration laws and identify risks of worker exploitation and workplace harm.
+    * Migrant exploitation](https://www.employment.govt.nz/</news-and-updates/mbie-operation-targets-employment-and-immigration-risks-in-gisborne>)
+  * [5 Nov 2026Company director ordered to pay more than $203,000 after migrant worker breachesA company director has been ordered to pay $203,469 after the Employment Relations Authority (ERA) found he was personally involved in multiple breaches of minimum employment standards affecting 3 Vietnamese migrant workers.
+    * Migrant exploitation](https://www.employment.govt.nz/</news-and-updates/company-director-ordered-to-pay-more-than-203000-after-migrant-worker-breaches>)
 
 
 ## Subscribe to our newsletter
 Keep up to date with news and information about your employment rights and responsibilities.
 [ Subscribe ](https://eepurl.com/dC1q1r)
-[ Back to top ](https://www.employment.govt.nz/</#top>)
+[ Back to top ](https://www.employment.govt.nz/</home#top>)
 ## Navigation
   * [ Starting employment ](https://www.employment.govt.nz/</starting-employment>)
   * [ Pay and hours ](https://www.employment.govt.nz/</pay-and-hours>)
@@ -453,11 +456,11 @@ Keep up to date with news and information about your employment rights and respo
   * [ Subscribe ](https://eepurl.com/dC1q1r)
 
 
-[ Hīkina Whakatutuki ![Ministry of Business, Innovation & Employment](https://www.employment.govt.nz/_resources/themes/enz/images/logos/mbie-logo-light.svg?m=1790543096) ](https://www.mbie.govt.nz)
+[ Hīkina Whakatutuki ![Ministry of Business, Innovation & Employment](https://www.employment.govt.nz/_resources/themes/enz/images/logos/mbie-logo-light.svg?m=1797044142) ](https://www.mbie.govt.nz)
 ![Womens Refuge Shield Button](https://www.employment.govt.nz/assets/uploads/womens-refuge-shield.png)
-[ Te Kāwanatanga o Aotearoa ![New Zealand Government](https://www.employment.govt.nz/_resources/themes/enz/images/logos/NZGovt-logo-wordmark-white.png?m=1790543096) ](https://www.govt.nz)
+[ Te Kāwanatanga o Aotearoa ![New Zealand Government](https://www.employment.govt.nz/_resources/themes/enz/images/logos/NZGovt-logo-wordmark-white.png?m=1797044142) ](https://www.govt.nz)
   * [Privacy statement](https://www.employment.govt.nz/</employment-new-zealand/privacy-statement>)
   * [Disclaimer ](https://www.employment.govt.nz/</employment-new-zealand/disclaimer>)
   * [Copyright](https://www.employment.govt.nz/</employment-new-zealand/copyright>)
 
-Crown copyright © 2026
+Crown copyright © 2027

@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 70be014201beef18
+content_hash: d2495472edccb5fa
 file_role: how_to_apply
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: AAIP
 province: AB
@@ -128,12 +128,17 @@ If your application is approved, you will become a Provincial Nominee and get a 
 The information in the package will tell you and your dependants how to apply for permanent residence to Immigration, Refugees and Citizenship Canada (IRCC).
 Learn more about what to do [after you are nominated](https://www.alberta.ca/aaip-farm-stream-after-you-are-nominated).
 ### Declined applications
-If your AAIP application is declined, you will be notified by email. If you used an immigration representative to submit your application, the email will be sent to you and copied to your representative.
+If your AAIP application is declined, you will be notified by email. 
 ## Request for reconsideration
 If your application is declined, read the reasons for decline. If you can demonstrate an error was made in assessing the file, you may be eligible to submit a request for reconsideration.
 Note: All requests for reconsideration paid for on or after April 1, 2024, are subject to a service fee of $250. Requests paid before April 1, 2024, are subject to a $100 fee. Information on how to pay the fee is provided below.
-You may only submit one request for reconsideration per application.
-Requests will not be processed until full payment is received.
+An applicant may submit a Request for Reconsideration for each of the following decisions:
+  * application decline
+  * AAIP withdrawal of a nomination
+  * any other decision expressly identified by AAIP as eligible for reconsideration
+
+
+Requests for reconsideration are only available for final decisions listed above. Procedural, administrative, interim, investigative, or information gathering steps leading to a final decision are not independently eligible for reconsideration.Requests will not be processed until full payment is received.
 ### Eligibility
 You may submit a request for reconsideration on the decision of your AAIP application only if you meet the following criteria.
 A request for reconsideration must:

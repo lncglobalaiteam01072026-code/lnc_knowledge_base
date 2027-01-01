@@ -4,7 +4,7 @@ chunk_strategy: standard
 content_hash: e042825b2670b6cc
 file_role: resources
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: AAIP
 province: AB

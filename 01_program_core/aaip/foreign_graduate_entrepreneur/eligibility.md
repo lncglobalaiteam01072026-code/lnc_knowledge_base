@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: af96128b7824c807
+content_hash: abba671c7793f7d3
 file_role: eligibility
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: AAIP
 province: AB
@@ -74,7 +74,7 @@ Language| Minimum Canadian Language Benchmark (CLB) level of 5 for each English 
   * [Test de connaissance du français (TCF) Canada](https://www.france-education-international.fr/test/tcf-canada)
 
 Check the IRCC website on [CLB/NCLC equivalency](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/standard-requirements/language-requirements/test-equivalency-charts.html) for each of the tests.  
-Business establishment| Must have a minimum of 34% ownership if the business is located in an urban centre or a minimum of 51% ownership if located in regional area outside [Calgary](https://www12.statcan.gc.ca/census-recensement/2016/as-sa/fogs-spg/Facts-cma-eng.cfm?LANG=Eng&GK=CMA&GC=825&TOPIC=1) and [Edmonton](https://www12.statcan.gc.ca/census-recensement/2016/as-sa/fogs-spg/Facts-cma-eng.cfm?LANG=Eng&GK=CMA&GC=835&TOPIC=1) Census Metropolitan Areas.Business Partners must be Canadian Citizens or Permanent Residents.Business must not be on the list of ineligible businesses.  
+Business establishment| Must have a minimum of 34% ownership if the business is located in an urban centre or a minimum of 51% ownership if located in regional area outside [Calgary](https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1348193&CVD=1348199&CPV=825&CST=01012021&CLV=2&MLV=3) and [Edmonton](https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1348193&CVD=1348199&CPV=835&CST=01012021&CLV=2&MLV=3) Census Metropolitan Areas.Business Partners must be Canadian Citizens or Permanent Residents.Business must not be on the list of ineligible businesses.  
 Business investment| A minimum level of investment from candidate’s (or spouse or common-law partner) own equity or from a recognized Canadian financial institution, venture capital, or angel investment firm prior to coming to Alberta. The mandatory minimum investment for an urban centre is $100,000 while the mandatory minimum investment for a regional area is $50,000. Higher levels of investment prior to coming to Alberta will be awarded more points. Points are awarded for urban centre or regional area, not both.  
 Letter of recommendation| Must have a letter of recommendation from an AAIP-approved designated agency.  
 Settlement funds| Candidates must demonstrate that they have the funds needed to set up their business and support themselves while they are on a work permit and launching their start-up.Minimum settlement funds requirements will be based on the [Low Income Cut-Offs (LICOs)](https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110024101&pickMembers%5B0%5D=2.1&cubeTimeFrame.startYear=2018&cubeTimeFrame.endYear=2018&referencePeriods=20180101%2C20180101).Refer to Table 2 below.  

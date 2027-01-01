@@ -1,12 +1,12 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 15f25d8d72dd09ae
+content_hash: 7658bf2f6bd712cb
 country: NZ
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 0.8
 program: NZAEWV
 retrieval_strategy: direct
@@ -31,7 +31,7 @@ version: '1.0'
 We are a client-centric, passionate team of experienced professionals. Putting a strong emphasis on adding value for our clients, while empowering them to navigate complex legal landscapes with confidence and peace of mind. 
 Our legal team is well connected with a wide range of business contacts and you can trust that we will deliver the results you desire.
 Queen City Law specialises in Commercial Law, Immigration Law, Litigation and Property Development.
-We are a multilingual firm, with staff who speak Mandarin, Cantonese, Korean, Tagalog, Indonesian, Russian, Spanish and French.
+We are a multilingual firm, with staff who speak Mandarin, Cantonese, Korean, Tagalog, Indonesian, German, Japanese, Thai and French.
 ![Image - Queen City Law](https://images.prismic.io/queen-city-law/55517a9b-3b1f-4d3a-9071-8688bc9db587_20231107_QCL1461.jpg?auto=compress,format)
 [MORE ABOUT US](https://www.queencitylaw.co.nz/</about>)
 ### Building successful relationships based on trust and integrity 
@@ -130,7 +130,7 @@ law@queencitylaw.co.nz[+64 9 970 8810](tel:+64 9 970 8810)
 
 
 ![](https://queen-city-law.cdn.prismic.io/queen-city-law/8f0ba9fd-d712-4b8e-9c4e-3a50db38cf8a_Group%281%29.svg)
-  * ©2026 All rights reserved.
+  * ©2027 All rights reserved.
 
 
   * [![](https://queen-city-law.cdn.prismic.io/queen-city-law/383be4f9-8965-426f-89ac-35ef432da96a_Youtube_white+1.svg)](https://www.youtube.com/channel/UCluCHTOSHUZnbVcA5n378YQ)

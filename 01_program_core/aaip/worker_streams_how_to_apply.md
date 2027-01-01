@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: a1d4c742d90f6338
+content_hash: 057fad3d7d40fae0
 file_role: worker_streams_how_to_apply
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: AAIP
 province: AB
@@ -45,6 +45,7 @@ Before you begin, make sure you are eligible to apply for AAIP and what stream y
 [Use the AAIP Eligibility Explorer](https://aaip.alberta.ca/eligibility-explorer)
 ## Regular system updates
 System maintenance for the AAIP portal occurs Fridays from 11 pm to Sundays at 7 pm. If you experience technical issues during these times, try again later. We apologize for any inconvenience.
+System maintenance for the AAIP portal begins Fridays at 11 pm and is usually completed by the following Monday at 10 am. If you experience technical issues during these times, try again later. We apologize for any inconvenience.
 ## Overview
 You can only apply to an Alberta Advantage Immigration Program (AAIP) worker stream if you are invited to do so. You must complete a Worker Expression of Interest (WEOI) to be invited.
 Follow the steps below to complete your EOI and potentially be invited to submit an application. The worker streams and their pathways are:
@@ -59,6 +60,7 @@ Follow the steps below to complete your EOI and potentially be invited to submit
 
 Read [Helpful Hints for the AAIP Portal](https://www.alberta.ca/system/files/jeti-aaip-helpful-hints.pdf "jeti-aaip-helpful-hints.pdf") for tips on using the AAIP portal to complete, update and monitor the status of AAIP Worker EOI and AAIP application or to report technical issues with the portal.
 ## Worker stream application steps
+Fillable PDF forms may not open properly on some mobile devices and web browsers. See the [step-by-step guide](https://cfr.forms.gov.ab.ca/content/formopenhelp.html) or contact [PDF form technical support](https://www.alberta.ca/pdf-form-technical-support "PDF form technical support").
 Expand all
   * ### Step 1. Submit a Worker Expression of Interest
 You must submit a Worker Expression of Interest (WEOI) to be considered for an invitation to apply to one of AAIP's worker streams. Effective April 7, 2026, a $135 fee applies.
@@ -219,7 +221,6 @@ You can see in the Check Your Existing Application section of the AAIP portal if
 An AAIP program officer will contact you or your current or past employers by email or phone if more information or documents are needed to assess your application. The information must be submitted in the format requested by the AAIP officer to their government email address.
 Emails from AAIP will always come from an @gov.ab.ca account. The Alberta government does not use email accounts such as Gmail, Hotmail, Yahoo, etc. If you receive a suspicious email, contact your local police and report the incident to AAIP using the [Opportunity Alberta contact form](https://www.alberta.ca/contact-opportunity-alberta "Contact Opportunity Alberta").
   * ### Step 5. Receive a decision on your AAIP application
-You will receive a decision on your application by email. If you identified an immigration representative to act on your behalf for your application, the decision email will be sent to you and copied to your representative.
 #### A. Approved applications
 If your application is approved, you will become a Provincial Nominee. Log in to the [AAIP portal](https://aaip.labour.alberta.ca/) to view your nomination certificate. Make sure you review the information in the nomination certificate carefully.
 Review the AAIP’s ’After you are nominated page’ for your stream for next steps.
@@ -229,8 +230,12 @@ If your AAIP application is declined, log in to the [AAIP portal](https://aaip.l
 If you can demonstrate an error was made in assessing your application you may be eligible to submit a request for reconsideration.
 #### C. Request for reconsideration
 If you receive a decision from the AAIP and believe a mistake was made, you may submit a request for reconsideration if you meet the program requirements.
-You may submit only one request for reconsideration for each application.
 Your request must be submitted within 30 calendar days of the date on your decision letter and must explain how the decision may have been made in error.
+An applicant may submit a Request for Reconsideration for each of the following decisions:
+    * application decline
+    * AAIP withdrawal of a nomination
+    * any other decision expressly identified by AAIP as eligible for reconsideration
+Requests for reconsideration are only available for final decisions listed above. Procedural, administrative, interim, investigative, or information gathering steps leading to a final decision are not independently eligible for reconsideration.
 **Who can submit a request**
 A request for reconsideration must:
     * relate directly to the reasons in the decision letter
@@ -256,6 +261,7 @@ The AAIP does not accept or consider information or documents submitted outside 
 
 
 ## Resources
+  * [List of WEOI eligible professional occupations](https://www.alberta.ca/system/files/jeti-aaip-regulatory-professional-bodies-weoi-points.pdf "jeti-aaip-regulatory-professional-bodies-weoi-points.pdf")
   * [Worker Stream Expression of Interest points grid](https://www.alberta.ca/system/files/im-worker-stream-expression-of-interest-points-grid.pdf "im-worker-stream-expression-of-interest-points-grid.pdf")
   * [Helpful Hints for the AAIP Portal](https://www.alberta.ca/system/files/jeti-aaip-helpful-hints.pdf "jeti-aaip-helpful-hints.pdf")
   * [Worker Stream Document Checklist](https://www.alberta.ca/system/files/jeti-aaip-worker-streams-document-checklist.pdf "jeti-aaip-worker-streams-document-checklist.pdf")

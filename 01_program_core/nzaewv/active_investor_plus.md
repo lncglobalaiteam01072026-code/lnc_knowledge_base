@@ -1,11 +1,11 @@
 ---
 access_level: chatbot
 chunk_strategy: standard
-content_hash: 811b953a7986391c
+content_hash: d9728c1dd08e92be
 country: NZ
 file_role: active_investor_plus
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 0.9
 program: NZAEWV
 retrieval_strategy: direct
@@ -42,7 +42,7 @@ Apply for this visa to live, work and invest in New Zealand. You must have at le
 
   Approval in principle 80% within
 
-  4 months
+  5 months
 
 #### To apply you must:
 
@@ -64,7 +64,9 @@ After your application has been approved in principle, you can apply for a work 
 
 Open
 
-**Applications are open**
+If you have received approval in principle for an Active Investor Plus Visa and plan to travel to New Zealand over Christmas or summer holiday period, we encourage you to submit your transfer and investment documents as early as possible.
+
+[Planning summer travel? Submit your investment documents early](/about-us/news-centre/planning-summer-travel-submit-your-investment-documents-early/)
 
 On this page
 
@@ -126,6 +128,21 @@ If you provide a police certificate that is not in English, you must also provid
 
 [Providing English translations of supporting documents](/process-to-apply/applying-for-a-visa/providing-evidence-and-documents-to-support-your-visa-application/providing-english-translations-of-supporting-documents/)
 
+### Unacceptable risk
+
+Your application can be declined if granting you a visa would create an unacceptable risk to the integrity of New Zealand’s immigration laws or policies.
+
+When assessing this, we may consider whether:
+
+- you have had an interest in, received capital from, or financially benefited from a business, platform, service or individual that provides, facilitates or profits from adult entertainment activities, including commercial companionship, sexual services or sexual material
+- you hold an interest in, or have received capital derived from, a person, entity, asset or activity subject to international sanctions
+- you have been the subject of civil or criminal proceedings, or pending extradition, surrender or similar legal action, relating to fraud or impropriety
+- you have a current or previous personal, business or family affiliation or association with a government, regime, group, agency or person that has advocated for or committed serious offences.
+
+Serious offences may include, but are not limited to: money laundering, terrorism financing, cybercrime, drug trafficking, human trafficking, war crimes, crimes against humanity or other gross human rights abuses.
+
+We will consider all relevant circumstances and any supporting evidence before making a decision. This may include how long ago the relevant events occurred, your level of involvement, whether the risks remain, and any steps you have taken to address or reduce the risk.
+
 ### Fit and proper person
 
 You must be a fit and proper person.
@@ -151,7 +168,16 @@ If you include your partner in your application you must have a genuine relation
 
 You must provide evidence that shows your relationship with your partner is genuine and stable, and that you have been living together for at least 12 months.
 
+If your partner has, or has applied for, a visa based on their relationship with you, you must include them in your application.
+
 Partnership and how to prove it
+
+If you include your partner in your application, they must fill out a Resident Visa Declaration Form (INZ 1242).
+
+[Resident Visa Declaration Form (INZ 1242)  
+
+(pdf, 
+417 KB)](/assets/inz/documents/forms-and-guides/inz1242.pdf)
 
 ### Dependent children
 
@@ -165,26 +191,30 @@ Evidence can include:
 - custody documents (if applicable), and
 - if your children are aged between 21 and 24, evidence that they are still relying on you for financial support.
 
-#### Supporting visas for additional dependent children
+If your dependent children have, or have applied for, a visa based on their relationship with you, you must include them in your application.
 
-You can also support a resident visa for any additional dependent children not included in your original application after your application is approved in principle (for example, newborn children).
+If your children are already in New Zealand, they must be here lawfully, even if you do not include them in your application. If they are not, for example they do not have a valid visa, your application will be declined.
 
-[Dependent Child Resident Visa](https://www.immigration.govt.nz/visas/dependent-child-resident-visa/)
+[If your child stays in New Zealand after their visa expires](/process-to-apply/once-you-have-a-visa/if-you-stay-in-new-zealand-after-your-visa-expires/if-your-child-stays-in-new-zealand-after-their-visa-expires/)
 
-**Note**
-
-If your partner or dependent children have, or applied for, a New Zealand temporary entry visa based on their relationship with you, you must include them in your residence application.
-
-If you include your partner and/or children in your application they must fill out a Resident Visa Declaration Form (INZ 1242).
+If you include your children in your application, they must fill out a Resident Visa Declaration Form (INZ 1242).
 
 [Resident Visa Declaration Form (INZ 1242)  
 
 (pdf, 
 417 KB)](/assets/inz/documents/forms-and-guides/inz1242.pdf)
 
+#### Supporting visas for additional dependent children
+
+You can also support a resident visa for any additional dependent children not included in your original application after your application is approved in principle (for example, newborn children).
+
+[Dependent Child Resident Visa](https://www.immigration.govt.nz/visas/dependent-child-resident-visa/)
+
 ### Investment funds
 
 You must invest at least NZD $5 million for the Growth category or NZD $10 million for the Balanced category in acceptable investments in New Zealand.
+
+When you nominate funds or assets in your application, you must genuinely intend to liquidate them, transfer the funds through the banking system and invest them in acceptable investments in New Zealand.
 
 You must invest your nominated investment funds in acceptable investments in New Zealand for at least 36 months for the Growth category and for at least 60 months for the Balanced category.
 
@@ -202,13 +232,15 @@ Acceptable investments for Growth category can include:
 - managed funds, or
 - philanthropy (maximum of 20% of the total amount invested).
 
-**Note**
+#### Understanding investment risks
 
 The Growth category includes higher-risk investments, including managed funds and direct investments in New Zealand businesses. These investments are typically illiquid (not easily converted to cash) and can require a long-term commitment, which can extend beyond the minimum investment requirements of the Active Investor Plus Visa.
 
-Any direct investments or managed fund investments (made under the Growth category) must be considered acceptable by Invest New Zealand.
+Any direct investments or managed funds investments (made under the Growth category) must be considered acceptable by Invest New Zealand.
 
-While Invest New Zealand determines whether direct investments or managed funds are acceptable for this visa category, they do not endorse or guarantee the success of any investments. You should make sure that you do your due diligence on any investment opportunities you are considering before you invest.
+While Invest New Zealand determines whether direct investments or managed funds are acceptable for this visa category, this does not constitute an endorsement or guarantee of the success of any investment by Invest New Zealand or Immigration New Zealand.
+
+You should make sure that you do your due diligence on any investment opportunities you are considering, including seeking independent legal and financial advice before you invest.
 
 ### Balanced category
 
@@ -503,21 +535,4 @@ There is no cost for removing section 49 conditions.
 
 If we need more information, we will contact you.
 
-You can post your request or send it by courier.
-
-Postal address:
-
-Immigration New Zealand  
-PO Box 76895  
-Manukau City  
-Auckland 2241  
-New Zealand
-
-Courier address:
-
-Immigration New Zealand  
-DX Box: EP71514  
-20 Fairfax Avenue  
-Penrose  
-Auckland 1061  
-New Zealand
+You can email your request to: [InvestorFundsQueries@mbie.govt.nz](mailto:InvestorFundsQueries@mbie.govt.nz)

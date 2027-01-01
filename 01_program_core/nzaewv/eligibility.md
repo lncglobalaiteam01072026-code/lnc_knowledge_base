@@ -5,7 +5,7 @@ content_hash: 5b5ef6ab81b9f3d4
 country: NZ
 file_role: eligibility
 lang: en
-last_updated: '2026-10-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: NZAEWV
 retrieval_strategy: direct
