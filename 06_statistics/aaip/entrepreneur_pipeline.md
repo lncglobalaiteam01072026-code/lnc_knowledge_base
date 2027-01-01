@@ -1,10 +1,10 @@
 ---
 access_level: chatbot
 chunk_strategy: structured
-content_hash: bd051bbd45dfeaef
+content_hash: 8e80735839a8c018
 file_role: entrepreneur_pipeline
 lang: en
-last_updated: '2026-12-01'
+last_updated: '2027-01-01'
 priority_weight: 1
 program: AAIP
 province: AB
@@ -17,5 +17,5 @@ version: '1.0'
 
 ## Entrepreneur Streams
 **Table 8.** Entrepreneur Streams nomination numbers for 2026
-2026 nomination allocation: 60. 2026 nominations issued: 41. 2026 nomination spaces remaining: 19. Applications in process (varying stages of processing): 208. Currently assessing applications received on or before:: Business applications are evaluated upon receipt.
+2026 nomination allocation: 41. 2026 nominations issued: 41. 2026 nomination spaces remaining: 0. Applications in process (varying stages of processing): 210. Currently assessing applications received on or before:: Business applications are evaluated upon receipt.
 Timelines for Entrepreneur stream applications vary as each file moves through several stages of review and require comprehensive documentation and verification. Entrepreneur stream applicants have frequent contact with AAIP staff responsible for assessing eligibility for business application approval and nomination.
