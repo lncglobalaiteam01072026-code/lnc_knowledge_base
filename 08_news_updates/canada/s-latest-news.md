@@ -1,12 +1,12 @@
 ---
 access_level: internal
 chunk_strategy: standard
-content_hash: 6901d855ea392c02
+content_hash: 62bf1a35cb74987f
 country: CA
 crawl_depth_level: 1
 file_role: deep_crawl_page
 lang: en
-last_updated: '2027-01-01'
+last_updated: '2027-01-02'
 priority_weight: 0.8
 program: NEWS
 retrieval_strategy: direct
@@ -16,15 +16,15 @@ topic: immigration_news
 version: '1.0'
 ---
 
+[![Manitoba Issues 234 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/wp-content/uploads/2024/10/Manitoba-Issues-234-Canada-Immigration-Invitations-In-New-PNP-Draw-300x157.jpg)](https://immigration.ca/manitoba-issues-76-letters-of-advice-to-apply-mpnp-draw-287-december-31-2026/)
+![Colin Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
+###  [ Manitoba Issues 76 Letters of Advice to Apply in MPNP Draw #287 ](https://immigration.ca/manitoba-issues-76-letters-of-advice-to-apply-mpnp-draw-287-december-31-2026/)
+[ Read More » ](https://immigration.ca/manitoba-issues-76-letters-of-advice-to-apply-mpnp-draw-287-december-31-2026/)
+Colin Singer  January 1, 2027 
 [![Block 16: The Reason for Issuing this Record of Employment \(ROE\). Learn more about what each code signifies and when employers would use them.](https://immigration.ca/wp-content/uploads/2016/11/Canada-To-Give-Open-Work-Permits-To-Certain-Temporary-Foreign-Workers-Awaiting-PNP-Processing-300x169.jpg)](https://immigration.ca/canada-lmia-processing-times-approach-nine-months-as-foreign-workers-face-work-permit-uncertainty/)
 ![Colin R. Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
 ###  [ Canada LMIA Processing Times Approach Nine Months As Foreign Workers Face Work Permit Uncertainty ](https://immigration.ca/canada-lmia-processing-times-approach-nine-months-as-foreign-workers-face-work-permit-uncertainty/)
 [ Read More » ](https://immigration.ca/canada-lmia-processing-times-approach-nine-months-as-foreign-workers-face-work-permit-uncertainty/)
-Colin R. Singer  December 30, 2026 
-[![Temporary Workers Becoming Canada Permanent Residents Through CEC and PNP](https://immigration.ca/wp-content/uploads/2024/07/Temporary-Workers-Becoming-Canada-Permanent-Residents-Through-CEC-and-PNP-300x169.jpg)](https://immigration.ca/canada-exceeds-2026-permanent-residence-targets-for-in-canada-workers-and-protected-persons/)
-![Colin R. Singer](https://immigration.ca/wp-content/uploads/2024/05/cropped-UrFzrSqO_400x400-128x128.jpg)
-###  [ Canada Exceeds 2026 Permanent Residence Targets For In-Canada Workers And Protected Persons ](https://immigration.ca/canada-exceeds-2026-permanent-residence-targets-for-in-canada-workers-and-protected-persons/)
-[ Read More » ](https://immigration.ca/canada-exceeds-2026-permanent-residence-targets-for-in-canada-workers-and-protected-persons/)
 Colin R. Singer  December 30, 2026 
 ###  [ Livestream Video: Latest News in World of Canadian Immigration Analyzed ](https://immigration.ca/livestream-video-latest-news-world-canadian-immigration-analyzed/)
 Immigration.ca’s first livestream sees Canadian Immigration Lawyer and Managing Partner Colin Singer bring you up to date with the latest developments in the world of
@@ -67,6 +67,8 @@ Melissa Gosselin  February 17, 2025
 March 14, 2018 – Canadian immigration authorities have conducted another large Express Entry draw, with 3,000 candidates issued Invitations to Apply (ITAs) for permanent residence
 [ Read More » ](https://immigration.ca/latest-express-entry-draw-sees-3000-candidates-invited-to-apply/)
 Colin R. Singer  March 26, 2018 
+[![Manitoba Issues 234 Canada Immigration Invitations In New PNP Draw](https://immigration.ca/wp-content/uploads/2024/10/Manitoba-Issues-234-Canada-Immigration-Invitations-In-New-PNP-Draw-40x40.jpg)](https://immigration.ca/manitoba-issues-76-letters-of-advice-to-apply-mpnp-draw-287-december-31-2026/)
+[Manitoba Issues 76 Letters of Advice to Apply in MPNP Draw #287](https://immigration.ca/manitoba-issues-76-letters-of-advice-to-apply-mpnp-draw-287-december-31-2026/)January 1, 2027
 [![Block 16: The Reason for Issuing this Record of Employment \(ROE\). Learn more about what each code signifies and when employers would use them.](https://immigration.ca/wp-content/uploads/2016/11/Canada-To-Give-Open-Work-Permits-To-Certain-Temporary-Foreign-Workers-Awaiting-PNP-Processing-40x40.jpg)](https://immigration.ca/canada-lmia-processing-times-approach-nine-months-as-foreign-workers-face-work-permit-uncertainty/)
 [Canada LMIA Processing Times Approach Nine Months As Foreign Workers Face Work Permit Uncertainty](https://immigration.ca/canada-lmia-processing-times-approach-nine-months-as-foreign-workers-face-work-permit-uncertainty/)December 30, 2026
 [![Temporary Workers Becoming Canada Permanent Residents Through CEC and PNP](https://immigration.ca/wp-content/uploads/2024/07/Temporary-Workers-Becoming-Canada-Permanent-Residents-Through-CEC-and-PNP-40x40.jpg)](https://immigration.ca/canada-exceeds-2026-permanent-residence-targets-for-in-canada-workers-and-protected-persons/)
@@ -77,5 +79,3 @@ Colin R. Singer  March 26, 2018
 [New Brunswick Issues 627 Invitations Across Three December 2026 Immigration Rounds](https://immigration.ca/new-brunswick-issues-627-invitations-three-immigration-rounds-december-2026/)December 22, 2026
 [![Canada Needs to Expand its Definition of “Immediate Family,” say Critics](https://immigration.ca/wp-content/uploads/2023/11/Refugees_622419826-scaled-40x40.jpeg)](https://immigration.ca/canada-extends-refugee-sponsorship-pause-until-2028-and-raises-sponsorship-agreement-holder-cap-by-60/)
 [Canada Extends Refugee Sponsorship Pause Until 2028 And Raises Sponsorship Agreement Holder Cap By 60%](https://immigration.ca/canada-extends-refugee-sponsorship-pause-until-2028-and-raises-sponsorship-agreement-holder-cap-by-60/)December 22, 2026
-[![Discover the escalating crisis of nursing shortages in Ontario, risking the province's healthcare system. With projections soaring to 33,200 vacant positions by 2032, urgent measures are needed.](https://immigration.ca/wp-content/uploads/2024/05/Ontarios-Nursing-Shortage-Risks-Putting-Healthcare-System-On-Life-Support-40x40.jpg)](https://immigration.ca/nova-scotia-tightens-licensing-rules-for-internationally-educated-nurses-seeking-to-work-in-canada/)
-[Nova Scotia Tightens Licensing Rules For Internationally Educated Nurses Seeking To Work In Canada](https://immigration.ca/nova-scotia-tightens-licensing-rules-for-internationally-educated-nurses-seeking-to-work-in-canada/)December 21, 2026
